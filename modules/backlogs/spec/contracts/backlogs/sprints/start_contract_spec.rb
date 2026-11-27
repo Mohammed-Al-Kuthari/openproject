@@ -119,7 +119,7 @@ RSpec.describe Backlogs::Sprints::StartContract do
 
     context "when another active sprint exists in the project" do
       before do
-        create(:sprint, project:, status: "active")
+        create(:sprint, :active, project:)
       end
 
       it_behaves_like "contract is invalid", status: :only_one_active_sprint_allowed
@@ -133,7 +133,7 @@ RSpec.describe Backlogs::Sprints::StartContract do
 
     context "when an active sprint exists in a different, unrelated project" do
       before do
-        create(:sprint, project: create(:project), status: "active")
+        create(:sprint, :active, project: create(:project))
       end
 
       it_behaves_like "contract is valid"
@@ -144,7 +144,7 @@ RSpec.describe Backlogs::Sprints::StartContract do
       let(:project) { create(:project, parent:, sprint_sharing: "receive_shared") }
 
       before do
-        create(:sprint, project: parent, status: "active")
+        create(:sprint, :active, project: parent)
       end
 
       it_behaves_like "contract is invalid",

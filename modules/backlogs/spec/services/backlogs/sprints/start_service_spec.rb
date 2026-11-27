@@ -145,7 +145,7 @@ RSpec.describe Backlogs::Sprints::StartService do
   end
 
   context "when another active sprint exists in the project" do
-    let!(:active_sprint) { create(:sprint, project:, status: "active") }
+    let!(:active_sprint) { create(:sprint, :active, project:) }
 
     it "fails contract validation without creating a board", :aggregate_failures do
       expect(result).not_to be_success
@@ -177,7 +177,7 @@ RSpec.describe Backlogs::Sprints::StartService do
       # practice. This simulates the model-level backstop still catching a conflict
       # that appears right before persist, e.g. if this service were ever bypassed.
       allow(instance).to receive(:persist).and_wrap_original do |original, *args|
-        create(:sprint, project:, status: "active")
+        create(:sprint, :active, project:)
         original.call(*args)
       end
     end
