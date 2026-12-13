@@ -22,7 +22,10 @@
 
   .copy-content
     width: calc(100% - 3em)
-    border-radius: 2px 0 0 2px
+    border-start-start-radius: 2px
+    border-end-start-radius: 2px
+    border-start-end-radius: 0
+    border-end-end-radius: 0
     padding: 0.65em
     color: var(--fgColor-muted)
     resize: none
@@ -32,9 +35,10 @@
   .copy-button
     margin: 0
     border: 1px solid var(--borderColor-default)
-    border-radius: 0 2px 2px 0
+    border-start-end-radius: 2px
+    border-end-end-radius: 2px
     vertical-align: top
-    left: -1px
+    inset-inline-start: -1px
     position: relative
     font-size: 0.9rem
     align-self: flex-start
@@ -50,7 +54,7 @@
     border-radius: 5px
     color: var(--main-menu-font-color)
     position: absolute
-    right: 0
+    inset-inline-end: 0
     top: calc(2 * 0.65em + 1rem + 1px)
     box-shadow: 1px 1px 4px var(--fgColor-muted)
     z-index: 1
@@ -62,6 +66,6 @@
       width: 0
       position: absolute
       top: -9px
-      right: 10px
+      inset-inline-end: 10px
       border-left: 0.3em solid transparent
       border-right: 0.3em solid transparent

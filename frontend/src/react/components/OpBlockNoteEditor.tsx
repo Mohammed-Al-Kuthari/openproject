@@ -34,7 +34,7 @@ import { KeyboardAwareScrollExtension } from '../extensions/keyboard-aware-scrol
 import { filterSuggestionItems } from '@blocknote/core/extensions';
 import { withCollaboration } from '@blocknote/core/yjs';
 import { BlockNoteView } from '@blocknote/mantine';
-import { getDefaultReactSlashMenuItems, SuggestionMenuController, useCreateBlockNote } from '@blocknote/react';
+import { getDefaultReactSlashMenuItems, SideMenuController, SuggestionMenuController, useCreateBlockNote } from '@blocknote/react';
 import { HocuspocusProvider } from '@hocuspocus/provider';
 import { createTheme, MantineProvider } from '@mantine/core';
 import {
@@ -171,6 +171,11 @@ export function OpBlockNoteEditor({
     ...getOpenProjectSlashMenuItems(editorInstance),
   ], []);
 
+  // BlockNote positions its side menu (drag handle and "+" button) with floating-ui placement
+  // "left-start", a physical side. In RTL documents the handle belongs at the text start, i.e.
+  // on the right. Override the placement through the controller's documented floatingUIOptions.
+  const isRtl = document.documentElement.dir === 'rtl';
+
   return (
     <MantineProvider
       theme={mantineTheme}
@@ -181,11 +186,15 @@ export function OpBlockNoteEditor({
         editor={editor}
         slashMenu={false}
         formattingToolbar={false}
+        sideMenu={false}
         theme={theme}
         editable={!readOnly}
         className={'block-note-editor-container'}
       >
         <OpenProjectFormattingToolbar />
+        <SideMenuController
+          floatingUIOptions={isRtl ? { useFloatingOptions: { placement: 'right-start' } } : undefined}
+        />
         <SuggestionMenuController
           triggerCharacter="/"
           getItems={async (query:string) => Promise.resolve(filterSuggestionItems(getCustomSlashMenuItems(editor), query))}

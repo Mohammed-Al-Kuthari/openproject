@@ -9,22 +9,22 @@ ar:
         demo-project:
           meeting_series:
             item_0:
-              title: Weekly
+              title: أسبوعي
           meeting_agenda_items:
             item_0:
-              title: Good news
-              notes: What went well this week?
+              title: أخبار سارة
+              notes: ما الذي سار على ما يرام هذا الأسبوع؟
             item_1:
-              title: Team updates
-              notes: News and focused topics for the upcoming week.
+              title: مستجدات الفريق
+              notes: أخبار ومواضيع محددة للأسبوع القادم.
             item_2:
-              notes: "**Today's topic**: Organizing the open-source conference."
+              notes: "**موضوع اليوم**: تنظيم مؤتمر المصادر المفتوحة."
             item_3:
-              title: Review of quarterly goals
-              notes: Assessing the status and progress of the defined quarterly goals.
+              title: مراجعة الأهداف الربع سنوية
+              notes: تقييم حالة الأهداف الربع سنوية المحددة وتقدمها.
             item_4:
-              title: Core values feedback
-              notes: Highlight employees who have lived the core values this week.
+              title: ملاحظات حول القيم الأساسية
+              notes: إبراز الموظفين الذين جسّدوا القيم الأساسية هذا الأسبوع.
             item_5:
-              title: General topics
-              notes: Solving or discussing topics together.
+              title: مواضيع عامة
+              notes: حل المواضيع أو مناقشتها معًا.

@@ -30,6 +30,11 @@
 class UserCustomFieldSection < CustomFieldSection
   BUILT_IN_ATTRIBUTES = %w[login firstname lastname mail language department].freeze
 
+  # I18n key used to localize the built-in default section's name at display time.
+  DEFAULT_SECTION_LABEL_KEY = "settings.user_custom_fields.label_default_section"
+
+  def self.default_section_label_key = DEFAULT_SECTION_LABEL_KEY
+
   # Sections drag among themselves; the rows they hold -- built-in attributes
   # and UserCustomFields alike -- drag among the sections' field lists.
   SORTABLE_LIST_TYPE = "user_custom_field_section"

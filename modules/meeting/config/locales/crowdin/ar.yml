@@ -24,832 +24,798 @@ ar:
   activerecord:
     attributes:
       meeting:
-        agenda_sorting_mode: Sorting mode
-        duration: المدّة
-        end_time: End time
+        agenda_sorting_mode: "وضع الترتيب"
+        duration: المدة
+        end_time: "وقت الانتهاء"
         location: الموقع
         notes: ملاحظات
-        notify: Send notifications
+        notify: "إرسال الإشعارات"
         participant:
-          zero: "%{count} Participants"
-          one: "%{count} Participant"
-          two: "%{count} Participants"
-          few: "%{count} Participants"
-          many: "%{count} Participants"
-          other: "%{count} Participants"
+          zero: "%{count} مشاركين"
+          one: "%{count} مشارك"
+          two: "مشاركان"
+          few: "%{count} مشاركين"
+          many: "%{count} مشاركًا"
+          other: "%{count} مشارك"
         participants: المشاركون
-        participants_added: 'Participants added:'
+        participants_added: "المشاركون المضافون:"
         participants_attended: الحضور
         participants_invited: المدعوّون
-        participants_removed: 'Participants removed:'
+        participants_removed: "المشاركون المحذوفون:"
         project: مشروع
-        recurrence_start_time: Scheduled start time
-        sharing: Sharing
+        recurrence_start_time: "وقت البدء المجدول"
+        sharing: "المشاركة"
         start_date: التاريخ
-        start_time: Start time
-        start_time_hour: Start time
-        template: Template
-        type: Meeting type
+        start_time: "وقت البدء"
+        start_time_hour: "وقت البدء"
+        template: "القالب"
+        type: "نوع الاجتماع"
       meeting_agenda_item:
         author: المؤلف
         description: ملاحظات
-        duration_in_minutes: المدّة
-        item_type: Type
-        lock_version: Lock version
-        notes: Notes
-        position: Position
-        presenter: Presenter
+        duration_in_minutes: المدة
+        item_type: "النوع"
+        lock_version: "إصدار القفل"
+        notes: "الملاحظات"
+        position: "الموضع"
+        presenter: "المقدّم"
         title: العنوان
       meeting_outcome:
-        kind: Kind
+        kind: "النوع"
       meeting_participant:
-        attended: Attended
-        invited: Invited
-        participation_status: Participation status
+        attended: "حضر"
+        invited: "مدعو"
+        participation_status: "حالة المشاركة"
       meeting_section:
-        position: Position
+        position: "الموضع"
         title: العنوان
       recurring_meeting:
-        duration: Duration
-        end_after: Meeting series ends
+        duration: "المدة"
+        end_after: "انتهاء سلسلة الاجتماعات"
         end_date: تاريخ الانتهاء
-        frequency: Frequency
-        interval: Interval
-        iterations: Occurrences
-        location: Location
-        monthly_day: Day of month
-        monthly_ordinal: Position
-        monthly_weekday: Weekday
-        notify: Send notifications
-        start_date: Starts on
-        start_time: Start time
-        start_time_hour: Start time
-        time_zone: Time zone
-        title: Title
+        frequency: "التكرار"
+        interval: "الفاصل الزمني"
+        iterations: "مرات التكرار"
+        location: "الموقع"
+        monthly_day: "يوم من الشهر"
+        monthly_ordinal: "الموضع"
+        monthly_weekday: "يوم الأسبوع"
+        notify: "إرسال الإشعارات"
+        start_date: "تاريخ البدء"
+        start_time: "وقت البدء"
+        start_time_hour: "وقت البدء"
+        time_zone: "المنطقة الزمنية"
+        title: "العنوان"
       recurring_meeting_interim_response:
-        start_time: Start time
+        start_time: "وقت البدء"
     errors:
       messages:
-        invalid_time_format: 'ليس وقتًا صالحًا. التصميم المطلوب: HH:MM'
+        invalid_time_format: "ليس وقتًا صالحًا. التنسيق المطلوب: HH:MM"
       models:
         meeting_agenda_item:
-          meeting_closed: The meeting is closed. Its agenda items can no longer be moved.
-          meeting_is_template: Template agenda items cannot be moved to the next meeting.
-          not_in_recurring_series: The agenda item does not belong to a recurring meeting.
-          section_not_belong_to_meeting: Section does not belong to the same meeting.
-          user_invalid: is not a valid participant.
-          vote_based_sorting_required: Voting requires vote-based agenda sorting.
+          meeting_closed: "الاجتماع مغلق. لم يعد بالإمكان نقل بنود جدول أعماله."
+          meeting_is_template: "لا يمكن نقل بنود جدول أعمال القالب إلى الاجتماع التالي."
+          not_in_recurring_series: "بند جدول الأعمال لا ينتمي إلى اجتماع متكرر."
+          section_not_belong_to_meeting: "القسم لا ينتمي إلى الاجتماع نفسه."
+          user_invalid: "ليس مشاركًا صالحًا."
+          vote_based_sorting_required: "التصويت يتطلب ترتيب جدول الأعمال حسب الأصوات."
         meeting_participant:
-          user_invalid: is not a valid participant.
+          user_invalid: "ليس مشاركًا صالحًا."
         recurring_meeting:
           must_cover_existing_meetings:
             format: "%{message}"
-            one: There is %{count} open meeting in the series that is not covered by the new schedule. Adjust the schedule to include all existing meetings.
-            other: There are %{count} open meetings in the series that are not covered by the new schedule. Adjust the schedule to include all existing meetings.
+            zero: "لا توجد اجتماعات مفتوحة في السلسلة غير مشمولة بالجدول الجديد. عدّل الجدول ليشمل جميع الاجتماعات القائمة."
+            one: "يوجد %{count} اجتماع مفتوح في السلسلة غير مشمول بالجدول الجديد. عدّل الجدول ليشمل جميع الاجتماعات القائمة."
+            two: "يوجد اجتماعان مفتوحان في السلسلة غير مشمولين بالجدول الجديد. عدّل الجدول ليشمل جميع الاجتماعات القائمة."
+            few: "توجد %{count} اجتماعات مفتوحة في السلسلة غير مشمولة بالجدول الجديد. عدّل الجدول ليشمل جميع الاجتماعات القائمة."
+            many: "يوجد %{count} اجتماعًا مفتوحًا في السلسلة غير مشمولة بالجدول الجديد. عدّل الجدول ليشمل جميع الاجتماعات القائمة."
+            other: "يوجد %{count} اجتماع مفتوح في السلسلة غير مشمولة بالجدول الجديد. عدّل الجدول ليشمل جميع الاجتماعات القائمة."
         recurring_meeting_interim_response:
-          not_an_occurrence: is not a valid occurrence time for this recurring meeting
+          not_an_occurrence: "ليس وقت موعد صالحًا لهذا الاجتماع المتكرر"
     models:
       meeting:
-        zero: One-time meetings
-        one: One-time meeting
-        two: One-time meetings
-        few: One-time meetings
-        many: One-time meetings
-        other: One-time meetings
+        zero: "اجتماعات لمرة واحدة"
+        one: "اجتماع لمرة واحدة"
+        two: "اجتماعا لمرة واحدة"
+        few: "اجتماعات لمرة واحدة"
+        many: "اجتماع لمرة واحدة"
+        other: "اجتماع لمرة واحدة"
       meeting_agenda_item:
-        zero: Agenda items
-        one: Agenda item
-        two: Agenda items
-        few: Agenda items
-        many: Agenda items
-        other: Agenda items
+        zero: "بنود جدول الأعمال"
+        one: "بند جدول أعمال"
+        two: "بندا جدول أعمال"
+        few: "بنود جدول الأعمال"
+        many: "بند جدول أعمال"
+        other: "بند جدول أعمال"
       meeting_outcome:
-        zero: Outcomes
-        one: Outcome
-        two: Outcomes
-        few: Outcomes
-        many: Outcomes
-        other: Outcomes
+        zero: "النتائج"
+        one: "نتيجة"
+        two: "نتيجتان"
+        few: "نتائج"
+        many: "نتيجة"
+        other: "نتيجة"
       meeting_participant:
-        zero: Meeting participants
-        one: Meeting participant
-        two: Meeting participants
-        few: Meeting participants
-        many: Meeting participants
-        other: Meeting participants
+        zero: "مشاركون في الاجتماع"
+        one: "مشارك في الاجتماع"
+        two: "مشاركا في الاجتماع"
+        few: "مشاركون في الاجتماع"
+        many: "مشارك في الاجتماع"
+        other: "مشارك في الاجتماع"
       meeting_section:
-        zero: Sections
-        one: Section
-        two: Sections
-        few: Sections
-        many: Sections
-        other: Sections
+        zero: "أقسام"
+        one: "قسم"
+        two: "قسمان"
+        few: "أقسام"
+        many: "قسم"
+        other: "قسم"
       recurring_meeting:
-        zero: Recurring meetings
-        one: Recurring meeting
-        two: Recurring meetings
-        few: Recurring meetings
-        many: Recurring meetings
-        other: Recurring meetings
+        zero: "اجتماعات متكررة"
+        one: "اجتماع متكرر"
+        two: "اجتماعان متكرران"
+        few: "اجتماعات متكررة"
+        many: "اجتماع متكرر"
+        other: "اجتماع متكرر"
       scheduled_meeting:
-        zero: Scheduled meetings
-        one: Scheduled meeting
-        two: Scheduled meetings
-        few: Scheduled meetings
-        many: Scheduled meetings
-        other: Scheduled meetings
+        zero: "اجتماعات مجدولة"
+        one: "اجتماع مجدول"
+        two: "اجتماعان مجدولان"
+        few: "اجتماعات مجدولة"
+        many: "اجتماع مجدول"
+        other: "اجتماع مجدول"
       token/ical_meeting:
-        zero: iCal Meeting subscriptions
-        one: iCal Meeting subscription
-        two: iCal Meeting subscriptions
-        few: iCal Meeting subscriptions
-        many: iCal Meeting subscriptions
-        other: iCal Meeting subscriptions
+        zero: "اشتراكات اجتماعات iCal"
+        one: "اشتراك اجتماعات iCal"
+        two: "اشتراكا اجتماعات iCal"
+        few: "اشتراكات اجتماعات iCal"
+        many: "اشتراك اجتماعات iCal"
+        other: "اشتراك اجتماعات iCal"
   activity:
     filter:
       meeting: الاجتماعات
     item:
       meeting_agenda_item:
         duration:
-          added: set to %{value}
-          added_html: set to <i>%{value}</i>
-          removed: removed
-          updated: changed from %{old_value} to %{value}
-          updated_html: changed from <i>%{old_value}</i> to <i>%{value}</i>
+          added: "عُيّنت إلى %{value}"
+          added_html: "عُيّنت إلى <i>%{value}</i>"
+          removed: "أُزيلت"
+          updated: "تغيّرت من %{old_value} إلى %{value}"
+          updated_html: "تغيّرت من <i>%{old_value}</i> إلى <i>%{value}</i>"
         position:
-          updated: reordered
+          updated: "أُعيد ترتيبها"
         work_package:
-          updated: changed from %{old_value} to %{value}
-          updated_html: changed from <i>%{old_value}</i> to <i>%{value}</i>
-  caption_meeting_template_select: Select a template to automatically copy its agenda items
-  caption_template_project_select: Please select the project in which to create this meeting template
-  description_attended: حَضَر
-  error_notification: Failed to send notification.
-  error_notification_with_errors: 'فشِل في إرسال الإشعار. لم يتم إشعار المستلمين التالية أسماؤهم: %{recipients}'
+          updated: "تغيّرت من %{old_value} إلى %{value}"
+          updated_html: "تغيّرت من <i>%{old_value}</i> إلى <i>%{value}</i>"
+  caption_meeting_template_select: "اختر قالبًا لنسخ بنود جدول أعماله تلقائيًا"
+  caption_template_project_select: "يرجى اختيار المشروع الذي سيُنشأ فيه قالب الاجتماع هذا"
+  description_attended: "حضر"
+  error_notification: "فشل إرسال الإشعار."
+  error_notification_with_errors: "فشل إرسال الإشعار. تعذر إشعار المستلمين التاليين: %{recipients}"
   events:
-    meeting: تحرير الاجتماع
-    meeting_agenda: تحرير جدول أعمال الاجتماع
-    meeting_agenda_closed: أُغْلِق جدول أعمال الاجتماع
-    meeting_agenda_opened: فُتِح جدول أعمال الاجتماع
-    meeting_minutes: تحرير محضر الجلسة
+    meeting: تعديل الاجتماع
+    meeting_agenda: تعديل جدول أعمال الاجتماع
+    meeting_agenda_closed: "أُغلق جدول أعمال الاجتماع"
+    meeting_agenda_opened: "فُتح جدول أعمال الاجتماع"
+    meeting_minutes: تعديل محضر الجلسة
     meeting_minutes_created: إنشاء محضر الجلسة
   journals:
     cause_descriptions:
       system_update:
-        meeting_journal_sync: Meeting history automatically synchronized with the current state of the meeting. Agenda sections and outcomes are part of the history from now on.
-  label_add_work_package_to_meeting_dialog_button: Add to meeting
-  label_add_work_package_to_meeting_dialog_title: Select meeting
-  label_add_work_package_to_meeting_section_label: Section
-  label_added_as_outcome: Added as outcome
-  label_agenda_backlog: Agenda backlog
-  label_agenda_backlog_clear_title: Clear agenda backlog?
-  label_agenda_item_actions: Agenda items actions
-  label_agenda_item_add: Add agenda item
-  label_agenda_item_add_above: Add item above
-  label_agenda_item_add_below: Add item below
+        meeting_journal_sync: "تمت مزامنة سجل الاجتماع تلقائيًا مع الحالة الحالية للاجتماع. أصبحت أقسام جدول الأعمال والنتائج جزءًا من السجل من الآن فصاعدًا."
+  label_add_work_package_to_meeting_dialog_button: "إضافة إلى اجتماع"
+  label_add_work_package_to_meeting_dialog_title: "اختيار اجتماع"
+  label_add_work_package_to_meeting_section_label: "القسم"
+  label_added_as_outcome: "أُضيفت كنتيجة"
+  label_agenda_backlog: "القائمة المعلقة لجدول الأعمال"
+  label_agenda_backlog_clear_title: "إفراغ القائمة المعلقة لجدول الأعمال؟"
+  label_agenda_item_actions: "إجراءات بنود جدول الأعمال"
+  label_agenda_item_add: "إضافة بند جدول أعمال"
+  label_agenda_item_add_above: "إضافة بند أعلى"
+  label_agenda_item_add_below: "إضافة بند أسفل"
   label_agenda_item_add_notes: إضافة ملاحظات
-  label_agenda_item_add_outcome: Add outcome
-  label_agenda_item_convert_to_work_package: Convert to work package
-  label_agenda_item_deleted_wp: Deleted work package reference
-  label_agenda_item_duplicate: Duplicate
-  label_agenda_item_duplicate_in_next: Duplicate in next meeting
-  label_agenda_item_duplicate_in_next_title: Duplicate in next meeting?
-  label_agenda_item_include_outcomes: Include outcomes
+  label_agenda_item_add_outcome: "إضافة نتيجة"
+  label_agenda_item_convert_to_work_package: "تحويل إلى حزمة عمل"
+  label_agenda_item_deleted_wp: "مرجع حزمة عمل محذوفة"
+  label_agenda_item_duplicate: "تكرار"
+  label_agenda_item_duplicate_in_next: "تكرار في الاجتماع التالي"
+  label_agenda_item_duplicate_in_next_title: "تكرار في الاجتماع التالي؟"
+  label_agenda_item_include_outcomes: "تضمين النتائج"
   label_agenda_item_move: نقل
   label_agenda_item_move_down: تحريك للأسفل
-  label_agenda_item_move_to_backlog: Move to backlog
-  label_agenda_item_move_to_bottom: الانتقال إلى الأسفل
-  label_agenda_item_move_to_current_meeting: Move to current meeting
-  label_agenda_item_move_to_next: Move to next meeting
-  label_agenda_item_move_to_next_title: Move to next meeting?
-  label_agenda_item_move_to_section: Move to section
-  label_agenda_item_move_to_top: الانتقال لأعلى الصفحة
+  label_agenda_item_move_to_backlog: "نقل إلى القائمة المعلقة"
+  label_agenda_item_move_to_bottom: "نقل إلى الأسفل"
+  label_agenda_item_move_to_current_meeting: "نقل إلى الاجتماع الحالي"
+  label_agenda_item_move_to_next: "نقل إلى الاجتماع التالي"
+  label_agenda_item_move_to_next_title: "نقل إلى الاجتماع التالي؟"
+  label_agenda_item_move_to_section: "نقل إلى قسم"
+  label_agenda_item_move_to_top: "نقل إلى الأعلى"
   label_agenda_item_move_up: تحريك للأعلى
-  label_agenda_item_remove_from_agenda: Remove from agenda
-  label_agenda_item_remove_from_backlog: Remove from backlog
-  label_agenda_item_undisclosed_wp: 'Work package #%{id} not visible'
-  label_agenda_item_work_package: Agenda item work package
-  label_agenda_item_work_package_add: Add work package
-  label_agenda_items: Agenda items
-  label_agenda_items_reordered: reordered
-  label_agenda_new_outcome: New outcome
-  label_agenda_outcome: Outcome
-  label_agenda_outcome_actions: Agenda outcome actions
-  label_agenda_outcome_delete: Remove outcome
-  label_agenda_outcome_edit: Edit outcome
-  label_all_meetings: All meetings
-  label_attended: Attended
-  label_attended_user: Attended user
-  label_backlog_clear: Clear backlog
-  label_backlog_clear_button: Clear all
-  label_created_by_me: Created by me
-  label_existing_work_package: Existing work package
+  label_agenda_item_remove_from_agenda: "إزالة من جدول الأعمال"
+  label_agenda_item_remove_from_backlog: "إزالة من القائمة المعلقة"
+  label_agenda_item_undisclosed_wp: "حزمة العمل رقم %{id} غير مرئية"
+  label_agenda_item_work_package: "حزمة عمل بند جدول الأعمال"
+  label_agenda_item_work_package_add: "إضافة حزمة عمل"
+  label_agenda_items: "بنود جدول الأعمال"
+  label_agenda_items_reordered: "أُعيد ترتيبها"
+  label_agenda_new_outcome: "نتيجة جديدة"
+  label_agenda_outcome: "النتيجة"
+  label_agenda_outcome_actions: "إجراءات نتائج جدول الأعمال"
+  label_agenda_outcome_delete: "إزالة النتيجة"
+  label_agenda_outcome_edit: "تعديل النتيجة"
+  label_all_meetings: "جميع الاجتماعات"
+  label_attended: "حضر"
+  label_attended_user: "المستخدم الحاضر"
+  label_backlog_clear: "إفراغ القائمة المعلقة"
+  label_backlog_clear_button: "إفراغ الكل"
+  label_created_by_me: "من إنشائي"
+  label_existing_work_package: "حزمة عمل قائمة"
   label_icalendar: إرسال iCalendar
-  label_icalendar_download: Download iCalendar event
+  label_icalendar_download: "تنزيل حدث iCalendar"
   label_initial_meeting_details: الاجتماع
-  label_invitations: Invitations
-  label_invited_user: Invited user
-  label_involvement: Involvement
+  label_invitations: "الدعوات"
+  label_invited_user: "المستخدم المدعو"
+  label_involvement: "المشاركة"
   label_meeting: الاجتماع
-  label_meeting_actions: Meeting actions
+  label_meeting_actions: "إجراءات الاجتماع"
   label_meeting_agenda: جدول الأعمال
   label_meeting_agenda_close: أغلِق جدول الأعمال للبدء في محضر الجلسة
-  label_meeting_close: مُغلق
-  label_meeting_close_action: Close meeting
-  label_meeting_create: Create meeting
-  label_meeting_create_from_template: Create meeting from template
-  label_meeting_created_by: أنشئ بواسطة
-  label_meeting_date_and_time: Date and time
+  label_meeting_close: "مغلق"
+  label_meeting_close_action: "إغلاق الاجتماع"
+  label_meeting_create: "إنشاء اجتماع"
+  label_meeting_create_from_template: "إنشاء اجتماع من قالب"
+  label_meeting_created_by: أُنشئ بواسطة
+  label_meeting_date_and_time: "التاريخ والوقت"
   label_meeting_date_time: التاريخ/الوقت
-  label_meeting_delete: Delete meeting
-  label_meeting_details: Meeting details
-  label_meeting_details_edit: Edit meeting details
+  label_meeting_delete: "حذف الاجتماع"
+  label_meeting_details: "تفاصيل الاجتماع"
+  label_meeting_details_edit: "تعديل تفاصيل الاجتماع"
   label_meeting_diff: الاختلاف
-  label_meeting_duplicate: Duplicate meeting
-  label_meeting_edit: تحرير الاجتماع
-  label_meeting_edit_title: Edit meeting title
-  label_meeting_empty_action: Add agenda item
-  label_meeting_in_progress_action: Start meeting
-  label_meeting_index_delete: احذف
-  label_meeting_index_later: Next week and later
-  label_meeting_index_this_week: Later this week
+  label_meeting_duplicate: "تكرار الاجتماع"
+  label_meeting_edit: تعديل الاجتماع
+  label_meeting_edit_title: "تعديل عنوان الاجتماع"
+  label_meeting_empty_action: "إضافة بند جدول أعمال"
+  label_meeting_in_progress_action: "بدء الاجتماع"
+  label_meeting_index_delete: "حذف"
+  label_meeting_index_later: "الأسبوع المقبل وما بعده"
+  label_meeting_index_this_week: "لاحقًا هذا الأسبوع"
   label_meeting_index_today: اليوم
-  label_meeting_index_tomorrow: Tomorrow
-  label_meeting_last_updated: Last updated
+  label_meeting_index_tomorrow: "غدًا"
+  label_meeting_last_updated: "آخر تحديث"
   label_meeting_minutes: محضر الجلسة
   label_meeting_more:
-    zero: There are %{count} more meetings.
-    one: There is %{count} more meeting.
-    two: There are %{count} more meetings.
-    few: There are %{count} more meetings.
-    many: There are %{count} more meetings.
-    other: There are %{count} more meetings.
+    zero: "لا توجد اجتماعات إضافية."
+    one: "يوجد %{count} اجتماع إضافي."
+    two: "يوجد اجتماعان إضافيان."
+    few: "توجد %{count} اجتماعات إضافية."
+    many: "يوجد %{count} اجتماعًا إضافيًا."
+    other: "يوجد %{count} اجتماع إضافي."
   label_meeting_new: اجتماع جديد
-  label_meeting_new_dynamic: New one-time meeting
-  label_meeting_new_recurring: New recurring meeting
+  label_meeting_new_dynamic: "اجتماع جديد لمرة واحدة"
+  label_meeting_new_recurring: "اجتماع متكرر جديد"
   label_meeting_open: مفتوح
-  label_meeting_open_action: Open meeting
-  label_meeting_open_this_meeting: Open this meeting
+  label_meeting_open_action: "فتح الاجتماع"
+  label_meeting_open_this_meeting: "فتح هذا الاجتماع"
   label_meeting_plural: الاجتماعات
-  label_meeting_reload: Reload
-  label_meeting_reopen_action: Reopen meeting
-  label_meeting_selection_caption: It is only possible to add this work package to an upcoming or an ongoing meeting.
-  label_meeting_send_updates: Send email calendar invite and updates
-  label_meeting_send_updates_caption: Send out email invites to all participants of this meeting
-  label_meeting_series: Meeting series
-  label_meeting_series_details: Meeting series details
-  label_meeting_state: Meeting status
-  label_meeting_state_agenda_created: Agenda created
-  label_meeting_state_cancelled: Cancelled
+  label_meeting_reload: "إعادة التحميل"
+  label_meeting_reopen_action: "إعادة فتح الاجتماع"
+  label_meeting_selection_caption: "لا يمكن إضافة حزمة العمل هذه إلا إلى اجتماع قادم أو جارٍ."
+  label_meeting_send_updates: "إرسال دعوة التقويم والتحديثات بالبريد الإلكتروني"
+  label_meeting_send_updates_caption: "إرسال دعوات بريد إلكتروني إلى جميع المشاركين في هذا الاجتماع"
+  label_meeting_series: "سلسلة الاجتماعات"
+  label_meeting_series_details: "تفاصيل سلسلة الاجتماعات"
+  label_meeting_state: "حالة الاجتماع"
+  label_meeting_state_agenda_created: "أُنشئ جدول الأعمال"
+  label_meeting_state_cancelled: "ملغى"
   label_meeting_state_closed: مغلق
-  label_meeting_state_draft: Draft
-  label_meeting_state_in_progress: بصدد الإنجاز
+  label_meeting_state_draft: "مسودة"
+  label_meeting_state_in_progress: "جارٍ"
   label_meeting_state_open: مفتوح
-  label_meeting_state_planned: مُخَطَّط
-  label_meeting_state_skipped: Skipped
-  label_meeting_template: Template
-  label_meeting_template_create: Create template
-  label_meeting_template_delete: Delete template
-  label_meeting_template_edit: Edit template
-  label_meeting_template_new: New template
-  label_meeting_template_sharing: Sharing
-  label_meeting_template_sharing_descendants: With subprojects
-  label_meeting_template_sharing_none: Only with this project
-  label_meeting_template_sharing_system: With all projects
-  label_meeting_templates: Templates
-  label_my_meetings: My meetings
+  label_meeting_state_planned: "مخطط"
+  label_meeting_state_skipped: "تم تخطيه"
+  label_meeting_template: "القالب"
+  label_meeting_template_create: "إنشاء قالب"
+  label_meeting_template_delete: "حذف القالب"
+  label_meeting_template_edit: "تعديل القالب"
+  label_meeting_template_new: "قالب جديد"
+  label_meeting_template_sharing: "المشاركة"
+  label_meeting_template_sharing_descendants: "مع المشاريع الفرعية"
+  label_meeting_template_sharing_none: "مع هذا المشروع فقط"
+  label_meeting_template_sharing_system: "مع جميع المشاريع"
+  label_meeting_templates: "القوالب"
+  label_my_meetings: "اجتماعاتي"
   label_notify: إرسال للمراجعة
-  label_past_invitations: Past invitations
-  label_past_meetings: Past meetings
-  label_past_meetings_short: Past
-  label_recurring_filter: Recurring filter
-  label_recurring_meeting_cancel: Cancel this occurrence
-  label_recurring_meeting_create: مفتوح
-  label_recurring_meeting_delete: Delete occurrence
-  label_recurring_meeting_duplicate: Duplicate as a one-time meeting
+  label_past_invitations: "الدعوات السابقة"
+  label_past_meetings: "الاجتماعات السابقة"
+  label_past_meetings_short: "السابقة"
+  label_recurring_filter: "تصفية التكرار"
+  label_recurring_meeting_cancel: "إلغاء هذا الموعد"
+  label_recurring_meeting_create: فتح
+  label_recurring_meeting_delete: "حذف الموعد"
+  label_recurring_meeting_duplicate: "تكرار كاجتماع لمرة واحدة"
   label_recurring_meeting_more:
-    zero: There are %{count} more scheduled meetings (%{schedule}).
-    one: There is %{count} more scheduled meeting (%{schedule}).
-    two: There are %{count} more scheduled meetings (%{schedule}).
-    few: There are %{count} more scheduled meetings (%{schedule}).
-    many: There are %{count} more scheduled meetings (%{schedule}).
-    other: There are %{count} more scheduled meetings (%{schedule}).
+    zero: "لا توجد اجتماعات مجدولة إضافية (%{schedule})."
+    one: "يوجد %{count} اجتماع مجدول إضافي (%{schedule})."
+    two: "يوجد اجتماعان مجدولان إضافيان (%{schedule})."
+    few: "توجد %{count} اجتماعات مجدولة إضافية (%{schedule})."
+    many: "يوجد %{count} اجتماعًا مجدولًا إضافيًا (%{schedule})."
+    other: "يوجد %{count} اجتماع مجدول إضافي (%{schedule})."
   label_recurring_meeting_more_past:
-    zero: There are %{count} more past meetings.
-    one: There is %{count} more past meeting.
-    two: There are %{count} more past meetings.
-    few: There are %{count} more past meetings.
-    many: There are %{count} more past meetings.
-    other: There are %{count} more past meetings.
-  label_recurring_meeting_new: New recurring meeting
-  label_recurring_meeting_next_occurrence: Next occurrence
-  label_recurring_meeting_no_end_date: There are more scheduled meetings (%{schedule}).
-  label_recurring_meeting_part_of: Part of a meeting series
-  label_recurring_meeting_plural: Recurring meetings
-  label_recurring_meeting_restore: Restore this occurrence
-  label_recurring_meeting_schedule: Schedule
-  label_recurring_meeting_series_create: Create meeting series
-  label_recurring_meeting_series_delete: Delete meeting series
-  label_recurring_meeting_series_edit: Edit meeting series
-  label_recurring_meeting_series_end: End meeting series
-  label_recurring_meeting_series_end_now: End series now
-  label_recurring_meeting_show_more: Show more
-  label_recurring_meeting_view: View meeting series
-  label_section_rename: Rename section
-  label_section_selection_caption: Choose a particular section of the agenda or add it to the backlog.
-  label_series_backlog: Series backlog
-  label_series_backlog_clear_title: Clear series backlog?
+    zero: "لا توجد اجتماعات سابقة إضافية."
+    one: "يوجد %{count} اجتماع سابق إضافي."
+    two: "يوجد اجتماعان سابقان إضافيان."
+    few: "توجد %{count} اجتماعات سابقة إضافية."
+    many: "يوجد %{count} اجتماعًا سابقًا إضافيًا."
+    other: "يوجد %{count} اجتماع سابق إضافي."
+  label_recurring_meeting_new: "اجتماع متكرر جديد"
+  label_recurring_meeting_next_occurrence: "الموعد التالي"
+  label_recurring_meeting_no_end_date: "توجد المزيد من الاجتماعات المجدولة (%{schedule})."
+  label_recurring_meeting_part_of: "جزء من سلسلة اجتماعات"
+  label_recurring_meeting_plural: "اجتماعات متكررة"
+  label_recurring_meeting_restore: "استعادة هذا الموعد"
+  label_recurring_meeting_schedule: "الجدول الزمني"
+  label_recurring_meeting_series_create: "إنشاء سلسلة اجتماعات"
+  label_recurring_meeting_series_delete: "حذف سلسلة الاجتماعات"
+  label_recurring_meeting_series_edit: "تعديل سلسلة الاجتماعات"
+  label_recurring_meeting_series_end: "إنهاء سلسلة الاجتماعات"
+  label_recurring_meeting_series_end_now: "إنهاء السلسلة الآن"
+  label_recurring_meeting_show_more: "عرض المزيد"
+  label_recurring_meeting_view: "عرض سلسلة الاجتماعات"
+  label_section_rename: "إعادة تسمية القسم"
+  label_section_selection_caption: "اختر قسمًا معينًا من جدول الأعمال أو أضفه إلى القائمة المعلقة."
+  label_series_backlog: "القائمة المعلقة للسلسلة"
+  label_series_backlog_clear_title: "إفراغ القائمة المعلقة للسلسلة؟"
   label_start_date: تاريخ البدء
-  label_subscribe_icalendar: Subscribe to calendar
-  label_template: Template
+  label_subscribe_icalendar: "الاشتراك في التقويم"
+  label_template: "القالب"
   label_time_zone: المنطقة الزمنية
-  label_upcoming_meetings: Upcoming meetings
-  label_upcoming_meetings_short: Upcoming
+  label_upcoming_meetings: "الاجتماعات القادمة"
+  label_upcoming_meetings_short: "القادمة"
   label_version: النسخة
-  label_view_meeting: View meeting
-  label_view_meeting_series: View meeting series
-  label_write_outcome: Write outcome
+  label_view_meeting: "عرض الاجتماع"
+  label_view_meeting_series: "عرض سلسلة الاجتماعات"
+  label_write_outcome: "كتابة نتيجة"
   meeting:
     agenda_sorting:
-      change: Change sorting mode
-      current_mode: Currently in %{mode} mode.
-      invalid_reaction: Only upvotes and downvotes are allowed on agenda items.
-      manual: Manual
-      manual_description: You can manually arrange agenda items in any order you like by dragging and dropping them up or down.
-      manual_order_disabled: Agenda items are ordered by votes. Switch to manual sorting to reorder them.
-      remove_thumbs_down: Remove downvote
-      remove_thumbs_up: Remove upvote
-      sidebar_title: Agenda sorting
-      sorted_by_votes: Agenda sorted by votes.
-      thumbs_down: Downvote
-      thumbs_up: Upvote
-      title: Sorting mode
-      vote_based: Vote-based
-      vote_based_description: 'Participants can vote agenda items up or down. Items with the most votes are put on top within each section. Sections remain manually sorted.
-
-        '
-      votes: 'Votes: %{count}'
+      change: "تغيير وضع الترتيب"
+      current_mode: "الوضع الحالي: %{mode}."
+      invalid_reaction: "لا يُسمح إلا بالأصوات المؤيدة والمعارضة على بنود جدول الأعمال."
+      manual: "يدوي"
+      manual_description: "يمكنك ترتيب بنود جدول الأعمال يدويًا بأي ترتيب تريده عبر سحبها وإفلاتها للأعلى أو للأسفل."
+      manual_order_disabled: "بنود جدول الأعمال مرتبة حسب الأصوات. بدّل إلى الترتيب اليدوي لإعادة ترتيبها."
+      remove_thumbs_down: "إزالة التصويت المعارض"
+      remove_thumbs_up: "إزالة التصويت المؤيد"
+      sidebar_title: "ترتيب جدول الأعمال"
+      sorted_by_votes: "جدول الأعمال مرتب حسب الأصوات."
+      thumbs_down: "تصويت معارض"
+      thumbs_up: "تصويت مؤيد"
+      title: "وضع الترتيب"
+      vote_based: "حسب الأصوات"
+      vote_based_description: "يمكن للمشاركين التصويت على بنود جدول الأعمال تأييدًا أو معارضة. توضع البنود الأعلى أصواتًا في المقدمة ضمن كل قسم. تبقى الأقسام مرتبة يدويًا.\n"
+      votes: "الأصوات: %{count}"
     attachments:
-      onetime_template: These attached files will be included in all future meetings using this template.
-      series_template: These attached files will be included in all future meetings in the series.
-      text: Attached files are available to all meeting participants. You can also drag and drop these into agenda item notes.
+      onetime_template: "ستُدرج هذه الملفات المرفقة في جميع الاجتماعات المستقبلية التي تستخدم هذا القالب."
+      series_template: "ستُدرج هذه الملفات المرفقة في جميع الاجتماعات المستقبلية في السلسلة."
+      text: "الملفات المرفقة متاحة لجميع المشاركين في الاجتماع. يمكنك أيضًا سحبها وإفلاتها في ملاحظات بنود جدول الأعمال."
     blankslate:
-      desc: You can create a new meeting or change filter criteria
-      title: There are no meetings to display
+      desc: "يمكنك إنشاء اجتماع جديد أو تغيير معايير التصفية"
+      title: "لا توجد اجتماعات لعرضها"
     cancel:
-      reason_caption: This will be included in the cancellation email sent to participants when notifications are enabled.
-      reason_label: Reason for cancellation
-    copied: 'نسخ من الاجتماع #%{id}'
+      reason_caption: "سيُدرج هذا في رسالة الإلغاء المرسلة إلى المشاركين عند تفعيل الإشعارات."
+      reason_label: "سبب الإلغاء"
+    copied: "نُسخ من الاجتماع #%{id}"
     copy:
-      agenda: Copy agenda
-      agenda_items: Copy agenda items
-      agenda_text: Copy the agenda of the old meeting
-      attachments: Copy attachments
-      attachments_text: Copy over all attached files to the new meeting
-      participants: Copy list of participants
-      title: 'Copy meeting: %{title}'
-      to_clipboard: Copy link to clipboard
+      agenda: "نسخ جدول الأعمال"
+      agenda_items: "نسخ بنود جدول الأعمال"
+      agenda_text: "نسخ جدول أعمال الاجتماع القديم"
+      attachments: "نسخ المرفقات"
+      attachments_text: "نسخ جميع الملفات المرفقة إلى الاجتماع الجديد"
+      participants: "نسخ قائمة المشاركين"
+      title: "نسخ الاجتماع: %{title}"
+      to_clipboard: "نسخ الرابط إلى الحافظة"
     delete_dialog:
       occurrence:
-        confirm_button: Cancel occurrence
-        confirmation_message_html: 'Any meeting information not in the template will be lost. Do you want to continue?
-
-          '
-        heading: Cancel this meeting occurrence?
-        title: Cancel meeting occurrence
+        confirm_button: "إلغاء الموعد"
+        confirmation_message_html: "ستفقد أي معلومات عن الاجتماع غير موجودة في القالب.\nهل تريد المتابعة؟\n"
+        heading: "إلغاء موعد الاجتماع هذا؟"
+        title: "إلغاء موعد الاجتماع"
       occurrence_past:
-        confirm_button: Delete occurrence
-        confirmation_message_html: 'This action is not reversible. Please proceed with caution.
-
-          '
-        heading: Delete this occurrence?
-        title: Delete occurrence
+        confirm_button: "حذف الموعد"
+        confirmation_message_html: "لا يمكن التراجع عن هذا الإجراء. يرجى المتابعة بحذر.\n"
+        heading: "حذف هذا الموعد؟"
+        title: "حذف الموعد"
       one_time:
-        confirmation_message_html: 'This action is not reversible. Please proceed with caution.
-
-          '
-        heading: Delete this meeting?
+        confirmation_message_html: "لا يمكن التراجع عن هذا الإجراء. يرجى المتابعة بحذر.\n"
+        heading: "حذف هذا الاجتماع؟"
         template:
-          confirmation_message_html: 'This action is not reversible. Please proceed with caution. Existing meetings that were created using this template will not be affected.
-
-            '
-          heading: Delete this template?
-          title: Delete template
-        title: Delete meeting
+          confirmation_message_html: "لا يمكن التراجع عن هذا الإجراء. يرجى المتابعة بحذر. لن تتأثر الاجتماعات القائمة التي أُنشئت باستخدام هذا القالب.\n"
+          heading: "حذف هذا القالب؟"
+          title: "حذف القالب"
+        title: "حذف الاجتماع"
     email:
       cancelled:
-        date_time: Scheduled date/time
-        header: 'Cancelled: Meeting ''%{title}'''
-        header_occurrence: 'Cancelled: Meeting occurrence ''%{title}'''
-        header_series: 'Cancelled: Meeting series ''%{title}'''
-        reason: Reason for cancellation
-        summary: "'%{title}' has been cancelled by %{actor}, or you have been removed as a participant"
-        summary_occurrence: An occurrence of '%{title}' has been cancelled by %{actor}, or you have been removed as a participant
-        summary_series: Meeting series '%{title}' has been cancelled by %{actor}, or you have been removed as a participant
+        date_time: "التاريخ/الوقت المجدول"
+        header: "ملغى: الاجتماع '%{title}'"
+        header_occurrence: "ملغى: موعد الاجتماع '%{title}'"
+        header_series: "ملغى: سلسلة الاجتماعات '%{title}'"
+        reason: "سبب الإلغاء"
+        summary: "ألغى %{actor} الاجتماع '%{title}'، أو أُزلت من قائمة المشاركين"
+        summary_occurrence: "ألغى %{actor} موعدًا من '%{title}'، أو أُزلت من قائمة المشاركين"
+        summary_series: "ألغى %{actor} سلسلة الاجتماعات '%{title}'، أو أُزلت من قائمة المشاركين"
       ended:
-        header_series: 'Ended: Meeting series ''%{title}'''
-        summary_series: Meeting series '%{title}' has been ended by %{actor}
+        header_series: "انتهت: سلسلة الاجتماعات '%{title}'"
+        summary_series: "أنهى %{actor} سلسلة الاجتماعات '%{title}'"
       invited:
-        summary: "%{actor} has sent you an invitation for the meeting '%{title}'"
-      open_meeting_link: Open meeting
-      open_my_meetings_link: Go to My meetings
-      send_emails: Email participants
-      send_invitation_emails: 'Send an email invitation immediately to the participants selected above. You can also do this manually at any time later.
-
-        '
-      send_invitation_emails_structured: Send an email invitation immediately to all participants. You can also do this manually at any time later.
+        summary: "أرسل إليك %{actor} دعوة لحضور الاجتماع '%{title}'"
+      open_meeting_link: "فتح الاجتماع"
+      open_my_meetings_link: "الانتقال إلى اجتماعاتي"
+      send_emails: "مراسلة المشاركين بالبريد الإلكتروني"
+      send_invitation_emails: "إرسال دعوة بريد إلكتروني فورًا إلى المشاركين المحددين أعلاه. يمكنك أيضًا فعل ذلك يدويًا في أي وقت لاحق.\n"
+      send_invitation_emails_structured: "إرسال دعوة بريد إلكتروني فورًا إلى جميع المشاركين. يمكنك أيضًا فعل ذلك يدويًا في أي وقت لاحق."
       series:
-        summary: "%{actor} has invited you to a new meeting series '%{title}'"
-        title: "[%{project_name}] Meeting series '%{title}'"
+        summary: "دعاك %{actor} إلى سلسلة اجتماعات جديدة '%{title}'"
+        title: "[%{project_name}] سلسلة الاجتماعات '%{title}'"
       series_updated:
-        new_schedule: New schedule
-        old_schedule: Old schedule
-        summary: Meeting series '%{title}' has been updated by %{actor}
-        title: "[%{project_name}] Meeting series '%{title}' has been updated"
+        new_schedule: "الجدول الجديد"
+        old_schedule: "الجدول القديم"
+        summary: "حدّث %{actor} سلسلة الاجتماعات '%{title}'"
+        title: "[%{project_name}] حُدّثت سلسلة الاجتماعات '%{title}'"
       updated:
-        added_participants: Added
-        body: The meeting '%{title}' has been updated by %{actor}.
-        header: Meeting '%{title}' has been updated
-        new_date_time: New date/time
-        new_location: New location
-        new_title: New title
-        old_date_time: Old date/time
-        old_location: Old location
-        old_title: Old title
-        removed_participants: Removed
-        summary: Meeting '%{title}' has been updated by %{actor}
+        added_participants: "المضافون"
+        body: "حدّث %{actor} الاجتماع '%{title}'."
+        header: "حُدّث الاجتماع '%{title}'"
+        new_date_time: "التاريخ/الوقت الجديد"
+        new_location: "الموقع الجديد"
+        new_title: "العنوان الجديد"
+        old_date_time: "التاريخ/الوقت القديم"
+        old_location: "الموقع القديم"
+        old_title: "العنوان القديم"
+        removed_participants: "المحذوفون"
+        summary: "حدّث %{actor} الاجتماع '%{title}'"
     export:
       minutes:
         author: المؤلف
         date: التاريخ
-        footer_page_numbers: P. %{current_page} of %{total_pages}
+        footer_page_numbers: "ص. %{current_page} من %{total_pages}"
         location: الموقع
         time: الوقت
         title: محضر الجلسة
-      your_meeting_export: Meeting is being exported
+      your_meeting_export: "جارٍ تصدير الاجتماع"
     export_pdf_dialog:
       author:
-        caption: The author of the minutes will be displayed in the subtitle.
+        caption: "سيظهر مؤلف المحضر في العنوان الفرعي."
         label: المؤلف
-      description: Generate a printable PDF file of this meeting at the current state.
+      description: "إنشاء ملف PDF قابل للطباعة لهذا الاجتماع بحالته الحالية."
       first_page_header_left:
-        caption: This text will appear on the first page at the left of the header.
-        label: First page header left
+        caption: "سيظهر هذا النص في الصفحة الأولى على يسار الترويسة."
+        label: "يسار ترويسة الصفحة الأولى"
       footer_text:
-        caption: This text will appear on every page at the center of the footer.
-        label: Footer text
+        caption: "سيظهر هذا النص في كل صفحة في منتصف التذييل."
+        label: "نص التذييل"
       include_attachments:
-        caption: A list containing the filenames of attachments will be appended at the end.
-        label: Include list of attachments
+        caption: "ستُلحق في النهاية قائمة بأسماء ملفات المرفقات."
+        label: "تضمين قائمة المرفقات"
       include_backlog:
-        caption: Backlog elements are not normally considered part of a meeting occurrence but you can choose to include them.
-        label: Include backlog
+        caption: "عادةً لا تُعد عناصر القائمة المعلقة جزءًا من موعد الاجتماع، لكن يمكنك اختيار تضمينها."
+        label: "تضمين القائمة المعلقة"
       include_outcomes:
-        caption: If your agenda outcomes contain confidential information, you can choose to not include them in the export.
-        label: Include agenda outcomes
+        caption: "إذا كانت نتائج جدول الأعمال تتضمن معلومات سرية، يمكنك اختيار عدم تضمينها في التصدير."
+        label: "تضمين نتائج جدول الأعمال"
       include_participants:
-        caption: A list of participants will be preset above the meeting agenda.
-        label: Include list of participants
-      submit_button: تحميل
+        caption: "ستُعرض قائمة المشاركين قبل جدول أعمال الاجتماع."
+        label: "تضمين قائمة المشاركين"
+      submit_button: "تنزيل"
       templates:
         default:
-          caption: The default template is suitable for most meetings and represent the current state.
+          caption: "القالب الافتراضي مناسب لمعظم الاجتماعات ويعكس الحالة الحالية."
           label: الافتراضي
         minutes:
-          caption: The minutes template is suitable for closed and archived meetings.
+          caption: "قالب المحضر مناسب للاجتماعات المغلقة والمؤرشفة."
           label: محضر الجلسة
-      title: Export PDF
+      title: "تصدير PDF"
     ical_response:
-      meeting_not_found: Meeting not found for the given UID.
-      update_failed: Could not update participation status.
-    label_export_pdf: Export PDF
-    label_mail_all_participants: Send email invite to participants
+      meeting_not_found: "لم يُعثر على اجتماع لمعرّف UID المعطى."
+      update_failed: "تعذر تحديث حالة المشاركة."
+    label_export_pdf: "تصدير PDF"
+    label_mail_all_participants: "إرسال دعوة بريد إلكتروني إلى المشاركين"
     notifications:
       dialog:
         confirm_label:
-          disable: Disable email updates
-          enable: Enable email updates
+          disable: "تعطيل تحديثات البريد الإلكتروني"
+          enable: "تفعيل تحديثات البريد الإلكتروني"
         message:
-          disable: If they already had an invite for this meeting, it might no longer be accurate.
-          enable: Once enabled, an email will be sent out immediately to all participants.
+          disable: "إذا كانت لديهم دعوة لهذا الاجتماع، فقد لا تعود صحيحة."
+          enable: "بمجرد التفعيل، سيُرسل بريد إلكتروني فورًا إلى جميع المشاركين."
         title:
-          disable: Disable email calendar updates?
-          enable: Enable email calendar updates?
-      disabled: Participants will not receive email updates informing them of changes to the date, time or list of participants.
-      enabled: All participants will receive updated calendar invites informing them of changes to date, time or list of participants.
+          disable: "تعطيل تحديثات التقويم بالبريد الإلكتروني؟"
+          enable: "تفعيل تحديثات التقويم بالبريد الإلكتروني؟"
+      disabled: "لن يتلقى المشاركون تحديثات بريدية لإعلامهم بالتغييرات في التاريخ أو الوقت أو قائمة المشاركين."
+      enabled: "سيتلقى جميع المشاركون دعوات تقويم محدثة لإعلامهم بالتغييرات في التاريخ أو الوقت أو قائمة المشاركين."
       sidepanel:
         description:
-          change_via_template: To change this, edit the series template.
-        title: Email calendar updates
+          change_via_template: "لتغيير هذا، حرّر قالب السلسلة."
+        title: "تحديثات التقويم بالبريد الإلكتروني"
     participants:
       blankslate:
-        description: There are no participants yet.
-        heading: No participants
+        description: "لا يوجد مشاركون بعد."
+        heading: "لا يوجد مشاركون"
       label:
-        apply_to_upcoming_meetings: Apply these changes to all upcoming meetings in this series
-        attended: Attended
-        manage_participants: Manage participants
-        mark_all_as_attended: Mark all as attended
-        mark_as_attended: Mark as attended
-        no_participants: No participants
+        apply_to_upcoming_meetings: "تطبيق هذه التغييرات على جميع الاجتماعات القادمة في هذه السلسلة"
+        attended: "حضر"
+        manage_participants: "إدارة المشاركين"
+        mark_all_as_attended: "وضع علامة حضور على الكل"
+        mark_as_attended: "وضع علامة حضور"
+        no_participants: "لا يوجد مشاركون"
         participants: المشاركون
-        remove_participant: Remove participant
-        show_all: إظهار الجميع
+        remove_participant: "إزالة مشارك"
+        show_all: عرض الكل
       text:
-        manage_participants: Search for and add project members as participants to this meeting.
-        search_for_members: Search for project members
-        template: These participants will be invited automatically to all future meetings as they are created.
+        manage_participants: "ابحث عن أعضاء المشروع وأضفهم كمشاركين في هذا الاجتماع."
+        search_for_members: "البحث عن أعضاء المشروع"
+        template: "سيُدعى هؤلاء المشاركون تلقائيًا إلى جميع الاجتماعات المستقبلية فور إنشائها."
     presentation_mode:
-      button_present: Present
-      current_item: Current item
-      exit: Exit presentation
-      next: Next
-      no_items: No agenda items
-      no_items_flash: There are no agenda items to present.
-      previous: Previous
-      slide_progress: Slide %{current}/%{total}
-      title: Presentation Mode
-      total_items: "%{current} of %{total}"
+      button_present: "عرض"
+      current_item: "البند الحالي"
+      exit: "الخروج من العرض"
+      next: "التالي"
+      no_items: "لا توجد بنود في جدول الأعمال"
+      no_items_flash: "لا توجد بنود جدول أعمال للعرض."
+      previous: "السابق"
+      slide_progress: "الشريحة %{current}/%{total}"
+      title: "وضع العرض التقديمي"
+      total_items: "%{current} من %{total}"
     types:
-      one_time: One-time
-      recurring: Recurring
-      recurring_text: Create meeting series with dynamic template for each occurrence.
-      structured_text: Organize your meeting as a dynamic list of agenda items, optionally linking them to a work package.
-      structured_text_copy: Copying a meeting will currently not copy the associated meeting agenda items, just the details
+      one_time: "لمرة واحدة"
+      recurring: "متكرر"
+      recurring_text: "إنشاء سلسلة اجتماعات بقالب ديناميكي لكل موعد."
+      structured_text: "نظّم اجتماعك كقائمة ديناميكية من بنود جدول الأعمال، مع إمكانية ربطها بحزمة عمل."
+      structured_text_copy: "نسخ اجتماع لن ينسخ حاليًا بنود جدول الأعمال المرتبطة به، بل التفاصيل فقط"
     widgets:
       blankslate:
-        description: Upcoming meetings you are participating in will appear here.
-        heading: No upcoming meetings
-      view_details: View all meetings
+        description: "ستظهر هنا الاجتماعات القادمة التي تشارك فيها."
+        heading: "لا توجد اجتماعات قادمة"
+      view_details: "عرض جميع الاجتماعات"
   meeting_participant:
     participation_status:
-      accepted: Accepted
-      declined: Declined
-      needs_action: No response
-      tentative: Maybe
-      unknown: Unknown
+      accepted: "مقبول"
+      declined: "مرفوض"
+      needs_action: "يحتاج استجابة"
+      tentative: "ربما"
+      unknown: "غير معروف"
   meeting_section:
-    delete_confirmation: Deleting the section will also delete all of its agenda items. Are you sure you want to do this?
-    empty_text: Drag items here or create a new one
-    placeholder_title: New section
-    untitled_title: Untitled section
+    delete_confirmation: "سيؤدي حذف القسم إلى حذف جميع بنود جدول أعماله أيضًا. هل أنت متأكد من المتابعة؟"
+    empty_text: "اسحب البنود هنا أو أنشئ بندًا جديدًا"
+    placeholder_title: "قسم جديد"
+    untitled_title: "قسم بلا عنوان"
   my:
     access_token:
       created_dialog:
         token/ical_meeting:
-          body: Treat the following URL as you would a password. Anyone who has access to it can view all your meetings.
-          title: An iCal meeting subscription token has been generated
+          body: "عامل عنوان URL التالي كما تعامل كلمة مرور. أي شخص يطلع عليه يمكنه عرض جميع اجتماعاتك."
+          title: "تم إنشاء رمز اشتراك اجتماعات iCal"
       dialog:
         token/ical_meeting:
-          create_button: Create subscription
-          dialog_body: This token will generate an iCal subscription URL that lets you view all your meetings in an external calendar application.
-          dialog_title: New iCal subscription token for meetings
-          name_caption: You can name it after where you will use it, such as "My phone" or "Work computer".
-          name_label: Token name
+          create_button: "إنشاء اشتراك"
+          dialog_body: "سينشئ هذا الرمز عنوان URL لاشتراك iCal يتيح لك عرض جميع اجتماعاتك في تطبيق تقويم خارجي."
+          dialog_title: "رمز اشتراك iCal جديد للاجتماعات"
+          name_caption: "يمكنك تسميته باسم المكان الذي ستستخدمه فيه، مثل \"هاتفي\" أو \"حاسوب العمل\"."
+          name_label: "اسم الرمز"
       revocation:
         token/ical_meeting:
-          notice_failure: 'Failed to revoke iCalendar meeting subscription: %{error}'
-          notice_success: The iCalendar meeting subscription has been revoked successfully.
+          notice_failure: "فشل إلغاء اشتراك اجتماعات iCalendar: %{error}"
+          notice_success: "تم إلغاء اشتراك اجتماعات iCalendar بنجاح."
   my_account:
     access_tokens:
       token/ical_meeting:
-        add_button: Subscribe to calendar
-        blank_description: You can create one using the button below.
-        blank_title: No iCalendar meeting token
-        disabled_text: iCalendar meeting subscriptions are not enabled by the administrator. Please contact your administrator to use this feature.
-        table_title: iCalendar meeting tokens
-        text_hint: iCalendar meeting tokens allow users to subscribe to all their meetings and view up-to-date meeting information in external clients.
-        title: iCalendar for meetings
-  notice_meeting_template_created: Template successfully created
-  notice_meeting_updated: This page has been updated by someone else. Reload to view changes.
-  notice_successful_notification: Email calendar update sent to all participants
-  notice_timezone_missing: لم يتم تعيين المنطقة الزمنية و%{zone} مُفترض. لاختيار منطقتك الزمنية، من فضلك اضغط هنا.
+        add_button: "الاشتراك في التقويم"
+        blank_description: "يمكنك إنشاء واحد باستخدام الزر أدناه."
+        blank_title: "لا يوجد رمز اجتماعات iCalendar"
+        disabled_text: "اشتراكات اجتماعات iCalendar غير مفعلة من قبل المدير. يرجى التواصل مع المدير لاستخدام هذه الميزة."
+        table_title: "رموز اجتماعات iCalendar"
+        text_hint: "تتيح رموز اجتماعات iCalendar للمستخدمين الاشتراك في جميع اجتماعاتهم وعرض معلومات الاجتماعات المحدثة في العملاء الخارجيين."
+        title: "iCalendar للاجتماعات"
+  notice_meeting_template_created: "تم إنشاء القالب بنجاح"
+  notice_meeting_updated: "حدّث شخص آخر هذه الصفحة. أعد التحميل لعرض التغييرات."
+  notice_successful_notification: "أُرسل تحديث التقويم بالبريد الإلكتروني إلى جميع المشاركين"
+  notice_timezone_missing: "لم تُعيّن منطقة زمنية ويُفترض %{zone}. لاختيار منطقتك الزمنية، يرجى الضغط هنا."
   permission_create_meetings: إنشاء الاجتماعات
-  permission_delete_meetings: إلغاء الاجتماعات
+  permission_delete_meetings: حذف الاجتماعات
   permission_edit_meetings: تعديل الاجتماعات
   permission_manage_agendas: إدارة جداول الأعمال
-  permission_manage_agendas_explanation: Allows creating, editing and removing agenda items
-  permission_manage_outcomes: Manage outcomes
-  permission_send_meeting_invites_and_outcomes: Send meeting invites and outcomes to participants
+  permission_manage_agendas_explanation: "يسمح بإنشاء بنود جدول الأعمال وتعديلها وإزالتها"
+  permission_manage_outcomes: "إدارة النتائج"
+  permission_send_meeting_invites_and_outcomes: "إرسال دعوات الاجتماعات والنتائج إلى المشاركين"
   permission_view_meetings: عرض الاجتماعات
-  placeholder_meeting_template_no_templates_for_project: No templates available for this project
-  placeholder_meeting_template_select_project_first: Select a project first
-  placeholder_section_select_meeting_first: Meeting selection is required first
+  placeholder_meeting_template_no_templates_for_project: "لا توجد قوالب متاحة لهذا المشروع"
+  placeholder_meeting_template_select_project_first: "اختر مشروعًا أولًا"
+  placeholder_section_select_meeting_first: "يجب اختيار اجتماع أولًا"
   plugin_openproject_meeting:
-    description: This module adds functions to support project meetings to OpenProject. Meetings can be scheduled selecting invitees from the same project to take part in the meeting. An agenda can be created and sent to the invitees. After the meeting, attendees can be selected and minutes can be created based on the agenda. Finally, the minutes can be sent to all attendees and invitees.
-    name: OpenProject Meeting
+    description: "تضيف هذه الوحدة وظائف لدعم اجتماعات المشاريع في OpenProject. يمكن جدولة الاجتماعات باختيار المدعوين من المشروع نفسه للمشاركة في الاجتماع. ويمكن إنشاء جدول أعمال وإرساله إلى المدعوين. وبعد الاجتماع، يمكن تحديد الحاضرين وإنشاء محضر بناءً على جدول الأعمال. وأخيرًا، يمكن إرسال المحضر إلى جميع الحاضرين والمدعوين."
+    name: "OpenProject Meeting"
   project_module_meetings: الاجتماعات
   recurring_meeting:
-    actual_first_occurrence_mismatch_html: The first occurrence of this series will be %{first_occurrence}
+    actual_first_occurrence_mismatch_html: "سيكون الموعد الأول لهذه السلسلة في %{first_occurrence}"
     caption:
-      ends_on: This results in a series ending on %{date}
+      ends_on: "ينتج عن هذا سلسلة تنتهي في %{date}"
       occurrences:
-        zero: This results in %{count} upcoming occurrences
-        one: This results in %{count} upcoming occurrence
-        two: This results in %{count} upcoming occurrences
-        few: This results in %{count} upcoming occurrences
-        many: This results in %{count} upcoming occurrences
-        other: This results in %{count} upcoming occurrences
-      occurrences_capped: This results in more than %{count} upcoming occurrences
-    day_of_month_skipping_info: Months with fewer than %{monthly_day} days will be skipped
+        zero: "لا ينتج عن هذا أي مواعيد قادمة"
+        one: "ينتج عن هذا %{count} موعد قادم"
+        two: "ينتج عن هذا موعدان قادمان"
+        few: "ينتج عن هذا %{count} مواعيد قادمة"
+        many: "ينتج عن هذا %{count} موعدًا قادمًا"
+        other: "ينتج عن هذا %{count} موعد قادم"
+      occurrences_capped: "ينتج عن هذا أكثر من %{count} موعدًا قادمًا"
+    day_of_month_skipping_info: "ستُتخطى الأشهر التي فيها أقل من %{monthly_day} يومًا"
     delete_dialog:
       confirmation_message_html:
-        one: 'Deleting <strong>%{title}</strong> will also delete %{count} occurrence in this series. This action is not reversible. Please proceed with caution.
-
-          '
-        other: 'Deleting <strong>%{title}</strong> will delete all %{count} occurrences in this series. This action is not reversible. Please proceed with caution.
-
-          '
-        zero: 'The meeting series <strong>%{title}</strong> does not have any meeting occurrences. The series will be deleted for everyone. Please proceed with caution.
-
-          '
-      heading: Permanently delete this meeting series?
-      title: Delete meeting series
+        one: "سيؤدي حذف <strong>%{title}</strong> أيضًا إلى حذف %{count} موعد في هذه السلسلة. لا يمكن التراجع عن هذا الإجراء. يرجى المتابعة بحذر.\n"
+        other: "سيؤدي حذف <strong>%{title}</strong> إلى حذف جميع المواعيد الـ %{count} في هذه السلسلة. لا يمكن التراجع عن هذا الإجراء. يرجى المتابعة بحذر.\n"
+        zero: "سلسلة الاجتماعات <strong>%{title}</strong> لا تتضمن أي مواعيد. ستُحذف السلسلة للجميع. يرجى المتابعة بحذر.\n"
+        two: "سيؤدي حذف <strong>%{title}</strong> أيضًا إلى حذف موعدين في هذه السلسلة. لا يمكن التراجع عن هذا الإجراء. يرجى المتابعة بحذر.
+"
+        few: "سيؤدي حذف <strong>%{title}</strong> إلى حذف جميع المواعيد الـ %{count} في هذه السلسلة. لا يمكن التراجع عن هذا الإجراء. يرجى المتابعة بحذر.
+"
+        many: "سيؤدي حذف <strong>%{title}</strong> إلى حذف جميع المواعيد الـ %{count} في هذه السلسلة. لا يمكن التراجع عن هذا الإجراء. يرجى المتابعة بحذر.
+"
+      heading: "حذف سلسلة الاجتماعات هذه نهائيًا؟"
+      title: "حذف سلسلة الاجتماعات"
     end_after:
-      iterations: After a number of occurrences
-      never: Never
-      specific_date: After a specific date
+      iterations: "بعد عدد من المواعيد"
+      never: "أبدًا"
+      specific_date: "بعد تاريخ محدد"
     end_series_dialog:
-      title: End meeting series
+      title: "إنهاء سلسلة الاجتماعات"
     ended_blankslate:
-      action: You can still view past occurrences or edit the meeting series to extend it.
-      message: 'This meeting series has come to an end. There are no upcoming meetings. '
-      title: Meeting series ended
+      action: "لا يزال بإمكانك عرض المواعيد السابقة أو تعديل سلسلة الاجتماعات لتمديدها."
+      message: "انتهت سلسلة الاجتماعات هذه. لا توجد اجتماعات قادمة. "
+      title: "انتهت سلسلة الاجتماعات"
     frequency:
-      every_weekday: Every %{day_of_the_week}
-      monthly_day_of_month: Day of month
-      monthly_nth_weekday: Monthly on a weekday
-      working_days: Every working day
+      every_weekday: "كل %{day_of_the_week}"
+      monthly_day_of_month: "يوم من الشهر"
+      monthly_nth_weekday: "شهريًا في يوم أسبوعي"
+      working_days: "كل يوم عمل"
       x_daily:
-        zero: Every %{count} days
-        one: Every day
-        two: Every %{count} days
-        few: Every %{count} days
-        many: Every %{count} days
-        other: Every %{count} days
+        zero: "كل %{count} أيام"
+        one: "كل يوم"
+        two: "كل يومين"
+        few: "كل %{count} أيام"
+        many: "كل %{count} يومًا"
+        other: "كل %{count} يوم"
       x_monthly:
-        zero: Every %{count} months
-        one: Every month
-        two: Every %{count} months
-        few: Every %{count} months
-        many: Every %{count} months
-        other: Every %{count} months
+        zero: "كل %{count} أشهر"
+        one: "كل شهر"
+        two: "كل شهرين"
+        few: "كل %{count} أشهر"
+        many: "كل %{count} شهرًا"
+        other: "كل %{count} شهر"
       x_weekly:
-        zero: Every %{count} weeks
-        one: Every week
-        two: Every %{count} weeks
-        few: Every %{count} weeks
-        many: Every %{count} weeks
-        other: Every %{count} weeks
+        zero: "كل %{count} أسابيع"
+        one: "كل أسبوع"
+        two: "كل أسبوعين"
+        few: "كل %{count} أسابيع"
+        many: "كل %{count} أسبوعًا"
+        other: "كل %{count} أسبوع"
     in_words:
-      daily_interval: Every %{interval} days
-      frequency: "%{base} at %{time}"
-      full: "%{base} at %{time}, ends on %{end_date}"
-      full_past: "%{base} at %{time}, ended on %{end_date}"
-      monthly_day: Every month on the %{day}
-      monthly_day_interval: Every %{interval} months on the %{day}
-      monthly_nth_weekday: Every month on the %{ordinal} %{weekday}
-      monthly_nth_weekday_interval: Every %{interval} months on the %{ordinal} %{weekday}
-      never_ending: "%{base} at %{time}"
-      weekly: Every week on %{weekday}
-      weekly_interval: Every %{interval} weeks on %{weekday}
-      working_days: Every working day
+      daily_interval: "كل %{interval} أيام"
+      frequency: "%{base} في الساعة %{time}"
+      full: "%{base} في الساعة %{time}، ينتهي في %{end_date}"
+      full_past: "%{base} في الساعة %{time}، انتهى في %{end_date}"
+      monthly_day: "كل شهر في اليوم %{day}"
+      monthly_day_interval: "كل %{interval} أشهر في اليوم %{day}"
+      monthly_nth_weekday: "كل شهر في %{weekday} %{ordinal}"
+      monthly_nth_weekday_interval: "كل %{interval} أشهر في %{weekday} %{ordinal}"
+      never_ending: "%{base} في الساعة %{time}"
+      weekly: "كل أسبوع يوم %{weekday}"
+      weekly_interval: "كل %{interval} أسابيع يوم %{weekday}"
+      working_days: "كل يوم عمل"
     monthly:
       inflected_ordinal:
-        first: first
-        fourth: fourth
-        last: last
-        second: second
-        third: third
+        first: "الأول"
+        fourth: "الرابع"
+        last: "الأخير"
+        second: "الثاني"
+        third: "الثالث"
       ordinal_options:
-        first: First
-        fourth: Fourth
-        last: Last
-        second: Second
-        third: Third
+        first: "الأول"
+        fourth: "الرابع"
+        last: "الأخير"
+        second: "الثاني"
+        third: "الثالث"
     occurrence:
-      error_no_next: There is no next occurrence for this meeting.
-      error_template_draft: The meeting series template is still in draft mode.
-      first_already_exists: The first occurrence of this meeting series is already instantiated.
-      first_created: 'The first meeting has been successfully created from template. All future meetings will be created automatically at the time of the previous occurrence.
-
-        '
-      infoline: This meeting is part of a recurring meeting series.
+      error_no_next: "لا يوجد موعد تالٍ لهذا الاجتماع."
+      error_template_draft: "قالب سلسلة الاجتماعات لا يزال في وضع المسودة."
+      first_already_exists: "الموعد الأول من سلسلة الاجتماعات هذه مُنشأ بالفعل."
+      first_created: "أُنشئ الاجتماع الأول بنجاح من القالب. ستُنشأ جميع الاجتماعات المستقبلية تلقائيًا في وقت الموعد السابق.\n"
+      infoline: "هذا الاجتماع جزء من سلسلة اجتماعات متكررة."
     open:
       blankslate:
-        desc: You can manually open a planned meeting by clicking on the 'Open' button below
-        title: No open meetings at the moment
-      subtitle: 'Open meetings have agendas that can be edited and show up in individual users’ ‘My meetings’ section. Changes to the meeting series template do not affect already-open meeting occurrences.
-
-        '
-      title: Agenda opened
+        desc: "يمكنك فتح اجتماع مخطط يدويًا بالضغط على زر 'فتح' أدناه"
+        title: "لا توجد اجتماعات مفتوحة حاليًا"
+      subtitle: "الاجتماعات المفتوحة لها جداول أعمال قابلة للتعديل وتظهر في قسم 'اجتماعاتي' لدى كل مستخدم. التغييرات على قالب سلسلة الاجتماعات لا تؤثر في مواعيد الاجتماعات المفتوحة مسبقًا.\n"
+      title: "فُتح جدول الأعمال"
     planned:
       blankslate:
-        desc: 'There are no additional meetings planned in this series. To schedule additional meetings or extend the series, go to the template and edit meeting details to change the end date, frequency or interval.
-
-          '
-        title: No more planned meetings
-      subtitle: 'The following meetings are planned in the recurring meeting schedule but are not open yet. Every time a planned meeting starts, the next one will automatically be opened for you. You can also open planned meetings manually to import the template and start editing the agenda.
-
-        '
-      title: مُخَطَّط
+        desc: "لا توجد اجتماعات إضافية مخططة في هذه السلسلة. لجدولة اجتماعات إضافية أو تمديد السلسلة، انتقل إلى القالب وحرّر تفاصيل الاجتماع لتغيير تاريخ الانتهاء أو التكرار أو الفاصل الزمني.\n"
+        title: "لا مزيد من الاجتماعات المخططة"
+      subtitle: "الاجتماعات التالية مخططة في جدول الاجتماعات المتكررة لكنها ليست مفتوحة بعد. في كل مرة يبدأ فيها اجتماع مخطط، يُفتح التالي تلقائيًا نيابة عنك. يمكنك أيضًا فتح الاجتماعات المخططة يدويًا لاستيراد القالب والبدء بتعديل جدول الأعمال.\n"
+      title: "مخطط"
     scheduled_delete_dialog:
-      confirm_button: Cancel occurrence
-      confirmation_message_html: 'Any meeting information not in the template will be lost. Do you want to continue?
-
-        '
-      heading: Cancel this meeting occurrence?
-      title: Cancel meeting occurrence
-    starts: Starts
+      confirm_button: "إلغاء الموعد"
+      confirmation_message_html: "ستفقد أي معلومات عن الاجتماع غير موجودة في القالب.\nهل تريد المتابعة؟\n"
+      heading: "إلغاء موعد الاجتماع هذا؟"
+      title: "إلغاء موعد الاجتماع"
+    starts: "يبدأ"
     template:
-      banner_html: 'You are currently editing a template of a meeting series: %{link}. Every new occurrence of a meeting in the series will use this template. Changes will not affect past or already-created meetings.
-
-        '
-      blank_title: Your meeting series template is empty
-      button_finalize: Open first meeting
-      description: 'This template will be used whenever new meetings in the series get created. You can add agenda items, participants, and attachments to this template.
-
-        '
-      draft_banner_html: 'You are currently editing a template of a meeting series: %{link}. Every new occurrence of a meeting in the series will use this template. Changes will not affect past or already-created meetings. No email invites will be sent in this current draft mode until you open the first meeting.
-
-        '
-      label_edit_template: Edit template
-      label_view_template: View template
+      banner_html: "أنت تحرر حاليًا قالبًا لسلسلة اجتماعات: %{link}. سيستخدم كل موعد جديد في السلسلة هذا القالب. لن تؤثر التغييرات في الاجتماعات السابقة أو المنشأة مسبقًا.\n"
+      blank_title: "قالب سلسلة الاجتماعات فارغ"
+      button_finalize: "فتح الاجتماع الأول"
+      description: "سيُستخدم هذا القالب عند إنشاء اجتماعات جديدة في السلسلة. يمكنك إضافة بنود جدول أعمال ومشاركين ومرفقات إلى هذا القالب.\n"
+      draft_banner_html: "أنت تحرر حاليًا قالبًا لسلسلة اجتماعات: %{link}. سيستخدم كل موعد جديد في السلسلة هذا القالب. لن تؤثر التغييرات في الاجتماعات السابقة أو المنشأة مسبقًا. لن تُرسل دعوات بريدية في وضع المسودة الحالي حتى تفتح الاجتماع الأول.\n"
+      label_edit_template: "تعديل القالب"
+      label_view_template: "عرض القالب"
     time_zone_difference_banner:
-      description: 'The dates below are referencing the time zone of the meeting series (%{actual_zone}), not your local time zone (%{user_zone}).
-
-        '
-      title: Time zone difference
-  text_add_work_package_to_meeting_description: A work package can be added to one or multiple meetings for discussion. Any notes concerning it are also visible here.
-  text_add_work_package_to_meeting_form: The work package will be added to the selected meeting or backlog as an agenda item.
-  text_agenda_backlog: 'This backlog is unique to this one-time meeting. You can drag items in and out to add or remove them from the meeting agenda.
-
-    '
-  text_agenda_backlog_clear_description: 'Are you sure you want to remove all items currently in the agenda backlog? This action is not reversible.
-
-    '
-  text_agenda_item_dialog_skipping_cancelled_many: "%{count} cancelled meetings"
-  text_agenda_item_dialog_skipping_cancelled_one: cancelled meeting on %{date}
-  text_agenda_item_dialog_skipping_closed_many: "%{count} closed meetings"
-  text_agenda_item_dialog_skipping_closed_one: closed meeting on %{date}
-  text_agenda_item_dialog_skipping_note: 'Note: Skipping %{details}.'
-  text_agenda_item_duplicate_in_next_meeting: Are you sure you want to add a copy of this agenda item to the next meeting, on %{date} at %{time}?
-  text_agenda_item_duplicated_in_next_meeting: Agenda item duplicated in the next meeting, on %{date}
-  text_agenda_item_move_next_meeting: This item will be moved to the next meeting on %{date} at %{time}.
-  text_agenda_item_moved_to_backlog: Agenda item moved to the backlog
-  text_agenda_item_moved_to_next_meeting: Agenda item moved to the next meeting, on %{date}
-  text_agenda_item_no_available_occurrence: No upcoming occurrences are available.
-  text_agenda_item_no_notes: No notes provided
-  text_agenda_item_not_editable_anymore: This agenda item is not editable anymore.
-  text_agenda_item_title: Agenda item "%{title}"
-  text_agenda_work_package_deleted: Agenda item for deleted work package
-  text_backlog_clear_error: One or more errors occurred while trying to clear the backlog.
-  text_deleted_agenda_item: Deleted agenda item
+      description: "التواريخ أدناه تشير إلى المنطقة الزمنية لسلسلة الاجتماعات (%{actual_zone})، وليس إلى منطقتك الزمنية المحلية (%{user_zone}).\n"
+      title: "فرق المنطقة الزمنية"
+  text_add_work_package_to_meeting_description: "يمكن إضافة حزمة عمل إلى اجتماع واحد أو أكثر لمناقشتها. وتظهر هنا أيضًا أي ملاحظات تخصها."
+  text_add_work_package_to_meeting_form: "ستُضاف حزمة العمل إلى الاجتماع أو القائمة المعلقة المحددة كبند في جدول الأعمال."
+  text_agenda_backlog: "هذه القائمة المعلقة خاصة بهذا الاجتماع الذي يعقد لمرة واحدة فقط. يمكنك سحب البنود إليها ومنها لإضافتها إلى جدول أعمال الاجتماع أو إزالتها منه.\n"
+  text_agenda_backlog_clear_description: "هل تريد إزالة جميع البنود الموجودة حاليًا في القائمة المعلقة لجدول الأعمال؟ لا يمكن التراجع عن هذا الإجراء.\n"
+  text_agenda_item_dialog_skipping_cancelled_many: "%{count} اجتماعًا ملغيًا"
+  text_agenda_item_dialog_skipping_cancelled_one: "الاجتماع الملغى في %{date}"
+  text_agenda_item_dialog_skipping_closed_many: "%{count} اجتماعًا مغلقًا"
+  text_agenda_item_dialog_skipping_closed_one: "الاجتماع المغلق في %{date}"
+  text_agenda_item_dialog_skipping_note: "ملاحظة: تخطي %{details}."
+  text_agenda_item_duplicate_in_next_meeting: "هل تريد إضافة نسخة من بند جدول الأعمال هذا إلى الاجتماع التالي في %{date} الساعة %{time}؟"
+  text_agenda_item_duplicated_in_next_meeting: "كُرر بند جدول الأعمال في الاجتماع التالي في %{date}"
+  text_agenda_item_move_next_meeting: "سيُنقل هذا البند إلى الاجتماع التالي في %{date} الساعة %{time}."
+  text_agenda_item_moved_to_backlog: "نُقل بند جدول الأعمال إلى القائمة المعلقة"
+  text_agenda_item_moved_to_next_meeting: "نُقل بند جدول الأعمال إلى الاجتماع التالي في %{date}"
+  text_agenda_item_no_available_occurrence: "لا توجد مواعيد قادمة متاحة."
+  text_agenda_item_no_notes: "لا توجد ملاحظات"
+  text_agenda_item_not_editable_anymore: "بند جدول الأعمال هذا لم يعد قابلًا للتعديل."
+  text_agenda_item_title: "بند جدول الأعمال \"%{title}\""
+  text_agenda_work_package_deleted: "بند جدول أعمال لحزمة عمل محذوفة"
+  text_backlog_clear_error: "حدث خطأ واحد أو أكثر أثناء محاولة إفراغ القائمة المعلقة."
+  text_deleted_agenda_item: "بند جدول أعمال محذوف"
   text_duration_in_hours: المدة بالساعات
-  text_email_updates_enabled: Email calendar updates are enabled. All participants will receive updated invites via email when you make changes.
-  text_email_updates_muted: Email calendar updates are muted. Participants will not receive updated invites via email when you make changes.
-  text_exit_draft_mode_dialog_subtitle: You cannot return to draft mode once you schedule a meeting.
-  text_exit_draft_mode_dialog_template_subtitle: You cannot return to draft mode after this.
-  text_exit_draft_mode_dialog_template_title: Open the first occurrence of this meeting series?
-  text_exit_draft_mode_dialog_title: Open this meeting and send invites?
+  text_email_updates_enabled: "تحديثات التقويم بالبريد الإلكتروني مفعلة. سيتلقى جميع المشاركون دعوات محدثة عبر البريد الإلكتروني عند إجرائك تغييرات."
+  text_email_updates_muted: "تحديثات التقويم بالبريد الإلكتروني مكتومة. لن يتلقى المشاركون دعوات محدثة عبر البريد الإلكتروني عند إجرائك تغييرات."
+  text_exit_draft_mode_dialog_subtitle: "لا يمكنك العودة إلى وضع المسودة بمجرد جدولة اجتماع."
+  text_exit_draft_mode_dialog_template_subtitle: "لا يمكنك العودة إلى وضع المسودة بعد هذا."
+  text_exit_draft_mode_dialog_template_title: "فتح الموعد الأول من سلسلة الاجتماعات هذه؟"
+  text_exit_draft_mode_dialog_title: "فتح هذا الاجتماع وإرسال الدعوات؟"
   text_in_hours: في الساعات
   text_meeting_agenda_for_meeting: جدول أعمال للاجتماع "%{meeting}"
   text_meeting_agenda_open_are_you_sure: سيؤدي هذا إلى استبدال جميع التغييرات في المقرر! هل تريد المتابعة؟
-  text_meeting_closed_description: This meeting is closed. You cannot add/remove agenda items anymore.
-  text_meeting_closed_dropdown_description: This meeting is closed. You cannot modify agenda items or outcomes anymore.
-  text_meeting_closing_are_you_sure: Are you sure you want to close the meeting agenda?
-  text_meeting_draft_banner: You are currently in draft mode. This meeting will not send out any calendar updates or invites, even if you change meeting details or add/remove participants.
-  text_meeting_draft_description: Prepare your agenda in draft mode. This meeting will not send out any calendar updates or invites, even if you change meeting details or add/remove participants.
-  text_meeting_empty_description1: Start by adding agenda items below. Each item can be as simple as just a title, but you can also add additional details like duration and notes.
-  text_meeting_empty_description2: You can also add references to existing work packages. When you do, related notes will automatically be visible in the work package's "Meetings" tab.
-  text_meeting_empty_heading: Your meeting is empty
-  text_meeting_ics_description: 'Link to meeting: %{url}'
-  text_meeting_ics_meeting_series_description: 'Link to meeting series: %{url}'
-  text_meeting_in_progress_description: You can modify the agenda, document outcomes for each item and track attendance for participants. Once the meeting is complete, you can mark it as closed to lock it.
-  text_meeting_in_progress_dropdown_description: Document outcomes like information needs or decisions taken during the meeting.
-  text_meeting_minutes_for_meeting: محضر الجسلة للاجتماع "%{meeting}"
-  text_meeting_not_editable_anymore: This meeting is not editable anymore.
-  text_meeting_not_present_anymore: This meeting was deleted. Please select another meeting.
-  text_meeting_occurrence_ics_description: 'Link to meeting occurrence: %{url} Link to meeting series: %{series_url}'
-  text_meeting_open_description: You can add/remove agenda items and participants. Once the agenda is ready, mark it as in progress to document outcomes.
-  text_meeting_open_dropdown_description: Any existing outcomes will remain but users will not be able to add new outcomes.
-  text_meeting_series_end_early: Ending the series will delete any future open or scheduled meeting occurrences
-  text_meeting_series_end_early_heading: Delete future occurrences?
-  text_meeting_template_blank_slate: You can create a new template for one-time meetings
-  text_meeting_template_blank_slate_heading: There are no templates to display
-  text_meeting_template_sharing_description: This template can be shared with subprojects or other projects in this instance. Only the agenda items and attachments will be copied.
-  text_notificiation_invited: 'هذا البريد الألكتروني يحتوي على مدخل (ics) للاجتماع أدناه:'
-  text_onetime_meeting_template_banner: You are currently editing a meeting template. You can use this template to create one-time meetings with a predefined agenda. Changes will not affect already-created meetings.
-  text_onetime_meeting_template_empty_description: Add agenda items, sections and attachments here. They will be included in every meeting created using this template.
-  text_onetime_meeting_template_empty_heading: This meeting template is empty
-  text_outcome_cannot_be_added: An outcome can no longer be added.
-  text_outcome_not_editable_anymore: This outcome is not editable anymore.
-  text_series_backlog: 'The backlog is shared with all occurrences of this series. You can drag items in and out to add or remove them from a particular meeting.
-
-    '
-  text_series_backlog_clear_description: 'This will remove all items in the series backlog, which is shared with all meetings in the series. Are you sure you want to continue? This action is not reversible.
-
-    '
-  text_work_package_add_to_meeting_hint: Use the "Add to meeting" button to add this work package to an upcoming meeting.
-  text_work_package_has_no_past_meeting_agenda_items: This work package was not added as an agenda item in a past meeting.
-  text_work_package_has_no_upcoming_meeting_agenda_items: This work package is not scheduled in an upcoming meeting agenda yet.
+  text_meeting_closed_description: "هذا الاجتماع مغلق. لا يمكنك إضافة بنود جدول الأعمال أو إزالتها بعد الآن."
+  text_meeting_closed_dropdown_description: "هذا الاجتماع مغلق. لا يمكنك تعديل بنود جدول الأعمال أو النتائج بعد الآن."
+  text_meeting_closing_are_you_sure: "هل تريد إغلاق جدول أعمال الاجتماع؟"
+  text_meeting_draft_banner: "أنت حاليًا في وضع المسودة. لن يرسل هذا الاجتماع أي تحديثات تقويم أو دعوات، حتى لو غيّرت تفاصيل الاجتماع أو أضفت/أزلت مشاركين."
+  text_meeting_draft_description: "حضّر جدول أعمالك في وضع المسودة. لن يرسل هذا الاجتماع أي تحديثات تقويم أو دعوات، حتى لو غيّرت تفاصيل الاجتماع أو أضفت/أزلت مشاركين."
+  text_meeting_empty_description1: "ابدأ بإضافة بنود جدول الأعمال أدناه. يمكن أن يكون كل بند مجرد عنوان، لكن يمكنك أيضًا إضافة تفاصيل إضافية كالمدة والملاحظات."
+  text_meeting_empty_description2: "يمكنك أيضًا إضافة مراجع إلى حزم عمل قائمة. عندها ستظهر الملاحظات ذات الصلة تلقائيًا في تبويب \"الاجتماعات\" في حزمة العمل."
+  text_meeting_empty_heading: "اجتماعك فارغ"
+  text_meeting_ics_description: "رابط الاجتماع: %{url}"
+  text_meeting_ics_meeting_series_description: "رابط سلسلة الاجتماعات: %{url}"
+  text_meeting_in_progress_description: "يمكنك تعديل جدول الأعمال وتوثيق نتائج كل بند وتتبع حضور المشاركين. وبمجرد اكتمال الاجتماع، يمكنك وضع علامة مغلق عليه لقفله."
+  text_meeting_in_progress_dropdown_description: "وثّق النتائج كالاحتياجات من المعلومات أو القرارات المتخذة أثناء الاجتماع."
+  text_meeting_minutes_for_meeting: 'محضر الجلسة للاجتماع "%{meeting}"'
+  text_meeting_not_editable_anymore: "هذا الاجتماع لم يعد قابلًا للتعديل."
+  text_meeting_not_present_anymore: "حُذف هذا الاجتماع. يرجى اختيار اجتماع آخر."
+  text_meeting_occurrence_ics_description: "رابط موعد الاجتماع: %{url}\nرابط سلسلة الاجتماعات: %{series_url}"
+  text_meeting_open_description: "يمكنك إضافة/إزالة بنود جدول الأعمال والمشاركين. وبمجرد جاهزية جدول الأعمال، ضع علامة «جارٍ» عليه لتوثيق النتائج."
+  text_meeting_open_dropdown_description: "ستبقى أي نتائج قائمة لكن المستخدمين لن يتمكنوا من إضافة نتائج جديدة."
+  text_meeting_series_end_early: "سيؤدي إنهاء السلسلة إلى حذف أي مواعيد اجتماعات مستقبلية مفتوحة أو مجدولة"
+  text_meeting_series_end_early_heading: "حذف المواعيد المستقبلية؟"
+  text_meeting_template_blank_slate: "يمكنك إنشاء قالب جديد للاجتماعات التي تعقد لمرة واحدة"
+  text_meeting_template_blank_slate_heading: "لا توجد قوالب لعرضها"
+  text_meeting_template_sharing_description: "يمكن مشاركة هذا القالب مع المشاريع الفرعية أو مشاريع أخرى في هذه المنصة. ستُنسخ بنود جدول الأعمال والمرفقات فقط."
+  text_notificiation_invited: "يحتوي هذا البريد الإلكتروني على ملف (ics) للاجتماع أدناه:"
+  text_onetime_meeting_template_banner: "أنت تحرر حاليًا قالب اجتماع. يمكنك استخدام هذا القالب لإنشاء اجتماعات لمرة واحدة بجدول أعمال مسبق التحديد. لن تؤثر التغييرات في الاجتماعات المنشأة مسبقًا."
+  text_onetime_meeting_template_empty_description: "أضف بنود جدول الأعمال والأقسام والمرفقات هنا. ستُدرج في كل اجتماع يُنشأ باستخدام هذا القالب."
+  text_onetime_meeting_template_empty_heading: "قالب الاجتماع هذا فارغ"
+  text_outcome_cannot_be_added: "لم يعد بالإمكان إضافة نتيجة."
+  text_outcome_not_editable_anymore: "هذه النتيجة لم تعد قابلة للتعديل."
+  text_series_backlog: "القائمة المعلقة مشتركة بين جميع مواعيد هذه السلسلة. يمكنك سحب البنود إليها ومنها لإضافتها إلى اجتماع معين أو إزالتها منه.\n"
+  text_series_backlog_clear_description: "سيؤدي هذا إلى إزالة جميع البنود في القائمة المعلقة للسلسلة، وهي مشتركة بين جميع اجتماعات السلسلة. هل تريد المتابعة؟ لا يمكن التراجع عن هذا الإجراء.\n"
+  text_work_package_add_to_meeting_hint: "استخدم زر \"إضافة إلى اجتماع\" لإضافة حزمة العمل هذه إلى اجتماع قادم."
+  text_work_package_has_no_past_meeting_agenda_items: "لم تُضف حزمة العمل هذه كبند جدول أعمال في اجتماع سابق."
+  text_work_package_has_no_upcoming_meeting_agenda_items: "لم تُجدول حزمة العمل هذه في جدول أعمال اجتماع قادم بعد."

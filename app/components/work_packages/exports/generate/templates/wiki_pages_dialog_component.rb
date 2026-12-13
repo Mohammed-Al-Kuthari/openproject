@@ -47,15 +47,31 @@ module WorkPackages
           def controller_identifier = WikiPagesFieldsComponent::STIMULUS_CONTROLLER
 
           def tree_view
-            Primer::OpenProject::FilterableTreeView.new(
+            view = Primer::OpenProject::FilterableTreeView.new(
               src: helpers.search_wiki_pages_path(provider_id:, name: "wiki_page_selection"),
-              filter_input_arguments: { placeholder: I18n.t("wikis.page_link_forms.search.placeholder") },
+              filter_input_arguments: {
+                placeholder: I18n.t("wikis.page_link_forms.search.placeholder"),
+                # The gem bakes its default labels into frozen constants at class load
+                # time (English), so pass them at render time to honor the UI locale.
+                label: I18n.t(:button_filter)
+              },
               # The tree is single select, so neither filtering to the selection nor pulling in
               # sub-items has anything to act on.
-              filter_mode_control_arguments: { hidden: true },
-              include_sub_items_check_box_arguments: { hidden: true },
+              filter_mode_control_arguments: {
+                hidden: true,
+                aria: { label: I18n.t("filterable_tree_view.filter_mode.label") }
+              },
+              include_sub_items_check_box_arguments: {
+                hidden: true,
+                label: I18n.t("filterable_tree_view.include_sub_items")
+              },
               no_results_node_arguments: { label: I18n.t("wikis.page_link_forms.search.no_results") }
             )
+            # Default filter modes are baked into frozen constants at class load (English),
+            # so register them explicitly with labels in the current UI locale.
+            view.with_filter_mode(name: :all, label: I18n.t("filterable_tree_view.filter_mode.all"), selected: true)
+            view.with_filter_mode(name: :selected, label: I18n.t("filterable_tree_view.filter_mode.selected"))
+            view
           end
         end
       end

@@ -3,372 +3,372 @@ ar:
   activerecord:
     attributes:
       placeholder_user:
-        resource_allocations: Resource allocations
-        user_filter: Filter criteria
+        resource_allocations: "تخصيصات الموارد"
+        user_filter: "معايير التصفية"
       resource_allocation:
-        allocated_hours: Hours
-        allocated_time: Allocated time
-        date_range: Dates
-        end_date: Finish date
-        entity: Entity
-        placeholder_or_user: Assignee
-        placeholder_user: Placeholder user
-        principal: Assignee
-        start_date: Start date
-        state: State
+        allocated_hours: "الساعات"
+        allocated_time: "الوقت المخصص"
+        date_range: "التواريخ"
+        end_date: "تاريخ الانتهاء"
+        entity: "الكيان"
+        placeholder_or_user: "المكلّف"
+        placeholder_user: "المستخدم المؤقت"
+        principal: "المكلّف"
+        start_date: "تاريخ البدء"
+        state: "الحالة"
       resource_planner:
-        date_range: Dates
-        default_view_class_name: Default view
-        end_date: Finish date
-        favorite: Favorite
-        name: Name
-        public: Public
-        start_date: Start date
+        date_range: "التواريخ"
+        default_view_class_name: "العرض الافتراضي"
+        end_date: "تاريخ الانتهاء"
+        favorite: "مفضل"
+        name: "الاسم"
+        public: "عام"
+        start_date: "تاريخ البدء"
       work_package:
-        allocated_principals: Allocated resources
-        allocated_time: Allocated
+        allocated_principals: "الموارد المخصصة"
+        allocated_time: "المخصص"
     errors:
       models:
         placeholder_user:
-          used_in_resource_allocations: This placeholder user is still used in resource allocations. Reassign or remove these allocations before deleting it.
+          used_in_resource_allocations: "هذا المستخدم المؤقت لا يزال مستخدمًا في تخصيصات موارد. أعد تعيين هذه التخصيصات أو أزلها قبل حذفه."
         resource_allocation:
           attributes:
             end_date:
-              greater_than_start_date: must be after the start date.
+              greater_than_start_date: "يجب أن يكون بعد تاريخ البدء."
             principal:
-              not_a_member: is not a member of the work package's project.
+              not_a_member: "ليس عضوًا في مشروع حزمة العمل."
         resource_planner:
           attributes:
             end_date:
-              greater_than_start_date: must be after the start date.
-              required_with_start_date: must be set when a start date is set.
+              greater_than_start_date: "يجب أن يكون بعد تاريخ البدء."
+              required_with_start_date: "يجب تعيينه عند تعيين تاريخ بدء."
             start_date:
-              required_with_end_date: must be set when a finish date is set.
+              required_with_end_date: "يجب تعيينه عند تعيين تاريخ انتهاء."
         resource_work_package_list:
           attributes:
             query:
-              must_be_work_package_query: must be a work package query.
+              must_be_work_package_query: "يجب أن يكون استعلام حزم عمل."
     models:
       resource_allocation:
-        zero: Resource Allocations
-        one: Resource Allocation
-        two: Resource Allocations
-        few: Resource Allocations
-        many: Resource Allocations
-        other: Resource Allocations
+        zero: "تخصيصات الموارد"
+        one: "تخصيص موارد"
+        two: "تخصيصا موارد"
+        few: "تخصيصات الموارد"
+        many: "تخصيص موارد"
+        other: "تخصيص موارد"
       resource_planner:
-        zero: Resource Planners
-        one: Resource Planner
-        two: Resource Planners
-        few: Resource Planners
-        many: Resource Planners
-        other: Resource Planners
+        zero: "مخططات الموارد"
+        one: "مخطط موارد"
+        two: "مخططا موارد"
+        few: "مخططات الموارد"
+        many: "مخطط موارد"
+        other: "مخطط موارد"
       resource_user_card:
-        zero: User cards
-        one: User card
-        two: User cards
-        few: User cards
-        many: User cards
-        other: User cards
+        zero: "بطاقات المستخدمين"
+        one: "بطاقة مستخدم"
+        two: "بطاقتا مستخدم"
+        few: "بطاقات المستخدمين"
+        many: "بطاقة مستخدم"
+        other: "بطاقة مستخدم"
       resource_user_timeline:
-        zero: User timelines
-        one: User timeline
-        two: User timelines
-        few: User timelines
-        many: User timelines
-        other: User timelines
+        zero: "الجداول الزمنية للمستخدمين"
+        one: "جدول زمني للمستخدم"
+        two: "جدولان زمنيان للمستخدم"
+        few: "الجداول الزمنية للمستخدمين"
+        many: "جدول زمني للمستخدم"
+        other: "جدول زمني للمستخدم"
       resource_work_package_list:
-        zero: Work packages lists
-        one: Work packages list
-        two: Work packages lists
-        few: Work packages lists
-        many: Work packages lists
-        other: Work packages lists
+        zero: "قوائم حزم العمل"
+        one: "قائمة حزم العمل"
+        two: "قائمتا حزم العمل"
+        few: "قوائم حزم العمل"
+        many: "قائمة حزم عمل"
+        other: "قائمة حزم عمل"
       resource_work_package_timeline:
-        zero: Work packages timelines
-        one: Work packages timeline
-        two: Work packages timelines
-        few: Work packages timelines
-        many: Work packages timelines
-        other: Work packages timelines
+        zero: "الجداول الزمنية لحزم العمل"
+        one: "جدول زمني لحزم العمل"
+        two: "جدولان زمنيان لحزم العمل"
+        few: "الجداول الزمنية لحزم العمل"
+        many: "جدول زمني لحزم العمل"
+        other: "جدول زمني لحزم العمل"
   api_v3:
     undisclosed:
-      allocatedPrincipal: Undisclosed - The allocated user is invisible because of lacking permissions.
-  button_next: Next
+      allocatedPrincipal: "غير مفصح - المستخدم المخصص غير مرئي بسبب نقص الصلاحيات."
+  button_next: "التالي"
   ee:
     features:
-      resource_management: Resource management
+      resource_management: "إدارة الموارد"
     upsell:
       resource_management:
-        description: Plan and balance your team's workload with resource planners. Allocate people to work packages, track capacity over time and spot over- and under-allocation at a glance.
-        title: Resource management
-  label_resource_management: Resource management
-  permission_allocate_user_resources: Allocate user resources
-  permission_allocate_user_resources_explanation: Allows users to create, update, and delete resource allocations within a resource planner. This includes allocating users or placeholder users to work packages and adjusting the allocated time and date range.
-  permission_assign_users_to_generic_allocations: Assign users to placeholder user allocations
-  permission_assign_users_to_generic_allocations_explanation: Allows users to use the Staffing view to assign users to resource allocations that were made for a placeholder user. It does not allow creating or editing allocations.
-  permission_manage_public_global_resource_planners: Manage public global resource planners
-  permission_manage_public_global_resource_planners_explanation: Allows users to publish their own global resource planners and to manage global resource planners that other users have shared publicly. It does not allow users to view global resource planners that are not shared publicly.
-  permission_manage_public_resource_planners: Manage public resource planners
-  permission_manage_public_resource_planners_explanation: Allows users to create and manage public resource planners. It allows them to view, create, manage and publish their own resource planners. It does not allow users to view resource planners created by other users that are not shared publicly.
-  permission_view_global_resource_planners: View global resource planners
-  permission_view_global_resource_planners_explanation: Allows users to access the global resource planner section, where resources and allocations from several projects can be planned together. It allows them to create and manage their own global resource planners and view public ones. Users only ever see the projects, resources and allocations they are permitted to view.
-  permission_view_resource_planners: View resource planners
-  permission_view_resource_planners_explanation: Allows users to access resource planners. It allows them to create and manage their own resource planners and view public resource planners. It does not allow users to view resource planners created by other users that are not shared publicly.
+        description: "خطط ووازن عبء عمل فريقك بمخططات الموارد. خصص الأشخاص لحزم العمل، وتتبع السعة عبر الوقت، ورصد التخصيص الزائد والناقص بنظرة واحدة."
+        title: "إدارة الموارد"
+  label_resource_management: "إدارة الموارد"
+  permission_allocate_user_resources: "تخصيص موارد المستخدمين"
+  permission_allocate_user_resources_explanation: "يسمح للمستخدمين بإنشاء تخصيصات الموارد وتحديثها وحذفها ضمن مخطط موارد. يشمل هذا تخصيص المستخدمين أو المستخدمين المؤقتين لحزم العمل وتعديل الوقت المخصص ونطاق التواريخ."
+  permission_assign_users_to_generic_allocations: "تعيين المستخدمين لتخصيصات المستخدمين المؤقتين"
+  permission_assign_users_to_generic_allocations_explanation: "يسمح للمستخدمين باستخدام عرض التوظيف لتعيين مستخدمين لتخصيصات الموارد التي أُجريت لمستخدم مؤقت. لا يسمح بإنشاء التخصيصات أو تعديلها."
+  permission_manage_public_global_resource_planners: "إدارة مخططات الموارد الشاملة العامة"
+  permission_manage_public_global_resource_planners_explanation: "يسمح للمستخدمين بنشر مخططات الموارد الشاملة الخاصة بهم وإدارة مخططات الموارد الشاملة التي شاركها مستخدمون آخرون علنًا. لا يسمح للمستخدمين بعرض مخططات الموارد الشاملة غير المشاركة علنًا."
+  permission_manage_public_resource_planners: "إدارة مخططات الموارد العامة"
+  permission_manage_public_resource_planners_explanation: "يسمح للمستخدمين بإنشاء مخططات موارد عامة وإدارتها. ويسمح لهم بعرض مخططات الموارد الخاصة بهم وإنشاءها وإدارتها ونشرها. لا يسمح للمستخدمين بعرض مخططات الموارد التي أنشأها مستخدمون آخرون ولم يشاركوها علنًا."
+  permission_view_global_resource_planners: "عرض مخططات الموارد الشاملة"
+  permission_view_global_resource_planners_explanation: "يسمح للمستخدمين بالوصول إلى قسم مخططات الموارد الشاملة، حيث يمكن تخطيط الموارد والتخصيصات من عدة مشاريع معًا. ويسمح لهم بإنشاء مخططات الموارد الشاملة الخاصة بهم وإدارتها وعرض العامة منها. لا يرى المستخدمون إلا المشاريع والموارد والتخصيصات المسموح لهم بعرضها."
+  permission_view_resource_planners: "عرض مخططات الموارد"
+  permission_view_resource_planners_explanation: "يسمح للمستخدمين بالوصول إلى مخططات الموارد. ويسمح لهم بإنشاء مخططات الموارد الخاصة بهم وإدارتها وعرض مخططات الموارد العامة. لا يسمح للمستخدمين بعرض مخططات الموارد التي أنشأها مستخدمون آخرون ولم يشاركوها علنًا."
   plugin_openproject_resource_management:
-    description: Provides resource management and capacity planning.
-    name: OpenProject Resource Management
-  project_module_resource_management: Resource management
+    description: "يوفر إدارة الموارد وتخطيط السعة."
+    name: "OpenProject Resource Management"
+  project_module_resource_management: "إدارة الموارد"
   resource_management:
     action:
-      delete: Delete
-      edit: Edit
-      favorite: Add to favorites
-      make_private: Make private
-      make_public: Make public
-      unfavorite: Remove from favorites
+      delete: "حذف"
+      edit: "تعديل"
+      favorite: "إضافة إلى المفضلة"
+      make_private: "جعله خاصًا"
+      make_public: "جعله عامًا"
+      unfavorite: "إزالة من المفضلة"
     allocate_resource_dialog:
       criteria:
-        empty: No criteria set.
-        label: Criteria
-      deleted_assignee: The user assigned to this allocation has been deleted. You can keep the allocation as it is or pick someone else.
+        empty: "لم تُعيّن معايير."
+        label: "المعايير"
+      deleted_assignee: "حُذف المستخدم المعيّن لهذا التخصيص. يمكنك الإبقاء على التخصيص كما هو أو اختيار شخص آخر."
       missing_working_hours:
-        none: The selected user has no working hours configured for these dates, so they are counted as having no capacity.
-        partial: The selected user has no working hours configured for %{dates}, so those days are counted as having no capacity.
+        none: "المستخدم المحدد لا يملك ساعات عمل مكوّنة لهذه التواريخ، لذا يُحتسب بلا سعة."
+        partial: "المستخدم المحدد لا يملك ساعات عمل مكوّنة لـ %{dates}، لذا تُحتسب تلك الأيام بلا سعة."
       outside_dates:
-        description: The selected resource dates, %{resource_dates}, are outside of the work package's dates, %{work_package_dates}.
+        description: "تواريخ المورد المحددة، %{resource_dates}، خارج تواريخ حزمة العمل، %{work_package_dates}."
       overbooking:
-        description: The selected user, %{user}, would be allocated beyond their working hours during this period.
-        overtime_summary_html: This allocation adds %{hours} between %{start_date} and %{end_date}, <strong>causing %{overtime} of overtime between %{overtime_start_date} and %{overtime_end_date}</strong>.
-        schedule_availability: "%{schedule} (%{factor}% available for project work)"
-        schedule_change: until %{date}, then %{schedule}
-        schedule_note: This user works %{schedule}.
-        submit: Allocate overtime
-        title: Do you want to allocate overtime to the user?
-        unplannable: "%{user} has no working day between %{start_date} and %{end_date}, so this allocation cannot be planned."
-      staffed_from: Staffed from placeholder user %{placeholder}
-      submit: Allocate
-      success_message: Resource allocated.
-      title: Allocate resource
+        description: "سيُخصص المستخدم المحدد، %{user}، فوق ساعات عمله خلال هذه الفترة."
+        overtime_summary_html: "يضيف هذا التخصيص %{hours} بين %{start_date} و%{end_date}، <strong>متسببًا في %{overtime} من العمل الإضافي بين %{overtime_start_date} و%{overtime_end_date}</strong>."
+        schedule_availability: "%{schedule} (%{factor}% متاح لعمل المشروع)"
+        schedule_change: "حتى %{date}، ثم %{schedule}"
+        schedule_note: "يعمل هذا المستخدم %{schedule}."
+        submit: "تخصيص عمل إضافي"
+        title: "هل تريد تخصيص عمل إضافي للمستخدم؟"
+        unplannable: "%{user} لا يملك يوم عمل بين %{start_date} و%{end_date}، لذا لا يمكن تخطيط هذا التخصيص."
+      staffed_from: "عُيِّن مستخدم بدل المستخدم المؤقت %{placeholder}"
+      submit: "تخصيص"
+      success_message: "خُصص المورد."
+      title: "تخصيص مورد"
     allocation:
       hours: "%{value}h"
-      no_work: No work planned on this work package
+      no_work: "لا يوجد عمل مخطط على حزمة العمل هذه"
       summary: "%{allocated} / %{scheduled}"
     assignment_dialog:
-      available: "%{hours} available"
-      confirm_overtime: Assign anyway
-      filter_criteria: Criteria
+      available: "%{hours} متاحة"
+      confirm_overtime: "تعيين على أي حال"
+      filter_criteria: "المعايير"
       no_candidates:
-        description: No project member matches the criteria of this placeholder user.
-        title: No matching members
-      no_schedule: This user has no work schedule set up, so we cannot determine whether this allocation fits.
-      overbooked_detail: This user has %{available} available in this period, the work package requires %{requested}.
-      requested_for: Requested for
-      select_user: Please select a user to assign.
-      submit: Assign
-      title: Assign %{filter_name}
+        description: "لا يوجد عضو في المشروع يطابق معايير هذا المستخدم المؤقت."
+        title: "لا يوجد أعضاء مطابقون"
+      no_schedule: "هذا المستخدم ليس لديه جدول عمل معد، لذا لا يمكننا تحديد ما إذا كان هذا التخصيص مناسبًا."
+      overbooked_detail: "هذا المستخدم لديه %{available} متاحة في هذه الفترة، وحزمة العمل تتطلب %{requested}."
+      requested_for: "مطلوب لـ"
+      select_user: "يرجى اختيار مستخدم لتعيينه."
+      submit: "تعيين"
+      title: "تعيين %{filter_name}"
     blankslate:
-      desc: Create a resource planner to start planning capacity for this project.
-      global_desc: Create a resource planner to start planning capacity across projects.
-      title: No resource planners yet
+      desc: "أنشئ مخطط موارد لبدء تخطيط السعة لهذا المشروع."
+      global_desc: "أنشئ مخطط موارد لبدء تخطيط السعة عبر المشاريع."
+      title: "لا توجد مخططات موارد بعد"
     configure_view_dialog:
-      delete_confirmation: Are you sure you want to delete this view? This cannot be undone.
+      delete_confirmation: "هل تريد حذف هذا العرض؟ لا يمكن التراجع عن هذا."
       filter_mode:
         automatic:
-          caption: An automatically-generated list that displays items that meet criteria you define.
-          label: Automatically filtered
-        label: Item selection
+          caption: "قائمة مولدة تلقائيًا تعرض العناصر التي تستوفي معايير تحددها."
+          label: "مُصفّى تلقائيًا"
+        label: "اختيار العناصر"
         manual:
-          caption: A custom list of items you manually add and remove. Filtering is not possible.
-          label: Manually hand-picked
-      title: Configure view
+          caption: "قائمة مخصصة من العناصر تضيفها وتزيلها يدويًا. التصفية غير ممكنة."
+          label: "مختار يدويًا"
+      title: "تهيئة العرض"
     create_placeholder_user_dialog:
-      submit: Create
-      title: Create placeholder user
+      submit: "إنشاء"
+      title: "إنشاء مستخدم مؤقت"
     edit_allocation_dialog:
-      submit: Save
-      success_message: Resource allocation updated.
-      title: Edit allocation
-    favorite_caption: Make this view a favorite to add it on the top section of the sidebar menu.
+      submit: "حفظ"
+      success_message: "حُدّث تخصيص المورد."
+      title: "تعديل التخصيص"
+    favorite_caption: "اجعل هذا العرض مفضلًا لإضافته في القسم العلوي من القائمة الجانبية."
     filters:
-      resource_management_enabled: Resource management enabled
-    global_public_caption: Make this view public to everyone permitted to see global resource planners. This does not affect the visibility of work packages which still depends on each user permission.
-    label_edit_resource_planner: Edit resource planner
-    label_new_resource_planner: New resource planner
-    label_resource_planner: Resource planner
-    label_resource_planner_plural: Resource planners
+      resource_management_enabled: "إدارة الموارد مفعلة"
+    global_public_caption: "اجعل هذا العرض عامًا لكل من يُسمح لهم برؤية مخططات الموارد الشاملة. لا يؤثر هذا في ظهور حزم العمل الذي يعتمد على صلاحيات كل مستخدم."
+    label_edit_resource_planner: "تعديل مخطط الموارد"
+    label_new_resource_planner: "مخطط موارد جديد"
+    label_resource_planner: "مخطط الموارد"
+    label_resource_planner_plural: "مخططات الموارد"
     my_time_management:
-      hidden_work_package: Work package not visible to you
+      hidden_work_package: "حزمة العمل غير مرئية لك"
     new_view_dialog:
-      title: Add View
-    public_caption: Make this view public to all members of the project. This does not affect the visibility of work packages which still depends on each user permission.
+      title: "إضافة عرض"
+    public_caption: "اجعل هذا العرض عامًا لجميع أعضاء المشروع. لا يؤثر هذا في ظهور حزم العمل الذي يعتمد على صلاحيات كل مستخدم."
     show:
-      placeholder: The detailed view for this resource planner is coming soon.
+      placeholder: "العرض التفصيلي لمخطط الموارد هذا قادم قريبًا."
     sidebar:
-      private: Private
-      public: Public
+      private: "خاص"
+      public: "عام"
     staffing:
-      assign: Assign user
+      assign: "تعيين مستخدم"
       blank:
-        description: All placeholder user allocations in this project have a user assigned.
-        title: Nothing to staff
+        description: "جميع تخصيصات المستخدمين المؤقتين في هذا المشروع لديها مستخدم معيّن."
+        title: "لا يوجد ما يُوظَّف"
       columns:
-        dates: Dates
-        requested_time: Requested time
-        resource: Resource
-        work_package: Work package
-      context_menu_label: Allocation actions
-      delete_confirmation: Are you sure you want to delete this allocation?
-      menu_item: Staffing
-      starts_in_past: This allocation has already started and is still unassigned.
-      success_message: User assigned.
-      title: Staffing
-    sub_views: Views in this resource planner
+        dates: "التواريخ"
+        requested_time: "الوقت المطلوب"
+        resource: "المورد"
+        work_package: "حزمة العمل"
+      context_menu_label: "إجراءات التخصيص"
+      delete_confirmation: "هل تريد حذف هذا التخصيص؟"
+      menu_item: "التوظيف"
+      starts_in_past: "هذا التخصيص بدأ بالفعل ولا يزال بلا تعيين."
+      success_message: "عُيّن المستخدم."
+      title: "التوظيف"
+    sub_views: "العروض في مخطط الموارد هذا"
     timeframe:
-      full: From %{start} to %{end}
+      full: "من %{start} إلى %{end}"
     timeline:
       granularity:
-        day: Day
-        month: Month
-        week: Calendar week
+        day: "اليوم"
+        month: "الشهر"
+        week: "أسبوع التقويم"
       navigation:
-        next: Next period
-        previous: Previous period
-        today: Today
+        next: "الفترة التالية"
+        previous: "الفترة السابقة"
+        today: "اليوم"
       subheader:
-        add: Add
-        allocate: Allocate
-        settings: Configure view
+        add: "إضافة"
+        allocate: "تخصيص"
+        settings: "تهيئة العرض"
       undisclosed:
-        tooltip: You don't have permissions to see this allocated resource
-        work_package: Work package not visible to you
+        tooltip: "لا تملك صلاحيات لرؤية هذا المورد المخصص"
+        work_package: "حزمة العمل غير مرئية لك"
     user_allocations_dialog:
-      allocate_work_package: Allocate work package
-      blank: This user has no allocated work packages.
-      blank_in_timeframe: This user has no allocated work packages in the selected time frame.
-      hidden_work_package: Work package not visible to you
-      title: Utilization
-      total_time: "%{hours} total"
+      allocate_work_package: "تخصيص حزمة عمل"
+      blank: "هذا المستخدم لا يملك حزم عمل مخصصة."
+      blank_in_timeframe: "هذا المستخدم لا يملك حزم عمل مخصصة في الإطار الزمني المحدد."
+      hidden_work_package: "حزمة العمل غير مرئية لك"
+      title: "الاستغلال"
+      total_time: "%{hours} إجمالًا"
     user_card_list:
       add_user_dialog:
-        title: Add user
+        title: "إضافة مستخدم"
       blank:
-        description: There are no users matching this view's filters yet.
-        manual_description: No users have been added to this view yet.
-        title: No users to display
+        description: "لا يوجد مستخدمون يطابقون تصفيات هذا العرض بعد."
+        manual_description: "لم يُضف مستخدمون إلى هذا العرض بعد."
+        title: "لا يوجد مستخدمون لعرضهم"
       card:
-        multi_value_more: "+%{count} more"
-        remove: Remove user
-        remove_confirmation: Remove this user from the view?
+        multi_value_more: "+%{count} إضافي"
+        remove: "إزالة المستخدم"
+        remove_confirmation: "إزالة هذا المستخدم من العرض؟"
       fields:
-        drag_area_label: Displayed fields
-        input_caption: Select the fields that will be displayed in the user card for this view
-        input_label: Fields
-        input_placeholder: Add a field
-        working_times: Working times
+        drag_area_label: "الحقول المعروضة"
+        input_caption: "اختر الحقول التي ستُعرض في بطاقة المستخدم لهذا العرض"
+        input_label: "الحقول"
+        input_placeholder: "إضافة حقل"
+        working_times: "أوقات العمل"
       subheader:
-        resource: Resource
-        settings: Configure view
+        resource: "المورد"
+        settings: "تهيئة العرض"
       utilization:
-        label: Utilization
+        label: "الاستغلال"
       working_hours:
-        blank: No working hours configured
-        schedule_availability_compact: "%{schedule} (%{factor}% available)"
-        schedule_change_compact: until %{date}, %{schedule}
+        blank: "لا توجد ساعات عمل مكوّنة"
+        schedule_availability_compact: "%{schedule} (%{factor}% متاح)"
+        schedule_change_compact: "حتى %{date}، %{schedule}"
     user_timeline:
       blank:
-        add_user: Add user
-        configure_view: Configure view
-        description: There are no users matching this view's filters yet.
-        manual_description: Add users to this view to see their allocation over time.
-        title: No users to display
-      no_work_schedule: No work schedule planned for this user
-      overbooked: This user is over-allocated in the selected period.
+        add_user: "إضافة مستخدم"
+        configure_view: "تهيئة العرض"
+        description: "لا يوجد مستخدمون يطابقون تصفيات هذا العرض بعد."
+        manual_description: "أضف مستخدمين إلى هذا العرض لرؤية تخصيصهم عبر الوقت."
+        title: "لا يوجد مستخدمون لعرضهم"
+      no_work_schedule: "لا يوجد جدول عمل مخطط لهذا المستخدم"
+      overbooked: "هذا المستخدم مخصص فوق طاقته في الفترة المحددة."
       overbooked_tooltip:
-        dates: Beyond working hours on %{dates}
-        unplannable: This user has no working day in this period.
+        dates: "فوق ساعات العمل في %{dates}"
+        unplannable: "هذا المستخدم لا يملك يوم عمل في هذه الفترة."
       subheader:
-        add_user: Add user
+        add_user: "إضافة مستخدم"
     view_types:
       resource_user_card:
-        caption: Create a view based on users and see their details and allocation in a list of user cards
-        label: Users card list
+        caption: "أنشئ عرضًا مبنيًا على المستخدمين واطّلع على تفاصيلهم وتخصيصهم في قائمة بطاقات المستخدمين"
+        label: "قائمة بطاقات المستخدمين"
       resource_user_timeline:
-        caption: Create a view based on users and see their allocations over time on a timeline
-        label: Users timeline
+        caption: "أنشئ عرضًا مبنيًا على المستخدمين واطّلع على تخصيصاتهم عبر الوقت على جدول زمني"
+        label: "الجدول الزمني للمستخدمين"
       resource_work_package_list:
-        caption: Create a view based on work packages and see its details and allocation in a list
-        label: Work packages list
+        caption: "أنشئ عرضًا مبنيًا على حزم العمل واطّلع على تفاصيلها وتخصيصها في قائمة"
+        label: "قائمة حزم العمل"
       resource_work_package_timeline:
-        caption: Create a view based on work packages and see their allocations over time on a timeline
-        label: Work packages timeline
+        caption: "أنشئ عرضًا مبنيًا على حزم العمل واطّلع على تخصيصاتها عبر الوقت على جدول زمني"
+        label: "الجدول الزمني لحزم العمل"
       user_card:
-        caption: Create a view based on users and see their details and allocation in a list of user cards
-        label: Users card list
+        caption: "أنشئ عرضًا مبنيًا على المستخدمين واطّلع على تفاصيلهم وتخصيصهم في قائمة بطاقات المستخدمين"
+        label: "قائمة بطاقات المستخدمين"
     work_package_allocations_dialog:
-      allocate_resource: Allocate resource
-      context_menu_label: Allocation actions
-      delete_confirmation: Are you sure you want to delete this allocation? This cannot be undone.
-      delete_success: Resource allocation deleted.
-      hidden_user: Hidden user
-      overbooked: The user is allocated beyond their working hours during this period.
-      title: Allocation
+      allocate_resource: "تخصيص مورد"
+      context_menu_label: "إجراءات التخصيص"
+      delete_confirmation: "هل تريد حذف هذا التخصيص؟ لا يمكن التراجع عن هذا."
+      delete_success: "حُذف تخصيص المورد."
+      hidden_user: "مستخدم مخفي"
+      overbooked: "المستخدم مخصص فوق ساعات عمله خلال هذه الفترة."
+      title: "التخصيص"
     work_package_list:
       add_work_package_dialog:
-        title: Add work package
+        title: "إضافة حزمة عمل"
       allocated_members:
         additional: "+%{count}"
         other_users:
-          zero: "%{count} users"
-          one: "%{count} user"
-          two: "%{count} users"
-          few: "%{count} users"
-          many: "%{count} users"
-          other: "%{count} users"
-        unassigned: Unassigned
+          zero: "%{count} مستخدمين"
+          one: "%{count} مستخدم"
+          two: "مستخدمان"
+          few: "%{count} مستخدمين"
+          many: "%{count} مستخدمًا"
+          other: "%{count} مستخدم"
+        unassigned: "غير معيّن"
       allocation_placeholder: "—"
       blank:
-        description: There are no work packages matching this view's filters yet.
-        title: No work packages to display
+        description: "لا توجد حزم عمل تطابق تصفيات هذا العرض بعد."
+        title: "لا توجد حزم عمل لعرضها"
       columns:
-        allocated_members: Allocated members
-        allocation: Allocation
-        dates: Dates
+        allocated_members: "الأعضاء المخصصون"
+        allocation: "التخصيص"
+        dates: "التواريخ"
       context_menu:
-        add_filter_criteria: Add filter criteria
-        add_user_group: Add user group
-        edit_total_work: Edit total work
-        label: More actions
-        move: Move
-        move_down: Move down
-        move_to_bottom: Move to bottom
-        move_to_top: Move to top
-        move_up: Move up
-        remove: Remove
-        remove_confirmation: Remove this work package from the view?
-        see_allocation: See allocation
-      mobile_title: Work packages
-      query_name: 'Resource management work packages: %{name}'
+        add_filter_criteria: "إضافة معايير تصفية"
+        add_user_group: "إضافة مجموعة مستخدمين"
+        edit_total_work: "تعديل العمل الكلي"
+        label: "المزيد من الإجراءات"
+        move: "نقل"
+        move_down: "نقل للأسفل"
+        move_to_bottom: "نقل إلى الأسفل"
+        move_to_top: "نقل إلى الأعلى"
+        move_up: "نقل للأعلى"
+        remove: "إزالة"
+        remove_confirmation: "إزالة حزمة العمل هذه من العرض؟"
+        see_allocation: "عرض التخصيص"
+      mobile_title: "حزم العمل"
+      query_name: "حزم عمل إدارة الموارد: %{name}"
       subheader:
-        add: Add
-        add_work_package: Add work package
-        allocate: Allocate
-        settings: Configure view
+        add: "إضافة"
+        add_work_package: "إضافة حزمة عمل"
+        allocate: "تخصيص"
+        settings: "تهيئة العرض"
     work_package_timeline:
       allocation_bar:
         matching_members_description:
-          zero: "%{count} members of this project match the criteria of the placeholder user."
-          one: "%{count} member of this project matches the criteria of the placeholder user."
-          two: "%{count} members of this project match the criteria of the placeholder user."
-          few: "%{count} members of this project match the criteria of the placeholder user."
-          many: "%{count} members of this project match the criteria of the placeholder user."
-          other: "%{count} members of this project match the criteria of the placeholder user."
+          zero: "لا أعضاء في هذا المشروع يطابقون معايير المستخدم المؤقت."
+          one: "%{count} عضو في هذا المشروع يطابق معايير المستخدم المؤقت."
+          two: "عضوان في هذا المشروع يطابقان معايير المستخدم المؤقت."
+          few: "%{count} أعضاء في هذا المشروع يطابقون معايير المستخدم المؤقت."
+          many: "%{count} عضوًا في هذا المشروع يطابق معايير المستخدم المؤقت."
+          other: "%{count} عضو في هذا المشروع يطابق معايير المستخدم المؤقت."
       blank:
-        add_work_package: Add work package
-        configure_view: Configure view
-        description: There are no work packages matching this view's filters yet.
-        manual_description: Add work packages to this view to plan their allocation over time.
-        title: No work packages to display
-      query_name: 'Resource management work package timeline: %{name}'
+        add_work_package: "إضافة حزمة عمل"
+        configure_view: "تهيئة العرض"
+        description: "لا توجد حزم عمل تطابق تصفيات هذا العرض بعد."
+        manual_description: "أضف حزم عمل إلى هذا العرض لتخطيط تخصيصها عبر الوقت."
+        title: "لا توجد حزم عمل لعرضها"
+      query_name: "الجدول الزمني لحزم عمل إدارة الموارد: %{name}"
       subheader:
-        add_work_package: Add work package
+        add_work_package: "إضافة حزمة عمل"

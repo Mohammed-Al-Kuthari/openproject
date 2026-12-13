@@ -98,6 +98,10 @@ $datepicker--selected-border-radius: 5px
 
   .flatpickr-weekday
     color: var(--body-font-color)
+    // Long localized weekday names (e.g. Arabic) must not run into each other
+    font-size: 0.6875rem
+    letter-spacing: 0
+    white-space: nowrap
 
   .flatpickr-day.prevMonthDay
     height: 0

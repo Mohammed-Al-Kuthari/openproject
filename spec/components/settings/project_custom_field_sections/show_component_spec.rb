@@ -62,6 +62,17 @@ RSpec.describe Settings::ProjectCustomFieldSections::ShowComponent, type: :compo
     )
   end
 
+  context "with a built-in (seeder-created) section" do
+    let(:section) { create(:project_custom_field_section, name: "Seed-time stored name", built_in: true) }
+
+    it "renders the localized default label, not the stored name" do
+      subject
+      label = I18n.t("admin.settings.project_custom_field_sections.label_default_section")
+      expect(page).to have_css("[data-sortable-lists--list-name-value=\"#{label}\"]")
+      expect(page).to have_no_css("[data-sortable-lists--list-name-value='Seed-time stored name']")
+    end
+  end
+
   it "wires the BorderBox as the section item's drag preview target" do
     subject
 

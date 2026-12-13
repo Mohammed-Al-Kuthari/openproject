@@ -177,6 +177,8 @@ en:
         weight: "Weight"
       custom_field/project_specific_value_restriction:
         restriction: "Restriction"
+      custom_field_section:
+        built_in: "Built-in"
       custom_value:
         value: "Value"
       design_color:
@@ -2247,6 +2249,7 @@ en:
           error: "The section could not be deleted."
         drop:
           error: "The section could not be reordered."
+        label_default_section: "Project attributes"
         move:
           error: "The section could not be reordered."
       push_notifications:

@@ -24,632 +24,644 @@ ar:
   activerecord:
     attributes:
       project:
-        allow_multiple_active_sprints: السماح بوجود عدة سباقات نشطة
+        allow_multiple_active_sprints: "السماح بعدة سبرنتات نشطة"
         backlog_excluded_types: أنواع حزم العمل المستبعدة
-        estimation_unit: Unit
-        sprint_sharing: مشاركة السباق
-        statuses_considered_closed: Statuses considered closed
+        estimation_unit: "الوحدة"
+        sprint_sharing: "مشاركة السبرنت"
+        statuses_considered_closed: "الحالات المعدّة مغلقة"
       sprint:
-        duration: Duration
-        finish_date: Finish date
-        goal: Sprint goal
-        name: Sprint name
-        origin: Origin
-        origin_host: Origin host
-        origin_id: Origin ID
-        origin_source: Origin source
-        origin_url: Origin URL
-        sharing: Sharing
+        duration: "المدة"
+        finish_date: "تاريخ الانتهاء"
+        goal: "هدف السبرنت"
+        name: "اسم السبرنت"
+        origin: "المصدر"
+        origin_host: "مضيف المصدر"
+        origin_id: "معرّف المصدر"
+        origin_source: "مصدر المنشأ"
+        origin_url: "عنوان URL للمصدر"
+        sharing: "المشاركة"
         statuses:
-          active: Active
-          completed: Completed
-          in_planning: In planning
-        work_packages: Work packages
+          active: "نشط"
+          completed: "مكتمل"
+          in_planning: "قيد التخطيط"
+        work_packages: "حزم العمل"
       sprint_goal:
-        text: Sprint goal
+        text: "هدف السبرنت"
       work_package:
-        backlog_bucket: Backlog bucket
-        backlog_inbox: Backlog inbox
-        backlogs_work_package_type: نوع الأعمال المتراكمة غير المنجزة
-        position: الموقع
-        sprint: Sprint
+        backlog_bucket: "مجموعة المهام المتراكمة"
+        backlog_inbox: "صندوق وارد المهام المتراكمة"
+        backlogs_work_package_type: "نوع المهام المتراكمة"
+        position: "الموضع"
+        sprint: "السبرنت"
         story_points: نقاط القصة
     errors:
       messages:
-        cannot_start_while_receiving_shared_sprints: لا يمكن بَدْء المشروع في أثناء تلقيه سباقات مشتركة.
-        dates_required: يجب تحديد تواريخ البدء والانتهاء لبدء السبرينت.
-        finish_date_in_past: cannot be started as long as the planned finish date is in the past.
+        cannot_start_while_receiving_shared_sprints: "لا يمكن بدء المشروع في أثناء تلقيه سبرنتات مشتركة."
+        dates_required: يجب تحديد تواريخ البدء والانتهاء لبدء السبرنت.
+        finish_date_in_past: "لا يمكن بدؤه ما دام تاريخ الانتهاء المخطط في الماضي."
         must_be_in_planning: يجب أن يكون في مرحلة التخطيط للبدء.
-        only_one_active_sprint_allowed: يُسمح بوجود سباق واحد نشط فقط لكل مشروع.
+        only_one_active_sprint_allowed: "يُسمح بوجود سبرنت نشط واحد فقط لكل مشروع."
       models:
         project:
           attributes:
             allow_multiple_active_sprints:
-              locked_by_multiple_active_sprints: لا يمكن تغييرها أثناء وجود عدة سباقات نشطة قيد التنفيذ.
-              requires_no_sharing: لا يمكن تمكين هذه الميزة إلا عندما تكون إعدادات مشاركة السبرينت مضبوطة على «عدم المشاركة».
+              locked_by_multiple_active_sprints: "لا يمكن تغييرها أثناء وجود عدة سبرنتات نشطة قيد التنفيذ."
+              requires_no_sharing: لا يمكن تمكين هذه الميزة إلا عندما تكون إعدادات مشاركة السبرنت مضبوطة على «عدم المشاركة».
             sprint_sharing:
-              active_or_borrowed_sprint_blocks_receiving: cannot be set to receive because the project has an active or borrowed sprint. Close or unassign the work packages first.
-              locked_by_multiple_active_sprints: لا يمكن تغييره أثناء تفعيل عدة سباقات نشطة.
+              active_or_borrowed_sprint_blocks_receiving: "لا يمكن تعيينه للاستلام لأن المشروع لديه سبرنت نشط أو مستعار. أغلق حزم العمل أو ألغِ تعيينها أولًا."
+              locked_by_multiple_active_sprints: "لا يمكن تغييره أثناء وجود عدة سبرنتات نشطة."
               share_all_projects_already_taken: لا يمكن تعيينه لأن المشروع "%{name}" مشترك بالفعل مع جميع المشاريع.
               share_all_projects_already_taken_anonymous: لا يمكن تعيينه لأن هناك مشروعًا آخر يشاركه بالفعل مع جميع المشاريع.
-              work_packages_still_linked_to_shared_sprints: cannot be changed because work packages are still linked to shared sprints. Unassign them first.
-          receiving_sprints: يتلقى سباقات مشتركة. ولا يمكن إنشاء سباقات خاصة.
+              work_packages_still_linked_to_shared_sprints: "لا يمكن تغييره لأن حزم العمل لا تزال مرتبطة بسبرنتات مشتركة. ألغِ تعيينها أولًا."
+          receiving_sprints: "يتلقى سبرنتات مشتركة، ولا يمكن إنشاء سبرنتات خاصة."
         sprint:
           attributes:
             base:
               format: "%{message}"
               unfinished_work_packages:
-                zero: There are %{count} work packages that were not completed in this sprint.
-                one: There is %{count} work package that was not completed in this sprint.
-                two: There are %{count} work packages that were not completed in this sprint.
-                few: There are %{count} work packages that were not completed in this sprint.
-                many: There are %{count} work packages that were not completed in this sprint.
-                other: There are %{count} work packages that were not completed in this sprint.
+                zero: "لا توجد حزم عمل لم تكتمل في هذا السبرنت."
+                one: "توجد %{count} حزمة عمل لم تكتمل في هذا السبرنت."
+                two: "توجد حزمتا عمل لم تكتملا في هذا السبرنت."
+                few: "توجد %{count} حزم عمل لم تكتمل في هذا السبرنت."
+                many: "توجد %{count} حزمة عمل لم تكتمل في هذا السبرنت."
+                other: "توجد %{count} حزمة عمل لم تكتمل في هذا السبرنت."
             status:
               not_active: إنه غير نشط، لذا لا يمكن إغلاقه.
         sprint_goal:
-          project_already_has_goal: لديه بالفعل هدف لهذا السبرينت.
+          project_already_has_goal: لديه بالفعل هدف لهذا السبرنت.
         work_package:
           attributes:
             backlog_bucket:
               backlog_bucket_from_another_project: يجب أن تنتمي إلى نفس المشروع الذي تنتمي إليه حزمة العمل.
             blocks_ids:
-              can_only_contain_work_packages_of_current_sprint: يمكن أن تحتوي فقط على الهويات المعرّفة لمجموعات العمل في السباق الحالي.
+              can_only_contain_work_packages_of_current_sprint: "يمكن أن تحتوي فقط على معرّفات حزم العمل في السبرنت الحالي."
               must_block_at_least_one_work_package: يجب أن يحتوي على الأقل على الهوية المعرّفة لبطاقة واحدة.
             sprint:
-              not_assignable: is not assignable since it is either not shared with the project or already finished.
-              not_eligible_for_moving: ليس سبرينتًا نشطًا في المشروع الذي يحتوي على السبرينت الذي تم نقل حزمة العمل منه.
+              not_assignable: "غير قابل للتعيين لأنه إما غير مشترك مع المشروع أو منتهٍ بالفعل."
+              not_eligible_for_moving: ليس سبرنتًا نشطًا في المشروع الذي يحتوي على السبرنت الذي تم نقل حزمة العمل منه.
             version_id:
               task_version_must_be_the_same_as_story_version: يجب أن يكون نفس نسخة القصة الأصلية.
-          backlog_bucket_xor_sprint: لا يمكن تخصيصها في كل من «السبرينت» و«مجموعة المهام المتأخرة».
+          backlog_bucket_xor_sprint: لا يمكن تخصيصها في كل من «السبرنت» و«مجموعة المهام المتأخرة».
     models:
       backlog_bucket:
-        zero: Backlog buckets
-        one: Backlog bucket
-        two: Backlog buckets
-        few: Backlog buckets
-        many: Backlog buckets
-        other: Backlog buckets
+        zero: "حاويات المهام المتراكمة"
+        one: "حاوية مهام متراكمة"
+        two: "حاويتا مهام متراكمة"
+        few: "حاويات المهام المتراكمة"
+        many: "حاوية مهام متراكمة"
+        other: "حاوية مهام متراكمة"
       sprint:
-        zero: السباقات
-        one: Sprint
-        two: Sprints
-        few: Sprints
-        many: Sprints
-        other: Sprints
+        zero: "السبرنتات"
+        one: "سبرنت"
+        two: "سبرنتان"
+        few: "سبرنتات"
+        many: "سبرنت"
+        other: "سبرنت"
       sprint_goal:
-        zero: Sprint goals
-        one: Sprint goal
-        two: Sprint goals
-        few: Sprint goals
-        many: Sprint goals
-        other: Sprint goals
+        zero: "أهداف السبرنت"
+        one: "هدف السبرنت"
+        two: "هدفا السبرنت"
+        few: "أهداف السبرنت"
+        many: "هدف سبرنت"
+        other: "هدف سبرنت"
   backlogs:
     add_existing_work_package_dialog_component:
-      title_without_container: Add existing work package
+      title_without_container: "إضافة حزمة عمل قائمة"
     administration_blankslate:
-      text: نحن نعمل حاليًا على إعادة تصميم وحدة «قوائم المهام المتأخرة». وستظهر هنا في المستقبل القريب إعدادات الإدارة الخاصة بالسباقات وقوائم المهام المتأخرة. وتظل الإعدادات على مستوى المشروع متاحة.
-      title: تتطور إعدادات إدارة الطلبات المتراكمة
+      text: نحن نعمل حاليًا على إعادة تصميم وحدة «قوائم المهام المتراكمة». وستظهر هنا في المستقبل القريب إعدادات الإدارة الخاصة بالسبرنتات وقوائم المهام المتراكمة. وتظل الإعدادات على مستوى المشروع متاحة.
+      title: "تتطور إعدادات إدارة المهام المتراكمة"
     backlog_component:
-      button_new_backlog_bucket: فئة جديدة للطلبات المتراكمة
+      button_new_backlog_bucket: "مجموعة مهام متراكمة جديدة"
     backlog_filter_select_panel_component:
       label_backlog_bucket_filter:
-        one: مجموعة الطلبات المتراكمة
-        other: فئات الطلبات المتراكمة
-        zero: جميع مجموعات الطلبات المتراكمة
+        one: "مجموعة المهام المتراكمة"
+        other: "مجموعات المهام المتراكمة"
+        zero: "جميع مجموعات المهام المتراكمة"
+        two: "مجموعتا المهام المتراكمة"
+        few: "مجموعات المهام المتراكمة"
+        many: "مجموعة المهام المتراكمة"
       label_sprint_filter:
-        one: السباق
-        other: السباقات
-        zero: جميع السباقات القصيرة
+        one: "السبرنت"
+        other: "السبرنتات"
+        zero: "جميع السبرنتات"
+        two: "السبرنتان"
+        few: "السبرنتات"
+        many: "السبرنت"
       select_panel_title: تحديد عناصر
-    blankslate_filtered_title: No work packages match the filter criteria.
+    blankslate_filtered_title: "لا توجد حزم عمل تطابق معايير التصفية."
     bucket_component:
       action_menu:
         add_existing_work_package: إضافة حزمة عمل موجودة
         add_new_work_package: إضافة حزمة عمل جديدة
         delete_backlog_bucket: حذف مجموعة المهام المتراكمة
-        edit_backlog_bucket: تحرير مجموعة المهام المتراكمة
+        edit_backlog_bucket: تعديل مجموعة المهام المتراكمة
       blankslate_description: اسحب العناصر إلى هنا لإضافتها
-      blankslate_title: حاوية الطلبات المتراكمة فارغة
+      blankslate_title: "مجموعة المهام المتراكمة فارغة"
       drop_zone_label: انقر هنا لإضافة هذا العنصر
       label_actions: إجراءات مجموعة المهام المتراكمة
     bucket_destroy_modal_component:
-      details: سيتم حذف قائمة المهام المتأخرة «%{name}» ونقل جميع حزم العمل إلى صندوق الوارد الخاص بالمهام المتأخرة. ولن يتم حذف أي حزمة عمل.
+      details: سيتم حذف قائمة المهام المتراكمة «%{name}» ونقل جميع حزم العمل إلى صندوق الوارد الخاص بالمهام المتأخرة. ولن يتم حذف أي حزمة عمل.
       title: حذف مجموعة المهام المتراكمة؟
     created_resolved_chart:
       series:
-        created: Created
-        resolved: Resolved
-    estimation_unit: Units
-    excluded_work_package_types_caption: 'اختر أنواع حزم العمل التي تريد إخفاءها من قائمة المهام المتأخرة. لن تظهر العناصر من الأنواع المحددة في قائمة المهام المتأخرة تلقائيًا، مما يضمن تركيز القائمة على الأعمال التي تهم فريقك. على سبيل المثال، يمكن إخفاء أنواع مثل «الملحمات» أو «المعالم» التي تُدار على مستوى أعلى، لضمان تركيز قائمة المهام المتأخرة على العناصر القابلة للتنفيذ.
+        created: "المُنشأة"
+        resolved: "المحلولة"
+    estimation_unit: "الوحدات"
+    excluded_work_package_types_caption: 'اختر أنواع حزم العمل التي تريد إخفاءها من قائمة المهام المتراكمة. لن تظهر العناصر من الأنواع المحددة في قائمة المهام المتراكمة تلقائيًا، مما يضمن تركيز القائمة على الأعمال التي تهم فريقك. على سبيل المثال، يمكن إخفاء أنواع مثل «الملحمات» أو «المعالم» التي تُدار على مستوى أعلى، لضمان تركيز قائمة المهام المتراكمة على العناصر القابلة للتنفيذ.
 
       '
     finish_sprint_dialog_component:
       actions:
-        move_to_bottom_of_backlog: انقلها إلى أسفل قائمة المهام المتأخرة
-        move_to_sprint: انقلهم إلى سبرينت آخر
-        move_to_top_of_backlog: انقلها إلى أعلى قائمة المهام المتأخرة
-      body: "%{message} ماذا تود أن تفعل بهذه الأشياء؟"
-      button_complete_sprint: سباق سبرينت كامل
+        move_to_bottom_of_backlog: انقلها إلى أسفل قائمة المهام المتراكمة
+        move_to_sprint: "انقلها إلى سبرنت آخر"
+        move_to_top_of_backlog: انقلها إلى أعلى قائمة المهام المتراكمة
+      body: "%{message} ماذا تود أن تفعل بهذه العناصر؟"
+      button_complete_sprint: "إكمال السبرنت"
       legend: الإجراءات المتعلقة بحزم العمل غير المكتملة
-      select_sprint_label: اختر سباق السرعة
+      select_sprint_label: "اختر سبرنتًا"
       title: هناك بنود قيد التنفيذ
     inbox_component:
       action_menu:
         add_existing_work_package: إضافة حزمة عمل موجودة
         add_new_work_package: إضافة حزمة عمل جديدة
-      blankslate_description: تظهر هنا تلقائيًّا حزم العمل المفتوحة التي لا تنتمي إلى سبرينت أو مجموعة المهام المتأخرة
-      blankslate_title: صندوق الوارد الخاص بالطلبات المتراكمة فارغ
+      blankslate_description: تظهر هنا تلقائيًّا حزم العمل المفتوحة التي لا تنتمي إلى سبرنت أو مجموعة المهام المتأخرة
+      blankslate_title: "صندوق وارد المهام المتراكمة فارغ"
       drop_zone_label: انقر هنا لإضافة هذا العنصر
       label_actions: إجراءات صندوق الوارد
       show_more:
-        zero: Show %{count} more items
-        one: Show %{count} more item
-        two: Show %{count} more items
-        few: Show %{count} more items
-        many: Show %{count} more items
-        other: Show %{count} more items
-      title: البريد الوارد
+        zero: "إظهار %{count} عنصرًا إضافيًا"
+        one: "إظهار %{count} عنصر إضافي"
+        two: "إظهار عنصرين إضافيين"
+        few: "إظهار %{count} عناصر إضافية"
+        many: "إظهار %{count} عنصرًا إضافيًا"
+        other: "إظهار %{count} عنصر إضافي"
+      title: "صندوق الوارد"
     index_subheader_component:
-      label_search_by_subject: Search work packages by subject
-    label_burndown_chart: مخطط العمل المتبقي
+      label_search_by_subject: "البحث في حزم العمل حسب الموضوع"
+    label_burndown_chart: "مخطط الاحتراق التنازلي"
     label_is_done_status: الحالة %{status_name} تعني أنها منجزة
-    label_sprint_board: لوحة السباق
-    label_sprint_report: Sprint report
+    label_sprint_board: "لوحة السبرنت"
+    label_sprint_report: "تقرير السبرنت"
     move_to_bucket_dialog_component:
-      title: الإنتقال إلى فئة المهام المتراكمة
+      title: "الانتقال إلى مجموعة المهام المتراكمة"
     move_to_sprint_dialog_component:
-      label_sprint: السباق
-      title: الانتقال إلى السباقات
-    multiple_active_sprints: سباقات نشطة متعددة
+      label_sprint: "السبرنت"
+      title: "الانتقال إلى سبرنت"
+    multiple_active_sprints: "عدة سبرنتات نشطة"
     points_label:
-      zero: النقاط
-      one: النقاط
-      two: points
-      few: points
-      many: points
-      other: نِقَاط
-    positions_could_not_be_rebuilt: تعذَر إعادة بناء المواقع.
-    positions_rebuilt_successfully: تم إعادة بناء المواقع بنجاح.
-    rebuild: إعِدْ بناء
-    rebuild_positions: أعِد بناء المواقع
-    remaining_hours: الأعمال المتبقية
+      zero: نقاط
+      one: نقطة
+      two: "نقاط"
+      few: "نقاط"
+      many: "نقطة"
+      other: "نقاط"
+    positions_could_not_be_rebuilt: "تعذرت إعادة بناء المواضع."
+    positions_rebuilt_successfully: "أُعيد بناء المواضع بنجاح."
+    rebuild: "إعادة بناء"
+    rebuild_positions: "إعادة بناء المواضع"
+    remaining_hours: "العمل المتبقي"
     selected_work_packages_component:
       label:
-        zero: "%{count} selected work packages"
-        one: "%{count} selected work package"
-        two: "%{count} selected work packages"
-        few: "%{count} selected work packages"
-        many: "%{count} selected work packages"
-        other: "%{count} selected work packages"
-    sharing: مشاركة السباق
+        zero: "%{count} حزمة عمل محددة"
+        one: "%{count} حزمة عمل محددة"
+        two: "حزمتا عمل محددتان"
+        few: "%{count} حزم عمل محددة"
+        many: "%{count} حزمة عمل محددة"
+        other: "%{count} حزمة عمل محددة"
+    sharing: "مشاركة السبرنت"
     sprint_component:
       action_menu:
         add_existing_work_package: إضافة حزمة عمل موجودة
         add_new_work_package: إضافة حزمة عمل جديدة
-        edit_sprint: تحرير السباق
+        edit_sprint: "تعديل السبرنت"
       blankslate_description: لم يتم تخطيط أي عناصر حتى الآن. اسحب العناصر إلى هنا لإضافتها.
       blankslate_title: "%{name} فارغ"
-      drop_zone_label: Drop here to add this item
-      label_actions: Sprint actions
-      label_complete_sprint: Complete sprint
-      label_start_sprint: Start sprint
-      start_sprint_disabled_reason_active_sprint: Another sprint is already active.
-      start_sprint_disabled_reason_finish_date_in_past: The planned finish date is in the past. Correct the sprint dates first.
-      start_sprint_disabled_reason_missing_dates: Start and finish dates are required in order to start the sprint.
-      start_sprint_disabled_reason_receiving_shared_sprints: This project's own sprints cannot be started while it is receiving shared sprints.
-      start_sprint_disabled_reason_shared_sprint: This sprint is from another project that doesn't support multiple active sprints.
+      drop_zone_label: "أفلت هنا لإضافة هذا العنصر"
+      label_actions: "إجراءات السبرنت"
+      label_complete_sprint: "إكمال السبرنت"
+      label_start_sprint: "بدء السبرنت"
+      start_sprint_disabled_reason_active_sprint: "يوجد سبرنت آخر نشط بالفعل."
+      start_sprint_disabled_reason_finish_date_in_past: "تاريخ الانتهاء المخطط في الماضي. صحّح تواريخ السبرنت أولًا."
+      start_sprint_disabled_reason_missing_dates: "تاريخا البدء والانتهاء مطلوبان لبدء السبرنت."
+      start_sprint_disabled_reason_receiving_shared_sprints: "لا يمكن بدء سبرنتات هذا المشروع الخاصة بينما يستلم سبرنتات مشتركة."
+      start_sprint_disabled_reason_shared_sprint: "هذا السبرنت من مشروع آخر لا يدعم تعدد السبرنتات النشطة."
     sprint_form:
-      goal_caption: The sprint goal is unique to this project and is not shared with other projects also using this sprint.
-      goal_for_this_project_label: "%{attribute} (for this project)"
+      goal_caption: "هدف السبرنت خاص بهذا المشروع ولا يُشارك مع المشاريع الأخرى التي تستخدم هذا السبرنت أيضًا."
+      goal_for_this_project_label: "%{attribute} (لهذا المشروع)"
     sprint_form_component:
-      shared_sprint_info_banner: This is a shared sprint. Modifications will be reflected in all projects using it.
-      shared_sprint_warning_banner: This is a shared sprint. You do not have the necessary permissions to edit it.
+      shared_sprint_info_banner: "هذا سبرنت مشترك. ستنعكس التعديلات في جميع المشاريع التي تستخدمه."
+      shared_sprint_warning_banner: "هذا سبرنت مشترك. لا تملك الصلاحيات اللازمة لتعديله."
     sprint_reports:
       header_infoline_component:
-        planned_html: 'Planned: %{range}'
-        started_at: 'Start time:'
+        planned_html: "المخطط: %{range}"
+        started_at: "وقت البدء:"
       navigation_component:
-        next: Next
-        previous: Previous
+        next: "التالي"
+        previous: "السابق"
       page_header_component:
-        breadcrumb: Report
-        title: "%{sprint} report"
+        breadcrumb: "التقرير"
+        title: "تقرير %{sprint}"
       report_unavailable_blankslate_component:
         missing_dates:
-          description: Sprint start and finish dates are necessary for the report to show.
-          heading: Missing sprint dates
+          description: "تاريخا بدء السبرنت وانتهائه ضروريان لعرض التقرير."
+          heading: "تواريخ السبرنت مفقودة"
         planned_dates_in_past:
-          description: The sprint was planned, but it was never executed. Change the planned start and finish dates to a future time in order to see the sprint report.
-          heading: Planned sprint dates are in the past
+          description: "خُطط السبرنت لكنه لم يُنفذ قط. غيّر تاريخي البدء والانتهاء المخططين إلى وقت مستقبلي لرؤية تقرير السبرنت."
+          heading: "تواريخ السبرنت المخططة في الماضي"
       widgets:
         burndown_chart:
           blankslate:
             no_estimated_hours:
-              description: The burndown chart will appear here once the sprint has an open work package with work time estimate.
-              heading: No work to display
+              description: "سيظهر مخطط الاحتراق التنازلي هنا بمجرد أن يحتوي السبرنت على حزمة عمل مفتوحة بتقدير لوقت العمل."
+              heading: "لا يوجد عمل لعرضه"
             no_story_points:
-              description: The burndown chart will appear here once the sprint has an open work package with estimated story points.
-              heading: No work to display
+              description: "سيظهر مخطط الاحتراق التنازلي هنا بمجرد أن يحتوي السبرنت على حزمة عمل مفتوحة بنقاط قصة مقدّرة."
+              heading: "لا يوجد عمل لعرضه"
             not_started:
-              description: The burndown chart will appear here after the sprint starts.
-              heading: No work to display
+              description: "سيظهر مخطط الاحتراق التنازلي هنا بعد بدء السبرنت."
+              heading: "لا يوجد عمل لعرضه"
+            not_started_without_estimated_hours:
+              description: "سيظهر مخطط الاحتراق التنازلي هنا بعد بدء السبرنت، بمجرد أن يحتوي على حزمة عمل مفتوحة بتقدير لوقت العمل."
+              heading: "لا يوجد عمل لعرضه"
+            not_started_without_story_points:
+              description: "سيظهر مخطط الاحتراق التنازلي هنا بعد بدء السبرنت، بمجرد أن يحتوي على حزمة عمل مفتوحة بنقاط قصة مقدّرة."
+              heading: "لا يوجد عمل لعرضه"
             too_long:
-              description: The sprint duration exceeded the 1-year limit of the burndown chart's timespan.
-              heading: No chart to display
+              description: "تجاوزت مدة السبرنت حد السنة الواحدة للنطاق الزمني لمخطط الاحتراق التنازلي."
+              heading: "لا يوجد مخطط لعرضه"
           series:
-            guideline: Guideline
+            guideline: "الخط الاسترشادي"
             projection:
-              story_points: Remaining story points (projection)
-              time: Remaining estimated time (projection)
+              story_points: "نقاط القصة المتبقية (إسقاط)"
+              time: "الوقت المقدّر المتبقي (إسقاط)"
             remaining:
-              story_points: Remaining story points
-              time: Remaining estimated time
-          title: Burndown chart
+              story_points: "نقاط القصة المتبقية"
+              time: "الوقت المقدّر المتبقي"
+          title: "مخطط الاحتراق التنازلي"
         burnup_chart:
           blankslate:
             no_estimated_hours:
-              description: The burnup chart will appear here once the sprint has received a work package with work time estimate.
-              heading: No work to display
+              description: "سيظهر مخطط الاحتراق التصاعدي هنا بمجرد أن يستلم السبرنت حزمة عمل بتقدير لوقت العمل."
+              heading: "لا يوجد عمل لعرضه"
             no_story_points:
-              description: The burnup chart will appear here once the sprint has received a work package with estimated story points.
-              heading: No work to display
+              description: "سيظهر مخطط الاحتراق التصاعدي هنا بمجرد أن يستلم السبرنت حزمة عمل بنقاط قصة مقدّرة."
+              heading: "لا يوجد عمل لعرضه"
             not_started:
-              description: The burnup chart will appear here after the sprint starts.
-              heading: No work to display
+              description: "سيظهر مخطط الاحتراق التصاعدي هنا بعد بدء السبرنت."
+              heading: "لا يوجد عمل لعرضه"
+            not_started_without_estimated_hours:
+              description: "سيظهر مخطط الاحتراق التصاعدي هنا بعد بدء السبرنت، بمجرد أن يحتوي على حزمة عمل بتقدير لوقت العمل."
+              heading: "لا يوجد عمل لعرضه"
+            not_started_without_story_points:
+              description: "سيظهر مخطط الاحتراق التصاعدي هنا بعد بدء السبرنت، بمجرد أن يحتوي على حزمة عمل بنقاط قصة مقدّرة."
+              heading: "لا يوجد عمل لعرضه"
             too_long:
-              description: The sprint duration exceeded the 1-year limit of the burnup chart's timespan.
-              heading: No chart to display
+              description: "تجاوزت مدة السبرنت حد السنة الواحدة للنطاق الزمني لمخطط الاحتراق التصاعدي."
+              heading: "لا يوجد مخطط لعرضه"
           series:
-            completed: Completed work
-            guideline: Guideline
-            projection: Total work scope (projection)
-            scope: Total work scope
-          title: Burnup chart
+            completed: "العمل المكتمل"
+            guideline: "الخط الاسترشادي"
+            projection: "نطاق العمل الكلي (إسقاط)"
+            scope: "نطاق العمل الكلي"
+          title: "مخطط الاحتراق التصاعدي"
         created_resolved_chart:
           blankslate:
             no_work:
-              description: The created vs resolved chart will appear here once a work package has been created or resolved within the sprint.
-              heading: No work to display
+              description: "سيظهر مخطط المُنشأ مقابل المحلول هنا بمجرد إنشاء أو حل حزمة عمل ضمن السبرنت."
+              heading: "لا يوجد عمل لعرضه"
             too_long:
-              description: The sprint duration exceeded the 1-year limit of the created vs resolved chart's timespan.
-              heading: No chart to display
-          title: Created vs resolved work packages
+              description: "تجاوزت مدة السبرنت حد السنة الواحدة للنطاق الزمني لمخطط المُنشأ مقابل المحلول."
+              heading: "لا يوجد مخطط لعرضه"
+          title: "حزم العمل المُنشأة مقابل المحلولة"
         epic_progress:
           blankslate:
             no_epics:
-              description: The epic progress chart will appear here once the sprint contains work packages tied to an epic.
-              heading: No epics to display
+              description: "سيظهر مخطط تقدم الملاحم هنا بمجرد أن يحتوي السبرنت على حزم عمل مرتبطة بملحمة."
+              heading: "لا توجد ملاحم لعرضها"
           card:
             progress:
               story_points:
-                zero: "%{resolved} / %{count} story points"
-                one: "%{resolved} / %{count} story point"
-                two: "%{resolved} / %{count} story points"
-                few: "%{resolved} / %{count} story points"
-                many: "%{resolved} / %{count} story points"
-                other: "%{resolved} / %{count} story points"
+                zero: "%{resolved} / %{count} نقطة قصة"
+                one: "%{resolved} / %{count} نقطة قصة"
+                two: "%{resolved} / نقطتا قصة"
+                few: "%{resolved} / %{count} نقاط قصة"
+                many: "%{resolved} / %{count} نقطة قصة"
+                other: "%{resolved} / %{count} نقطة قصة"
               time: "%{resolved} / %{count}"
               work_packages:
-                zero: "%{resolved} / %{count} work packages"
-                one: "%{resolved} / %{count} work package"
-                two: "%{resolved} / %{count} work packages"
-                few: "%{resolved} / %{count} work packages"
-                many: "%{resolved} / %{count} work packages"
-                other: "%{resolved} / %{count} work packages"
+                zero: "%{resolved} / %{count} حزمة عمل"
+                one: "%{resolved} / %{count} حزمة عمل"
+                two: "%{resolved} / حزمتا عمل"
+                few: "%{resolved} / %{count} حزم عمل"
+                many: "%{resolved} / %{count} حزمة عمل"
+                other: "%{resolved} / %{count} حزمة عمل"
             progress_label:
               story_points:
-                zero: "%{epic}: %{resolved} of %{count} story points completed"
-                one: "%{epic}: %{resolved} of %{count} story point completed"
-                two: "%{epic}: %{resolved} of %{count} story points completed"
-                few: "%{epic}: %{resolved} of %{count} story points completed"
-                many: "%{epic}: %{resolved} of %{count} story points completed"
-                other: "%{epic}: %{resolved} of %{count} story points completed"
-              time: "%{epic}: %{resolved} of %{count} completed"
+                zero: "%{epic}: %{resolved} من %{count} نقطة قصة مكتملة"
+                one: "%{epic}: %{resolved} من %{count} نقطة قصة مكتملة"
+                two: "%{epic}: %{resolved} من نقطتي قصة مكتملة"
+                few: "%{epic}: %{resolved} من %{count} نقاط قصة مكتملة"
+                many: "%{epic}: %{resolved} من %{count} نقطة قصة مكتملة"
+                other: "%{epic}: %{resolved} من %{count} نقطة قصة مكتملة"
+              time: "%{epic}: %{resolved} من %{count} مكتملة"
               work_packages:
-                zero: "%{epic}: %{resolved} of %{count} work packages completed"
-                one: "%{epic}: %{resolved} of %{count} work package completed"
-                two: "%{epic}: %{resolved} of %{count} work packages completed"
-                few: "%{epic}: %{resolved} of %{count} work packages completed"
-                many: "%{epic}: %{resolved} of %{count} work packages completed"
-                other: "%{epic}: %{resolved} of %{count} work packages completed"
+                zero: "%{epic}: %{resolved} من %{count} حزمة عمل مكتملة"
+                one: "%{epic}: %{resolved} من %{count} حزمة عمل مكتملة"
+                two: "%{epic}: %{resolved} من حزمتي عمل مكتملتين"
+                few: "%{epic}: %{resolved} من %{count} حزم عمل مكتملة"
+                many: "%{epic}: %{resolved} من %{count} حزمة عمل مكتملة"
+                other: "%{epic}: %{resolved} من %{count} حزمة عمل مكتملة"
             work_package_completed: "(%{percentage})"
-          title: Epic progress
+          title: "تقدم الملاحم"
         velocity_chart:
           average:
-            zero: 'Average of previous %{count} sprints:'
-            one: 'Average of previous sprint:'
-            two: 'Average of previous %{count} sprints:'
-            few: 'Average of previous %{count} sprints:'
-            many: 'Average of previous %{count} sprints:'
-            other: 'Average of previous %{count} sprints:'
-          average_legend: Average
-          committed: Committed
-          completed: Completed
-          story_points: "%{value} SP"
+            zero: "متوسط السبرنتات الـ %{count} السابقة:"
+            one: "متوسط السبرنت السابق:"
+            two: "متوسط السبرنتين السابقين:"
+            few: "متوسط السبرنتات الـ %{count} السابقة:"
+            many: "متوسط السبرنتات الـ %{count} السابقة:"
+            other: "متوسط السبرنتات الـ %{count} السابقة:"
+          average_legend: "المتوسط"
+          committed: "المُلتزم بها"
+          completed: "المكتملة"
+          story_points: "%{value} نقطة"
           summary:
             story_points:
-              zero: Bar chart of committed and completed story points of the last %{count} sprints.
-              one: Bar chart of committed and completed story points of the last sprint.
-              two: Bar chart of committed and completed story points of the last %{count} sprints.
-              few: Bar chart of committed and completed story points of the last %{count} sprints.
-              many: Bar chart of committed and completed story points of the last %{count} sprints.
-              other: Bar chart of committed and completed story points of the last %{count} sprints.
+              zero: "مخطط شريطي لنقاط القصة الملتزم بها والمكتملة في آخر %{count} سبرنتًا."
+              one: "مخطط شريطي لنقاط القصة الملتزم بها والمكتملة في السبرنت الأخير."
+              two: "مخطط شريطي لنقاط القصة الملتزم بها والمكتملة في آخر سبرنتين."
+              few: "مخطط شريطي لنقاط القصة الملتزم بها والمكتملة في آخر %{count} سبرنتات."
+              many: "مخطط شريطي لنقاط القصة الملتزم بها والمكتملة في آخر %{count} سبرنتًا."
+              other: "مخطط شريطي لنقاط القصة الملتزم بها والمكتملة في آخر %{count} سبرنت."
             time:
-              zero: Bar chart of committed and completed estimated time of the last %{count} sprints.
-              one: Bar chart of committed and completed estimated time of the last sprint.
-              two: Bar chart of committed and completed estimated time of the last %{count} sprints.
-              few: Bar chart of committed and completed estimated time of the last %{count} sprints.
-              many: Bar chart of committed and completed estimated time of the last %{count} sprints.
-              other: Bar chart of committed and completed estimated time of the last %{count} sprints.
-          summary_average: 'Average velocity: %{average}.'
+              zero: "مخطط شريطي للوقت المقدّر الملتزم به والمكتمل في آخر %{count} سبرنتًا."
+              one: "مخطط شريطي للوقت المقدّر الملتزم به والمكتمل في السبرنت الأخير."
+              two: "مخطط شريطي للوقت المقدّر الملتزم به والمكتمل في آخر سبرنتين."
+              few: "مخطط شريطي للوقت المقدّر الملتزم به والمكتمل في آخر %{count} سبرنتات."
+              many: "مخطط شريطي للوقت المقدّر الملتزم به والمكتمل في آخر %{count} سبرنتًا."
+              other: "مخطط شريطي للوقت المقدّر الملتزم به والمكتمل في آخر %{count} سبرنت."
+          summary_average: "متوسط السرعة: %{average}."
           summary_story_points:
-            zero: "%{value} story points"
-            one: "%{value} story point"
-            two: "%{value} story points"
-            few: "%{value} story points"
-            many: "%{value} story points"
-            other: "%{value} story points"
-          title: Velocity chart
+            zero: "%{value} نقطة قصة"
+            one: "%{value} نقطة قصة"
+            two: "نقطتا قصة"
+            few: "%{value} نقاط قصة"
+            many: "%{value} نقطة قصة"
+            other: "%{value} نقطة قصة"
+          title: "مخطط السرعة"
           velocity: "%{sprint}:"
           y_axis_title:
-            story_points: Story points
-            time: Estimated time
+            story_points: "نقاط القصة"
+            time: "الوقت المقدّر"
         work_package_graph:
           blankslate:
             no_work:
-              description: The work package graph will appear here once the sprint has received a work package.
-              heading: No work to display
+              description: "سيظهر مخطط حزم العمل هنا بمجرد أن يستلم السبرنت حزمة عمل."
+              heading: "لا يوجد عمل لعرضه"
           summary:
-            completed: 'Bar chart of the work packages in the sprint when it was completed, by status: %{description}.'
-            current: 'Bar chart of the work packages currently in the sprint, by status: %{description}.'
-          title: Work packages graph
+            completed: "مخطط شريطي لحزم العمل في السبرنت عند اكتماله، حسب الحالة: %{description}."
+            current: "مخطط شريطي لحزم العمل الموجودة حاليًا في السبرنت، حسب الحالة: %{description}."
+          title: "مخطط حزم العمل"
         work_package_overview:
           blocks:
             changed_after_start:
               change_html: "+%{added} %{divider} -%{removed}"
-              heading: Scope change
-              story_points_change_html: "+%{added} %{divider} -%{removed} story points"
+              heading: "تغيير النطاق"
+              story_points_change_html: "+%{added} %{divider} -%{removed} نقطة قصة"
             completed:
-              heading: Completed
+              heading: "المكتملة"
             initially_planned:
-              heading: Initially planned
+              heading: "المخططة مبدئيًا"
             unfinished:
-              heading: Unfinished
+              heading: "غير المكتملة"
           breakdown_block:
             blocks:
-              show_all: View all
-              show_all_label: 'View all: %{heading}'
-          closed_work_packages: Closed work packages
-          completed_estimated_time: Completed estimated time
-          completed_story_points: Completed story points
+              show_all: "عرض الكل"
+              show_all_label: "عرض الكل: %{heading}"
+          closed_work_packages: "حزم العمل المغلقة"
+          completed_estimated_time: "الوقت المقدّر المكتمل"
+          completed_story_points: "نقاط القصة المكتملة"
           progress_summary:
             story_points:
-              zero: "%{percentage} (%{resolved} of %{count} story points)"
-              one: "%{percentage} (%{resolved} of %{count} story point)"
-              two: "%{percentage} (%{resolved} of %{count} story points)"
-              few: "%{percentage} (%{resolved} of %{count} story points)"
-              many: "%{percentage} (%{resolved} of %{count} story points)"
-              other: "%{percentage} (%{resolved} of %{count} story points)"
-            time: "%{percentage} (%{resolved} of %{count})"
+              zero: "%{percentage} (%{resolved} من %{count} نقطة قصة)"
+              one: "%{percentage} (%{resolved} من %{count} نقطة قصة)"
+              two: "%{percentage} (%{resolved} من نقطتي قصة)"
+              few: "%{percentage} (%{resolved} من %{count} نقاط قصة)"
+              many: "%{percentage} (%{resolved} من %{count} نقطة قصة)"
+              other: "%{percentage} (%{resolved} من %{count} نقطة قصة)"
+            time: "%{percentage} (%{resolved} من %{count})"
             work_packages:
-              zero: "%{percentage} (%{resolved} of %{count} work packages)"
-              one: "%{percentage} (%{resolved} of %{count} work package)"
-              two: "%{percentage} (%{resolved} of %{count} work packages)"
-              few: "%{percentage} (%{resolved} of %{count} work packages)"
-              many: "%{percentage} (%{resolved} of %{count} work packages)"
-              other: "%{percentage} (%{resolved} of %{count} work packages)"
-          title: Work packages within the sprint
+              zero: "%{percentage} (%{resolved} من %{count} حزمة عمل)"
+              one: "%{percentage} (%{resolved} من %{count} حزمة عمل)"
+              two: "%{percentage} (%{resolved} من حزمتي عمل)"
+              few: "%{percentage} (%{resolved} من %{count} حزم عمل)"
+              many: "%{percentage} (%{resolved} من %{count} حزمة عمل)"
+              other: "%{percentage} (%{resolved} من %{count} حزمة عمل)"
+          title: "حزم العمل ضمن السبرنت"
         work_package_table:
           added:
             blankslate:
               empty:
-                description: Work packages that were added after the sprint start date will appear here.
+                description: "ستظهر هنا حزم العمل التي أُضيفت بعد تاريخ بدء السبرنت."
               not_started:
-                description: Added work packages will appear here after the sprint starts.
-            title: Scope increase after sprint start
+                description: "ستظهر حزم العمل المضافة هنا بعد بدء السبرنت."
+            title: "زيادة النطاق بعد بدء السبرنت"
           blankslate:
-            heading: No work packages to display
+            heading: "لا توجد حزم عمل لعرضها"
           completed:
             blankslate:
               empty:
-                description: Work packages that were completed in the sprint will appear here.
+                description: "ستظهر هنا حزم العمل التي اكتملت في السبرنت."
               not_started:
-                description: Completed work packages will appear here after the sprint starts.
-            title: Completed work
+                description: "ستظهر حزم العمل المكتملة هنا بعد بدء السبرنت."
+            title: "العمل المكتمل"
           removed:
             blankslate:
               empty:
-                description: Work packages that were removed after the sprint start date will appear here.
+                description: "ستظهر هنا حزم العمل التي أُزيلت بعد تاريخ بدء السبرنت."
               not_started:
-                description: Removed work packages will appear here after the sprint starts.
-            title: Scope decrease after sprint start
+                description: "ستظهر حزم العمل المزالة هنا بعد بدء السبرنت."
+            title: "نقص النطاق بعد بدء السبرنت"
           unfinished:
             blankslate:
               empty:
-                description: All work packages in this sprint are completed.
-                heading: Wow, all done!
+                description: "جميع حزم العمل في هذا السبرنت مكتملة."
+                heading: "رائع، اكتمل كل شيء!"
               not_started:
-                description: Unfinished work packages will appear here after the sprint starts.
-            title: Unfinished work
+                description: "ستظهر حزم العمل غير المكتملة هنا بعد بدء السبرنت."
+            title: "العمل غير المكتمل"
     sprints:
       date_cell_component:
-        planned: "(planned)"
+        planned: "(مخطط)"
       row_component:
         action_menu:
-          edit_sprint: Edit sprint
-          sprint_report: Sprint report
+          edit_sprint: "تعديل السبرنت"
+          sprint_report: "تقرير السبرنت"
     sprints_component:
       blankslate:
-        create_and_manage_description_html: To start planning your sprint, create one here or go to the %{settings_link} to receive sprints from a different project.
-        create_description_text: To start planning your sprint, create one here.
-        manage_description_html: To start planning your sprint, go to the %{settings_link} to receive sprints from a different project.
-        no_actions_description_text: No sprints are available for this project yet.
-        receive_and_manage_description_html: This project receives sprints from a different project. Manage this in the %{settings_link}.
-        receive_description_text: This project receives shared sprints from a different project, but none are available right now.
-        settings_link_text: project settings
-        title: No sprints present yet
-      button_new_sprint: New sprint
-    statuses_considered_closed_caption: 'Choose the statuses that represent a closed or finished state in your workflow. These will be treated as the "Closed" state across reporting (e.g. burndown) and sprint planning. For example, statuses like Done, Resolved, or Won''t Fix may all represent a closed work item in your process.
-
-      '
+        create_and_manage_description_html: "لبدء تخطيط سبرنتك، أنشئ واحدًا هنا أو انتقل إلى %{settings_link} لاستلام سبرنتات من مشروع آخر."
+        create_description_text: "لبدء تخطيط سبرنتك، أنشئ واحدًا هنا."
+        manage_description_html: "لبدء تخطيط سبرنتك، انتقل إلى %{settings_link} لاستلام سبرنتات من مشروع آخر."
+        no_actions_description_text: "لا توجد سبرنتات متاحة لهذا المشروع بعد."
+        receive_and_manage_description_html: "يستلم هذا المشروع سبرنتات من مشروع آخر. أدر هذا في %{settings_link}."
+        receive_description_text: "يستلم هذا المشروع سبرنتات مشتركة من مشروع آخر، لكن لا يوجد أي منها متاحًا الآن."
+        settings_link_text: "إعدادات المشروع"
+        title: "لا توجد سبرنتات بعد"
+      button_new_sprint: "سبرنت جديد"
+    statuses_considered_closed_caption: "اختر الحالات التي تمثل حالة مغلقة أو منتهية في سير عملك. ستُعامل كحالة \"مغلق\" في التقارير (مثل الاحتراق التنازلي) وتخطيط السبرنت. فمثلًا، قد تمثل حالات مثل تم، محلول، أو لن يُصلح جميعها عنصر عمل مغلقًا في عمليتك.\n"
     story_points:
-      zero: "%{count} story points"
-      one: "%{count} story point"
-      two: "%{count} story points"
-      few: "%{count} story points"
-      many: "%{count} story points"
-      other: "%{count} story points"
-    types_and_statuses: Types and statuses
+      zero: "%{count} نقطة قصة"
+      one: "%{count} نقطة قصة"
+      two: "نقطتا قصة"
+      few: "%{count} نقاط قصة"
+      many: "%{count} نقطة قصة"
+      other: "%{count} نقطة قصة"
+    types_and_statuses: "الأنواع والحالات"
     unassigned: غير المعيّنة
     user_preference:
-      button_update_backlogs: Update backlogs module
-      header_backlogs: ''
+      button_update_backlogs: "تحديث وحدة المهام المتراكمة"
+      header_backlogs: "وحدة المهام المتراكمة"
     work_package_card_menu_component:
       action_menu:
-        copy_work_package_id: Copy work package ID
-        move_menu: Move to position
-        move_to_backlog_bucket: Move to backlog bucket
-        move_to_inbox: Move to backlog inbox
-        move_to_sprint: Move to sprint
-        no_batch_actions: No actions available for the selected work packages.
-        stale_selection: The selection has changed. Refresh it before moving work packages.
-    work_package_is_closed: مجموعة العمل قد تمت، عندما
+        copy_work_package_id: "نسخ معرّف حزمة العمل"
+        move_menu: "نقل إلى موضع"
+        move_to_backlog_bucket: "نقل إلى مجموعة المهام المتراكمة"
+        move_to_inbox: "نقل إلى صندوق وارد المهام المتراكمة"
+        move_to_sprint: "نقل إلى سبرنت"
+        no_batch_actions: "لا توجد إجراءات متاحة لحزم العمل المحددة."
+        stale_selection: "تغيّر التحديد. حدّثه قبل نقل حزم العمل."
+    work_package_is_closed: "تُعتبر حزمة العمل منجزة عندما"
     work_packages:
       add_existing_dialog:
-        invalid_target: The target you are trying to add to is invalid.
-        target_not_found: The sprint or backlog you are trying to add to was not found.
+        invalid_target: "الهدف الذي تحاول الإضافة إليه غير صالح."
+        target_not_found: "لم يُعثر على السبرنت أو المهام المتراكمة التي تحاول الإضافة إليها."
       batch_update_service:
-        mixed_projects: All work packages of a batch must belong to the same project.
-        stale_batch: At least one work package changed while the move was being prepared. Please check the current positions and try again.
-        stale_predecessor: The work package to insert after has been moved elsewhere. Please check the current positions and try again.
-        unavailable_target: The destination list is no longer available. Please reload the page and try again.
-        unexpected_failure: The work packages could not be moved. Please try again.
+        mixed_projects: "يجب أن تنتمي جميع حزم عمل الدفعة إلى المشروع نفسه."
+        stale_batch: "تغيّرت حزمة عمل واحدة على الأقل أثناء تجهيز النقل. يرجى التحقق من المواضع الحالية والمحاولة مجددًا."
+        stale_predecessor: "حزمة العمل المطلوب الإدراج بعدها نُقلت إلى مكان آخر. يرجى التحقق من المواضع الحالية والمحاولة مجددًا."
+        unavailable_target: "القائمة الوجهة لم تعد متاحة. يرجى إعادة تحميل الصفحة والمحاولة مجددًا."
+        unexpected_failure: "تعذر نقل حزم العمل. يرجى المحاولة مجددًا."
       move:
-        moved_announcement: "%{label} moved to %{list}, position %{position} of %{total}"
+        moved_announcement: "نُقل %{label} إلى %{list}، الموضع %{position} من %{total}"
       move_collection:
-        invalid_ids: The list of work packages to move is invalid.
+        invalid_ids: "قائمة حزم العمل المطلوب نقلها غير صالحة."
         member_failed: "%{work_package}: %{reason}"
         moved_announcement:
-          zero: "%{count} work packages moved to %{list}, positions %{first} through %{last} of %{total}"
-          one: "%{count} work package moved to %{list}, position %{first} of %{total}"
-          two: "%{count} work packages moved to %{list}, positions %{first} through %{last} of %{total}"
-          few: "%{count} work packages moved to %{list}, positions %{first} through %{last} of %{total}"
-          many: "%{count} work packages moved to %{list}, positions %{first} through %{last} of %{total}"
-          other: "%{count} work packages moved to %{list}, positions %{first} through %{last} of %{total}"
-        too_many_work_packages: No more than %{max} work packages can be moved at once.
-        work_packages_not_found: At least one work package could not be found in this project.
+          zero: "نُقلت %{count} حزمة عمل إلى %{list}، المواضع من %{first} إلى %{last} من %{total}"
+          one: "نُقلت %{count} حزمة عمل إلى %{list}، الموضع %{first} من %{total}"
+          two: "نُقلت حزمتا عمل إلى %{list}، المواضع من %{first} إلى %{last} من %{total}"
+          few: "نُقلت %{count} حزم عمل إلى %{list}، المواضع من %{first} إلى %{last} من %{total}"
+          many: "نُقلت %{count} حزمة عمل إلى %{list}، المواضع من %{first} إلى %{last} من %{total}"
+          other: "نُقلت %{count} حزمة عمل إلى %{list}، المواضع من %{first} إلى %{last} من %{total}"
+        too_many_work_packages: "لا يمكن نقل أكثر من %{max} حزمة عمل دفعة واحدة."
+        work_packages_not_found: "تعذر العثور على حزمة عمل واحدة على الأقل في هذا المشروع."
       move_to_bucket_dialog:
-        no_available_destinations: There are no available backlog buckets for these work packages.
+        no_available_destinations: "لا توجد مجموعات مهام متراكمة متاحة لحزم العمل هذه."
       move_to_sprint_dialog:
-        no_available_destinations: There are no available sprints for these work packages.
+        no_available_destinations: "لا توجد سبرنتات متاحة لحزم العمل هذه."
       update_service:
-        invalid_target_type: 'list_type must be one of: backlog_bucket with a list_id, sprint with a list_id, or inbox without a list_id.'
-        missing_target: list_type or list_id must be present.
+        invalid_target_type: "يجب أن يكون list_type أحد: backlog_bucket مع list_id، أو sprint مع list_id، أو inbox بدون list_id."
+        missing_target: "يجب وجود list_type أو list_id."
   ee:
     features:
-      multiple_active_sprints: Multiple active sprints
-      sprint_report_pro_widgets: Full sprint report
-      sprint_sharing: Sprint sharing
+      multiple_active_sprints: "سبرنتات نشطة متعددة"
+      sprint_report_pro_widgets: "تقرير السبرنت الكامل"
+      sprint_sharing: "مشاركة السبرنت"
     upsell:
       multiple_active_sprints:
-        description: Run multiple sprints in parallel for different teams in your project for more control and flexibility.
+        description: "شغّل عدة سبرنتات بالتوازي لفرق مختلفة في مشروعك لمزيد من التحكم والمرونة."
       sprint_report_pro_widgets:
-        description: Add more charts, customize your report and access in-depth data about planning your team’s work.
+        description: "أضف المزيد من المخططات، وخصص تقريرك، واطلع على بيانات معمقة حول تخطيط عمل فريقك."
       sprint_sharing:
-        description: Share sprints across projects to align teams and coordinate work in scaled agile setups (SAFe).
-  label_all_sprints: All sprints
-  label_backlog: Backlog
-  label_backlog_and_sprints: Backlog and sprints
-  label_backlog_bucket_edit: Edit backlog bucket
-  label_backlog_bucket_new: New backlog bucket
-  label_backlogs: الأعمال المتراكمة غير المنجزة
-  label_burndown_chart: Burndown chart
-  label_inbox: الوارد
+        description: "شارك السبرنتات عبر المشاريع لمواءمة الفرق وتنسيق العمل في أطر العمل الرشيقة الموسعة (SAFe)."
+  label_all_sprints: "جميع السبرنتات"
+  label_backlog: "المهام المتراكمة"
+  label_backlog_and_sprints: "المهام المتراكمة والسبرنتات"
+  label_backlog_bucket_edit: "تعديل مجموعة المهام المتراكمة"
+  label_backlog_bucket_new: "مجموعة مهام متراكمة جديدة"
+  label_backlogs: "المهام المتراكمة"
+  label_burndown_chart: "مخطط الاحتراق التنازلي"
+  label_inbox: "صندوق الوارد"
   label_points_burn_down: الأسفل
   label_points_burn_up: الأعلى
-  label_sprint_board: Sprint board
-  label_sprint_edit: Edit sprint
-  label_sprint_new: New sprint
+  label_sprint_board: "لوحة السبرنت"
+  label_sprint_edit: "تعديل السبرنت"
+  label_sprint_new: "سبرنت جديد"
   label_task_board: لوحة المهمة
-  notice_successful_finish: The sprint was completed.
-  notice_successful_start: The sprint was started.
-  notice_unsuccessful_finish: The sprint could not be completed.
-  notice_unsuccessful_finish_with_reason: 'The sprint could not be completed: %{reason}'
-  notice_unsuccessful_start: The sprint could not be started.
-  notice_unsuccessful_start_with_reason: 'The sprint could not be started: %{reason}'
+  notice_successful_finish: "اكتمل السبرنت."
+  notice_successful_start: "بدأ السبرنت."
+  notice_unsuccessful_finish: "تعذر إكمال السبرنت."
+  notice_unsuccessful_finish_with_reason: "تعذر إكمال السبرنت: %{reason}"
+  notice_unsuccessful_start: "تعذر بدء السبرنت."
+  notice_unsuccessful_start_with_reason: "تعذر بدء السبرنت: %{reason}"
   notice_work_package_invisible_after_move:
-    zero: "%{count} work packages were moved to %{backlog} but are not visible because their type or status is excluded from the backlog.\n"
-    one: 'The work package was moved to %{backlog} but is not visible because its type or status is excluded from the backlog.
-
-      '
-    two: "%{count} work packages were moved to %{backlog} but are not visible because their type or status is excluded from the backlog.\n"
-    few: "%{count} work packages were moved to %{backlog} but are not visible because their type or status is excluded from the backlog.\n"
-    many: "%{count} work packages were moved to %{backlog} but are not visible because their type or status is excluded from the backlog.\n"
-    other: "%{count} work packages were moved to %{backlog} but are not visible because their type or status is excluded from the backlog.\n"
-  permission_create_sprints: Create sprints
-  permission_manage_backlogs_configuration: Manage backlogs configuration
-  permission_manage_backlogs_configuration_explanation: 'Allows configuring the backlogs module including: choosing which work package types to hide from the backlog, defining which statuses represent a closed or finished state in the project''s workflow and selecting the unit for velocity.
-
-    '
-  permission_manage_sprint_items: Manage sprint items
-  permission_share_sprint: Share sprint
-  permission_start_complete_sprint: Start/complete sprint
-  permission_view_sprints: View sprints
+    zero: "نُقلت %{count} حزمة عمل إلى %{backlog} لكنها غير مرئية لأن نوعها أو حالتها مستبعدة من المهام المتراكمة.\n"
+    one: "نُقلت حزمة العمل إلى %{backlog} لكنها غير مرئية لأن نوعها أو حالتها مستبعدة من المهام المتراكمة.\n"
+    two: "نُقلت حزمتا عمل إلى %{backlog} لكنهما غير مرئيتين لأن نوعهما أو حالتهما مستبعدة من المهام المتراكمة.\n"
+    few: "نُقلت %{count} حزم عمل إلى %{backlog} لكنها غير مرئية لأن نوعها أو حالتها مستبعدة من المهام المتراكمة.\n"
+    many: "نُقلت %{count} حزمة عمل إلى %{backlog} لكنها غير مرئية لأن نوعها أو حالتها مستبعدة من المهام المتراكمة.\n"
+    other: "نُقلت %{count} حزمة عمل إلى %{backlog} لكنها غير مرئية لأن نوعها أو حالتها مستبعدة من المهام المتراكمة.\n"
+  permission_create_sprints: "إنشاء السبرنتات"
+  permission_manage_backlogs_configuration: "إدارة إعدادات المهام المتراكمة"
+  permission_manage_backlogs_configuration_explanation: "يسمح بتهيئة وحدة المهام المتراكمة بما في ذلك: اختيار أنواع حزم العمل المخفاة من المهام المتراكمة، وتحديد الحالات التي تمثل حالة مغلقة أو منتهية في سير عمل المشروع، واختيار وحدة السرعة.\n"
+  permission_manage_sprint_items: "إدارة عناصر السبرنت"
+  permission_share_sprint: "مشاركة السبرنت"
+  permission_start_complete_sprint: "بدء/إكمال السبرنت"
+  permission_view_sprints: "عرض السبرنتات"
   plugin_openproject_backlogs:
-    description: This module adds features enabling agile teams to work with OpenProject in Scrum projects.
-    name: OpenProject Backlogs
-  project_module_backlogs: الأعمال المتراكمة غير المنجزة
+    description: "تضيف هذه الوحدة ميزات تمكّن الفرق الرشيقة من العمل مع OpenProject في مشاريع Scrum."
+    name: "OpenProject Backlogs"
+  project_module_backlogs: "المهام المتراكمة"
   projects:
     copy:
-      backlog_buckets: Backlog buckets
-      sprints: Sprints
+      backlog_buckets: "مجموعات المهام المتراكمة"
+      sprints: "السبرنتات"
     settings:
       backlog_estimation_unit:
-        estimation_unit: Unit
+        estimation_unit: "الوحدة"
         options:
           none:
-            caption: The number of work packages will be used as the default unit in charts. Some sprint report charts won't be displayed.
-            label: None
+            caption: "سيُستخدم عدد حزم العمل كوحدة افتراضية في المخططات. لن تُعرض بعض مخططات تقرير السبرنت."
+            label: "بلا"
           story_points:
-            caption: The cards and charts will display story points.
-            label: Story points
+            caption: "ستعرض البطاقات والمخططات نقاط القصة."
+            label: "نقاط القصة"
           time:
-            caption: The cards and charts will display work time estimates.
-            label: Work time estimate
+            caption: "ستعرض البطاقات والمخططات تقديرات وقت العمل."
+            label: "تقدير وقت العمل"
       backlog_sharing:
         options:
           no_sharing:
-            caption: Sprints created in this project will only be available and visible to this project. They will also not be visible to subprojects.
-            label: لا تشارك
+            caption: "السبرنتات المنشأة في هذا المشروع ستكون متاحة ومرئية لهذا المشروع فقط. ولن تكون مرئية للمشاريع الفرعية أيضًا."
+            label: "بلا مشاركة"
           receive_shared:
-            caption: This project can only use sprints shared by other projects.
-            label: Receive shared sprints
-            warning: This project can only use sprints shared by other projects. Unused sprints created in this project in the past, will no longer be visible.
+            caption: "يمكن لهذا المشروع استخدام السبرنتات المشتركة من مشاريع أخرى فقط."
+            label: "استلام السبرنتات المشتركة"
+            warning: "يمكن لهذا المشروع استخدام السبرنتات المشتركة من مشاريع أخرى فقط. السبرنتات غير المستخدمة المنشأة في هذا المشروع سابقًا لن تكون مرئية بعد الآن."
           share_all_projects:
-            caption: Sprints created in this project will be available to all projects in this instance. If you select this option, it will no longer be available to other projects.
-            disabled_caption: Option not available since project "%{name}" is currently sharing with all projects and only one project can do this.
-            disabled_caption_anonymous: Option not available since another project is currently sharing with all projects and only one project can do this.
+            caption: "ستكون السبرنتات المنشأة في هذا المشروع متاحة لجميع المشاريع في هذه المنصة. إذا اخترت هذا الخيار، فلن يكون متاحًا للمشاريع الأخرى."
+            disabled_caption: "الخيار غير متاح لأن المشروع \"%{name}\" يشارك حاليًا مع جميع المشاريع ويمكن لمشروع واحد فقط فعل ذلك."
+            disabled_caption_anonymous: "الخيار غير متاح لأن مشروعًا آخر يشارك حاليًا مع جميع المشاريع ويمكن لمشروع واحد فقط فعل ذلك."
             label: جميع المشاريع
           share_subprojects:
-            caption: Sprints created in this project will be available to all subprojects of the current project.
-            info: Sharing a sprint will share the name, status and the start and finish dates in all projects. These cannot be modified in projects that receive and use these sprints.
-            label: Subprojects
-        sprint_sharing: Share sprints
+            caption: "ستكون السبرنتات المنشأة في هذا المشروع متاحة لجميع المشاريع الفرعية للمشروع الحالي."
+            info: "ستؤدي مشاركة سبرنت إلى مشاركة الاسم والحالة وتاريخي البدء والانتهاء في جميع المشاريع. لا يمكن تعديلها في المشاريع التي تستلم هذه السبرنتات وتستخدمها."
+            label: "المشاريع الفرعية"
+        sprint_sharing: "مشاركة السبرنتات"
       backlogs:
         estimation_unit_form_component:
-          description: Select the default unit of measuring effort, velocity and capacity that matches the workflow of your agile team. They will be shown in the backlog and sprint reports.
-          heading: Default unit of velocity, effort and capacity
+          description: "اختر الوحدة الافتراضية لقياس الجهد والسرعة والسعة التي تطابق سير عمل فريقك الرشيق. ستُعرض في المهام المتراكمة وتقارير السبرنت."
+          heading: "الوحدة الافتراضية للسرعة والجهد والسعة"
         multiple_active_sprints:
-          description: By default, only one sprint can be active at a time per project. You can change this so that multiple sprints can be active in parallel in this project.
-          heading: Number of active sprints
+          description: "افتراضيًا، يمكن أن يكون سبرنت واحد فقط نشطًا في كل مرة لكل مشروع. يمكنك تغيير هذا ليتمكن عدة سبرنتات من النشاط بالتوازي في هذا المشروع."
+          heading: "عدد السبرنتات النشطة"
         multiple_active_sprints_component:
-          cannot_turn_off: Multiple sprints are currently active. To switch back to allow only one active sprint at a time, please first ensure that at most one sprint is active.
-          not_available_html: Multiple active sprints are not available when <a href=%{sprint_sharing_url}>sprint sharing</a> or receiving is enabled.
+          cannot_turn_off: "عدة سبرنتات نشطة حاليًا. للعودة إلى السماح بسبرنت نشط واحد فقط في كل مرة، يرجى التأكد أولًا من وجود سبرنت نشط واحد على الأكثر."
+          not_available_html: "السبرنتات النشطة المتعددة غير متاحة عند تفعيل <a href=%{sprint_sharing_url}>مشاركة السبرنتات</a> أو الاستلام."
         sharing_form_component:
-          disabled_due_to_multiple_active_sprints: Sprint sharing is not available when multiple active sprints are enabled.
-          sharing_description: This project can either share its own sprints, receive shared sprints or handle sprints independently (no sharing).
-          sharing_fallback_description: Lacking a corporate enterprise plan, the sharing options are limited to the project's own sprints. The currently active setting remains active.
+          disabled_due_to_multiple_active_sprints: "مشاركة السبرنتات غير متاحة عند تفعيل السبرنتات النشطة المتعددة."
+          sharing_description: "يمكن لهذا المشروع إما مشاركة سبرنتاته الخاصة، أو استلام سبرنتات مشتركة، أو التعامل مع السبرنتات باستقلالية (بلا مشاركة)."
+          sharing_fallback_description: "لغياب خطة مؤسسة، تقتصر خيارات المشاركة على سبرنتات المشروع الخاصة. يبقى الإعداد النشط حاليًا ساريًا."
   query_fields:
-    backlog_inbox: Backlog inbox
-  remaining_hours: الساعات المتبقية
+    backlog_inbox: "صندوق وارد المهام المتراكمة"
+  remaining_hours: "العمل المتبقي"

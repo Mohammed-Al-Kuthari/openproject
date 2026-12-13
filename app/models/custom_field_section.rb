@@ -39,6 +39,27 @@ class CustomFieldSection < ApplicationRecord
 
   default_scope { order(:position) }
 
+  # Renaming a section makes its name user-authored, so it is no longer
+  # treated as the seeder-created built-in default.
+  before_save :clear_built_in_on_rename, if: :will_save_change_to_name?
+
+  # Display name: the built-in default section (created by the seeder, never
+  # renamed) is shown in the current UI locale; every other section shows its
+  # stored, user-authored name.
+  def localized_name
+    if built_in?
+      I18n.t(self.class.default_section_label_key)
+    else
+      name
+    end
+  end
+
+  # I18n key of the seeder-created default section's label; each subclass
+  # names its own default section.
+  def self.default_section_label_key
+    raise "#{name} must define .default_section_label_key to localize its built-in default section"
+  end
+
   store_attribute :display_representation, :overview, :string, default: DEFAULT_OVERVIEW_KEY
 
   def shown_in_overview_sidebar?
@@ -104,5 +125,12 @@ class CustomFieldSection < ApplicationRecord
               end
     keys.insert(new_idx, key)
     update_column(:attribute_order, keys)
+  end
+
+  private
+
+  def clear_built_in_on_rename
+    # On create the name is always "changed"; only an update is a rename.
+    self.built_in = false if persisted?
   end
 end

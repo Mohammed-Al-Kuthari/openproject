@@ -1,11 +1,11 @@
 ---
 ar:
   js:
-    button_allocate_resource: Allocate resource
+    button_allocate_resource: "تخصيص مورد"
     resource_management:
-      create_placeholder_user: Create placeholder user with filter criteria
-      hidden_user: Hidden user
+      create_placeholder_user: "إنشاء مستخدم مؤقت بمعايير تصفية"
+      hidden_user: "مستخدم مخفي"
       my_time_management:
-        finish_by: Finish by %{date}
-        finish_today: Finish today
-      show_allocations: Show resource allocations
+        finish_by: "الانتهاء بحلول %{date}"
+        finish_today: "الانتهاء اليوم"
+      show_allocations: "إظهار تخصيصات الموارد"

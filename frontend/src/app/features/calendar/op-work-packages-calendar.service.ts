@@ -372,9 +372,9 @@ export class OpWorkPackagesCalendarService extends UntilDestroyedMixin {
       timeZone: this.configuration.isTimezoneSet() ? this.configuration.timezone() : 'local',
       height: 'auto',
       headerToolbar: {
-        left: 'prev,next today',
+        start: 'prev,next today',
         center: 'title',
-        right: '',
+        end: '',
       },
       initialDate: this.initialDate,
       initialView: this.initialView,

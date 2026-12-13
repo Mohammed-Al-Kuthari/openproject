@@ -3,190 +3,190 @@ ar:
   activerecord:
     attributes:
       squashtm_integration/project_link:
-        project: Project
-        squashtm_project: SquashTM project
+        project: "المشروع"
+        squashtm_project: "مشروع SquashTM"
       squashtm_integration/server:
-        api_token: API token
-        base_url: SquashTM URL
+        api_token: "رمز API"
+        base_url: "رابط SquashTM"
       squashtm_integration/work_package_link:
-        squashtm_requirement: SquashTM requirement
-        work_package: Work package
+        squashtm_requirement: "متطلب SquashTM"
+        work_package: "حزمة العمل"
     errors:
       models:
         squashtm_integration/project_link:
           attributes:
             base:
-              project_already_linked: The project is already linked to a SquashTM project.
-              squashtm_project_not_found: The SquashTM project %{squashtm_project_id} does not exist or is not visible to the SquashTM account used by OpenProject.
-              squashtm_project_unavailable: The SquashTM project %{squashtm_project_id} could not be verified because the SquashTM server is not reachable. Please try again later.
-              squashtm_server_not_configured: No SquashTM server is configured. Please contact your instance administrator.
+              project_already_linked: "المشروع مرتبط بالفعل بمشروع SquashTM."
+              squashtm_project_not_found: "مشروع SquashTM رقم %{squashtm_project_id} غير موجود أو غير مرئي لحساب SquashTM الذي يستخدمه OpenProject."
+              squashtm_project_unavailable: "تعذر التحقق من مشروع SquashTM رقم %{squashtm_project_id} لأن خادم SquashTM غير متاح. يرجى المحاولة لاحقًا."
+              squashtm_server_not_configured: "لم يُهيأ أي خادم SquashTM. يرجى التواصل مع مدير المنصة."
               work_packages_linked:
-                zero: "%{count} work packages are still linked to SquashTM requirements. Remove their links to unlink the project."
-                one: 1 work package is still linked to a SquashTM requirement. Remove its link to unlink the project.
-                two: "%{count} work packages are still linked to SquashTM requirements. Remove their links to unlink the project."
-                few: "%{count} work packages are still linked to SquashTM requirements. Remove their links to unlink the project."
-                many: "%{count} work packages are still linked to SquashTM requirements. Remove their links to unlink the project."
-                other: "%{count} work packages are still linked to SquashTM requirements. Remove their links to unlink the project."
+                zero: "لا تزال %{count} حزم عمل مرتبطة بمتطلبات SquashTM. أزل روابطها لفك ارتباط المشروع."
+                one: "لا تزال حزمة عمل واحدة مرتبطة بمتطلب SquashTM. أزل رابطها لفك ارتباط المشروع."
+                two: "لا تزال حزمتا عمل مرتبطتين بمتطلبي SquashTM. أزل رابطيهما لفك ارتباط المشروع."
+                few: "لا تزال %{count} حزم عمل مرتبطة بمتطلبات SquashTM. أزل روابطها لفك ارتباط المشروع."
+                many: "لا تزال %{count} حزمة عمل مرتبطة بمتطلبات SquashTM. أزل روابطها لفك ارتباط المشروع."
+                other: "لا تزال %{count} حزمة عمل مرتبطة بمتطلبات SquashTM. أزل روابطها لفك ارتباط المشروع."
         squashtm_integration/server:
           attributes:
             base:
-              api_token_rejected: The SquashTM server rejected the API token.
-              base_url_cannot_be_connected_to: The SquashTM server at %{url} could not be reached. Please ensure it is running and reachable from OpenProject.
-              base_url_invalid: The SquashTM URL %{url} is not a valid URL.
-              base_url_not_squashtm: The server at %{url} did not answer like a SquashTM server. Please check that the URL includes the SquashTM context path (for example https://squashtm.example.com/squash).
-              base_url_request_timed_out: The SquashTM server at %{url} did not respond in time. Please ensure it is reachable and not overloaded.
-              base_url_server_error: The SquashTM server at %{url} responded with an error (HTTP %{status}). Please ensure it is running and healthy.
-              base_url_ssl_error: The SquashTM server at %{url} could not be reached over a secure connection. Please check its TLS certificate.
-              base_url_ssrf_filtered: The SquashTM URL %{url} resolves to a blocked address. If the server runs on an internal network, allow its IP via the %{env_name} environment variable.
-              singleton: Only one SquashTM server can be configured.
-              squashtm_version_unsupported: The SquashTM server runs version %{version}, but version %{minimum} or newer is required.
+              api_token_rejected: "رفض خادم SquashTM رمز API."
+              base_url_cannot_be_connected_to: "تعذر الوصول إلى خادم SquashTM على %{url}. يرجى التأكد من أنه يعمل ويمكن الوصول إليه من OpenProject."
+              base_url_invalid: "رابط SquashTM %{url} ليس رابطًا صالحًا."
+              base_url_not_squashtm: "الخادم على %{url} لم يستجب كخادم SquashTM. يرجى التحقق من أن الرابط يتضمن مسار سياق SquashTM (مثل https://squashtm.example.com/squash)."
+              base_url_request_timed_out: "خادم SquashTM على %{url} لم يستجب في الوقت المناسب. يرجى التأكد من أنه متاح وغير مثقل."
+              base_url_server_error: "استجاب خادم SquashTM على %{url} بخطأ (HTTP %{status}). يرجى التأكد من أنه يعمل وسليم."
+              base_url_ssl_error: "تعذر الوصول إلى خادم SquashTM على %{url} عبر اتصال آمن. يرجى التحقق من شهادة TLS الخاصة به."
+              base_url_ssrf_filtered: "رابط SquashTM %{url} يشير إلى عنوان محظور. إذا كان الخادم يعمل على شبكة داخلية، فاسمح بعنوان IP الخاص به عبر متغير البيئة %{env_name}."
+              singleton: "يمكن تهيئة خادم SquashTM واحد فقط."
+              squashtm_version_unsupported: "يعمل خادم SquashTM بالإصدار %{version}، لكن الإصدار %{minimum} أو أحدث مطلوب."
         squashtm_integration/work_package_link:
           attributes:
             base:
-              squashtm_project_not_linked: This project is not linked to a SquashTM project.
-              squashtm_requirement_not_found: The SquashTM requirement %{squashtm_requirement_id} does not exist or is not visible to the SquashTM account used by OpenProject.
-              squashtm_requirement_not_in_linked_project: The SquashTM requirement %{squashtm_requirement_id} does not belong to the SquashTM project linked to this project.
-              squashtm_requirement_unavailable: The SquashTM requirement %{squashtm_requirement_id} could not be verified because the SquashTM server is not reachable. Please try again later.
-              squashtm_server_not_configured: No SquashTM server is configured. Please contact your instance administrator.
-              work_package_already_linked: The work package is already linked to a SquashTM requirement.
+              squashtm_project_not_linked: "هذا المشروع غير مرتبط بمشروع SquashTM."
+              squashtm_requirement_not_found: "متطلب SquashTM رقم %{squashtm_requirement_id} غير موجود أو غير مرئي لحساب SquashTM الذي يستخدمه OpenProject."
+              squashtm_requirement_not_in_linked_project: "متطلب SquashTM رقم %{squashtm_requirement_id} لا ينتمي إلى مشروع SquashTM المرتبط بهذا المشروع."
+              squashtm_requirement_unavailable: "تعذر التحقق من متطلب SquashTM رقم %{squashtm_requirement_id} لأن خادم SquashTM غير متاح. يرجى المحاولة لاحقًا."
+              squashtm_server_not_configured: "لم يُهيأ أي خادم SquashTM. يرجى التواصل مع مدير المنصة."
+              work_package_already_linked: "حزمة العمل مرتبطة بالفعل بمتطلب SquashTM."
   journals:
     cause_descriptions:
       squashtm_requirement: "%{name}"
-      squashtm_requirement_id_only: ID %{id}
+      squashtm_requirement_id_only: "المعرّف %{id}"
       squashtm_requirement_with_reference: "%{reference} – %{name}"
     caused_changes:
-      squashtm_requirement_linked: 'SquashTM requirement linked:'
-      squashtm_requirement_unlinked: 'SquashTM requirement unlinked:'
-  permission_manage_squashtm_integration: Manage SquashTM integration
-  permission_manage_squashtm_requirements: Manage SquashTM requirements
-  permission_view_squashtm: View SquashTM
-  project_module_squashtm: SquashTM
+      squashtm_requirement_linked: "رُبط متطلب SquashTM:"
+      squashtm_requirement_unlinked: "فُك ارتباط متطلب SquashTM:"
+  permission_manage_squashtm_integration: "إدارة تكامل SquashTM"
+  permission_manage_squashtm_requirements: "إدارة متطلبات SquashTM"
+  permission_view_squashtm: "عرض SquashTM"
+  project_module_squashtm: "SquashTM"
   squashtm_integration:
     admin:
       delete_server_dialog_component:
-        description: Work packages will no longer show SquashTM test results until a server is configured again.
-        heading: Delete the SquashTM server configuration?
-        title: Delete SquashTM server
+        description: "لن تعرض حزم العمل نتائج اختبارات SquashTM حتى يُهيأ خادم مجددًا."
+        heading: "حذف تهيئة خادم SquashTM؟"
+        title: "حذف خادم SquashTM"
       server_form:
-        api_token_caption: A personal API token of the SquashTM account OpenProject uses. Everything this account can read in SquashTM can be shown in OpenProject.
-        api_token_caption_stored: A token is stored. Leave this field empty to keep it, or enter a new token to replace it.
-        base_url_caption: The address of the SquashTM server, including its context path.
+        api_token_caption: "رمز API شخصي لحساب SquashTM الذي يستخدمه OpenProject. كل ما يمكن لهذا الحساب قراءته في SquashTM يمكن عرضه في OpenProject."
+        api_token_caption_stored: "يوجد رمز مخزن. اترك هذا الحقل فارغًا للاحتفاظ به، أو أدخل رمزًا جديدًا لاستبداله."
+        base_url_caption: "عنوان خادم SquashTM، بما في ذلك مسار السياق الخاص به."
       servers:
         show:
-          description: Connect OpenProject to a SquashTM server to show test cases, executions and results on work packages.
-          linked_html: OpenProject is linked to the SquashTM server at %{url}.
-          test_connection: Test connection
-          testing_connection: Testing connection...
-          title: SquashTM
-          unlink: Unlink
+          description: "اربط OpenProject بخادم SquashTM لعرض حالات الاختبار والتنفيذات والنتائج على حزم العمل."
+          linked_html: "OpenProject مرتبط بخادم SquashTM على %{url}."
+          test_connection: "اختبار الاتصال"
+          testing_connection: "جارٍ اختبار الاتصال..."
+          title: "SquashTM"
+          unlink: "فك الارتباط"
         test_connection:
-          failure: 'The connection to SquashTM failed: %{reason}'
-          success: The connection to SquashTM was successful.
+          failure: "فشل الاتصال بـ SquashTM: %{reason}"
+          success: "نجح الاتصال بـ SquashTM."
         update:
-          connection_warning: 'The settings were saved, but the connection to SquashTM failed: %{reason}'
+          connection_warning: "حُفظت الإعدادات، لكن الاتصال بـ SquashTM فشل: %{reason}"
     execution_statuses:
-      blocked: Blocked
-      cancelled: Cancelled
-      error: Error
-      failure: Failed
-      not_executed: Not executed
-      not_found: Not found
-      not_run: Not run
-      ready: Ready
-      running: Running
-      settled: Settled
-      skipped: Skipped
-      success: Passed
-      untestable: Untestable
-      warning: Warning
+      blocked: "محظور"
+      cancelled: "ملغى"
+      error: "خطأ"
+      failure: "فاشل"
+      not_executed: "لم يُنفذ"
+      not_found: "غير موجود"
+      not_run: "لم يُشغل"
+      ready: "جاهز"
+      running: "قيد التشغيل"
+      settled: "مُسوّى"
+      skipped: "متجاوَز"
+      success: "ناجح"
+      untestable: "غير قابل للاختبار"
+      warning: "تحذير"
     project_settings:
       delete_project_link_dialog_component:
-        confirm: Unlink
-        description: Work packages of this project will no longer show SquashTM test results.
-        heading: Unlink the SquashTM project %{name}?
-        no_work_packages_linked: No work package is currently linked to a SquashTM requirement.
-        title: Unlink SquashTM project
+        confirm: "فك الارتباط"
+        description: "لن تعرض حزم عمل هذا المشروع نتائج اختبارات SquashTM بعد الآن."
+        heading: "فك ارتباط مشروع SquashTM %{name}؟"
+        no_work_packages_linked: "لا توجد حزمة عمل مرتبطة حاليًا بمتطلب SquashTM."
+        title: "فك ارتباط مشروع SquashTM"
         unlink_work_packages:
-          zero: Remove all %{count} SquashTM requirement links and unlink project
-          one: Remove the SquashTM requirement link and unlink project
-          two: Remove all %{count} SquashTM requirement links and unlink project
-          few: Remove all %{count} SquashTM requirement links and unlink project
-          many: Remove all %{count} SquashTM requirement links and unlink project
-          other: Remove all %{count} SquashTM requirement links and unlink project
+          zero: "إزالة جميع روابط متطلبات SquashTM البالغ عددها %{count} وفك ارتباط المشروع"
+          one: "إزالة رابط متطلب SquashTM وفك ارتباط المشروع"
+          two: "إزالة رابطي متطلبي SquashTM وفك ارتباط المشروع"
+          few: "إزالة جميع روابط متطلبات SquashTM البالغ عددها %{count} وفك ارتباط المشروع"
+          many: "إزالة جميع روابط متطلبات SquashTM البالغ عددها %{count} وفك ارتباط المشروع"
+          other: "إزالة جميع روابط متطلبات SquashTM البالغ عددها %{count} وفك ارتباط المشروع"
       linked_project_component:
-        linked_to_html: This project is linked to the SquashTM project %{name}.
-        unlink: Unlink
+        linked_to_html: "هذا المشروع مرتبط بمشروع SquashTM %{name}."
+        unlink: "فك الارتباط"
       linked_work_packages_component:
         linked:
-          zero: "%{count} work packages are still linked to SquashTM requirements:"
-          one: '1 work package is still linked to a SquashTM requirement:'
-          two: "%{count} work packages are still linked to SquashTM requirements:"
-          few: "%{count} work packages are still linked to SquashTM requirements:"
-          many: "%{count} work packages are still linked to SquashTM requirements:"
-          other: "%{count} work packages are still linked to SquashTM requirements:"
+          zero: "لا تزال %{count} حزم عمل مرتبطة بمتطلبات SquashTM:"
+          one: "لا تزال حزمة عمل واحدة مرتبطة بمتطلب SquashTM:"
+          two: "لا تزال حزمتا عمل مرتبطتين بمتطلبي SquashTM:"
+          few: "لا تزال %{count} حزم عمل مرتبطة بمتطلبات SquashTM:"
+          many: "لا تزال %{count} حزمة عمل مرتبطة بمتطلبات SquashTM:"
+          other: "لا تزال %{count} حزمة عمل مرتبطة بمتطلبات SquashTM:"
         more:
-          zero: and %{count} more work packages
-          one: and 1 more work package
-          two: and %{count} more work packages
-          few: and %{count} more work packages
-          many: and %{count} more work packages
-          other: and %{count} more work packages
+          zero: "و%{count} حزم عمل أخرى"
+          one: "وحزمة عمل أخرى واحدة"
+          two: "وحزمتا عمل أخريان"
+          few: "و%{count} حزم عمل أخرى"
+          many: "و%{count} حزمة عمل أخرى"
+          other: "و%{count} حزمة عمل أخرى"
       project_link_form:
-        squashtm_project_caption: Only projects visible to the SquashTM account used by OpenProject are listed.
-        squashtm_project_prompt: Select a SquashTM project
+        squashtm_project_caption: "تُدرج فقط المشاريع المرئية لحساب SquashTM الذي يستخدمه OpenProject."
+        squashtm_project_prompt: "اختر مشروع SquashTM"
       project_links:
         destroy:
-          success: The SquashTM project was unlinked.
+          success: "فُك ارتباط مشروع SquashTM."
         show:
-          description: Link this project to a SquashTM project to show its test cases, executions and results on work packages.
-          not_linked: This project is not linked to a SquashTM project.
+          description: "اربط هذا المشروع بمشروع SquashTM لعرض حالات اختباره وتنفيذاتها ونتائجها على حزم العمل."
+          not_linked: "هذا المشروع غير مرتبط بمشروع SquashTM."
       status_banner_component:
-        linked_project_missing: The linked SquashTM project %{name} is no longer visible in SquashTM. It may have been deleted, or the SquashTM account used by OpenProject may have lost access to it.
-        projects_unavailable: The SquashTM projects could not be loaded because the SquashTM server is not reachable. Please try again later or contact your instance administrator.
-        server_not_configured: No SquashTM server is configured for this OpenProject instance. Please contact your instance administrator to set up the SquashTM integration.
+        linked_project_missing: "مشروع SquashTM المرتبط %{name} لم يعد مرئيًا في SquashTM. ربما حُذف، أو فقد حساب SquashTM الذي يستخدمه OpenProject الوصول إليه."
+        projects_unavailable: "تعذر تحميل مشاريع SquashTM لأن خادم SquashTM غير متاح. يرجى المحاولة لاحقًا أو التواصل مع مدير المنصة."
+        server_not_configured: "لم يُهيأ أي خادم SquashTM لمنصة OpenProject هذه. يرجى التواصل مع مدير المنصة لإعداد تكامل SquashTM."
     requirement_statuses:
-      approved: Approved
-      obsolete: Obsolete
-      under_review: Under review
-      work_in_progress: Work in progress
+      approved: "معتمد"
+      obsolete: "مهمل"
+      under_review: "قيد المراجعة"
+      work_in_progress: "قيد التنفيذ"
     work_package_tab:
       delete_requirement_link_dialog_component:
-        confirm: Unlink
-        description: The test cases of this requirement will no longer be shown on this work package.
-        heading: Unlink the SquashTM requirement %{name}?
-        title: Unlink SquashTM requirement
+        confirm: "فك الارتباط"
+        description: "لن تُعرض حالات اختبار هذا المتطلب على حزمة العمل هذه بعد الآن."
+        heading: "فك ارتباط متطلب SquashTM %{name}؟"
+        title: "فك ارتباط متطلب SquashTM"
       lazy_frame_component:
-        loading: Loading from SquashTM…
+        loading: "جارٍ التحميل من SquashTM…"
       linked_requirement_component:
         no_test_cases:
-          description: No test case in SquashTM verifies this requirement yet.
-          title: No test cases
-        requirement: Requirement
-        requirement_missing: The linked SquashTM requirement is no longer visible in SquashTM. It may have been deleted, or the SquashTM account used by OpenProject may have lost access to it.
-        test_cases: Test cases
-        unavailable: The test cases could not be loaded because the SquashTM server is not reachable. Please try again later.
+          description: "لا توجد حالة اختبار في SquashTM تتحقق من هذا المتطلب بعد."
+          title: "لا توجد حالات اختبار"
+        requirement: "المتطلب"
+        requirement_missing: "متطلب SquashTM المرتبط لم يعد مرئيًا في SquashTM. ربما حُذف، أو فقد حساب SquashTM الذي يستخدمه OpenProject الوصول إليه."
+        test_cases: "حالات الاختبار"
+        unavailable: "تعذر تحميل حالات الاختبار لأن خادم SquashTM غير متاح. يرجى المحاولة لاحقًا."
       no_server_component:
-        admin_description: No SquashTM server is configured for this OpenProject instance. Configure one in the administration to show SquashTM test results here.
-        configure: Configure SquashTM
-        description: No SquashTM server is configured for this OpenProject instance. Please contact your instance administrator to set up the SquashTM integration.
-        heading: SquashTM is not available
+        admin_description: "لم يُهيأ أي خادم SquashTM لمنصة OpenProject هذه. هيئ واحدًا في الإدارة لعرض نتائج اختبارات SquashTM هنا."
+        configure: "تهيئة SquashTM"
+        description: "لم يُهيأ أي خادم SquashTM لمنصة OpenProject هذه. يرجى التواصل مع مدير المنصة لإعداد تكامل SquashTM."
+        heading: "SquashTM غير متاح"
       not_linked_component:
         blankslate:
-          description: Link a SquashTM requirement to see its test cases and their latest results here.
-          heading: No SquashTM requirement linked
-        requirement: Requirement
+          description: "اربط متطلب SquashTM لرؤية حالات اختباره وأحدث نتائجها هنا."
+          heading: "لا يوجد متطلب SquashTM مرتبط"
+        requirement: "المتطلب"
       project_not_linked_component:
-        configure: Link SquashTM project
-        description: This project is not linked to a SquashTM project yet. Please contact a project administrator to set up the link.
-        heading: No SquashTM project linked
-        manager_description: Link this project to a SquashTM project to link its requirements to work packages.
+        configure: "ربط مشروع SquashTM"
+        description: "هذا المشروع غير مرتبط بمشروع SquashTM بعد. يرجى التواصل مع مدير المشروع لإعداد الارتباط."
+        heading: "لا يوجد مشروع SquashTM مرتبط"
+        manager_description: "اربط هذا المشروع بمشروع SquashTM لربط متطلباته بحزم العمل."
       requirement_component:
-        unlink: Unlink
+        unlink: "فك الارتباط"
       requirement_link_form:
-        prompt: Select a SquashTM requirement
-        submit: Link requirement
+        prompt: "اختر متطلب SquashTM"
+        submit: "ربط المتطلب"
       requirement_link_form_component:
-        requirements_unavailable: The SquashTM requirements could not be loaded because the SquashTM server is not reachable. Please try again later.
+        requirements_unavailable: "تعذر تحميل متطلبات SquashTM لأن خادم SquashTM غير متاح. يرجى المحاولة لاحقًا."
       test_case_component:
-        last_execution: Last executed by %{user} on %{date_time}
-        not_executed: Not executed yet
+        last_execution: "آخر تنفيذ بواسطة %{user} في %{date_time}"
+        not_executed: "لم يُنفذ بعد"

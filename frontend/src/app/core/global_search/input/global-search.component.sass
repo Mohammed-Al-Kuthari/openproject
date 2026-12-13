@@ -9,10 +9,10 @@
   &--input[type="text"]
     // Uppercase letters with accents like Ü and Â would get cut off
     line-height: 20px
-    padding-left: 25px !important
+    padding-inline-start: 25px !important
 
     @media screen and (max-width: $breakpoint-md)
-      padding-left: 0 !important
+      padding-inline-start: 0 !important
 
   &--option,
   &--option:hover
@@ -43,6 +43,6 @@
     color: var(--body-font-color)
 
   &--principal
-    margin-right: 5px
+    margin-inline-end: 5px
     // Principal has a rounded avatar, it feels better aligned if moved a little over the line
-    margin-left: -5px
+    margin-inline-start: -5px

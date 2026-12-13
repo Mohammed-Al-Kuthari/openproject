@@ -45,6 +45,13 @@ opce-ckeditor-augmented-textarea .op-ckeditor--attachments
     code
       display: block
 
+  // Inline code in the editing view: same LTR-island policy as the rendered
+  // .op-uc-code (boundary neutrals otherwise take the surrounding RTL
+  // direction). Vendored ckeditor.css carries no direction handling.
+  code
+    direction: ltr
+    unicode-bidi: isolate
+
   // Override central position of figure
   figure.table,
   figure.image

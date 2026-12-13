@@ -5,17 +5,17 @@ ar:
       team_planner_view: مخطط الفريق
     upsell:
       team_planner_view:
-        description: احصل على نظرة عامة كاملة لتخطيط فريقك مع فريق تخطيط العمل. تمديد, اختصار و سحب و إسقاط مجموعات العمل لتعديل التواريخ أو نقلها أو تغيير المحال إليهم.
+        description: "احصل على نظرة عامة كاملة على تخطيط فريقك مع مخطط الفريق. مدّد حزم العمل أو اختصرها واسحبها وأفلتها لتعديل التواريخ أو نقلها أو تغيير المكلفين."
         title: مخطط الفريق
   permission_manage_team_planner: إدارة مخطط الفريق
   permission_view_team_planner: عرض مخطط الفريق
   plugin_openproject_team_planner:
-    description: Provides team planner views.
-    name: OpenProject Team Planner
-  project_module_team_planner_view: مخططي الفريق
+    description: "يوفر طرق عرض مخطط الفريق."
+    name: "OpenProject Team Planner"
+  project_module_team_planner_view: "مخططات الفريق"
   team_planner:
-    label_assignees: المعينون
+    label_assignees: المكلفون
     label_create_new_team_planner: إنشاء مخطط فريق جديد
-    label_new_team_planner: '"مخطط فريق جديد"'
+    label_new_team_planner: "مخطط فريق جديد"
     label_team_planner: مخطط الفريق
-    label_team_planner_plural: مخططي الفريق
+    label_team_planner_plural: "مخططات الفريق"

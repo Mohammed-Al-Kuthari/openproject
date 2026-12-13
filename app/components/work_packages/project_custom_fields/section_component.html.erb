@@ -5,7 +5,7 @@
         test_selector: "wp-project-attribute-section-#{@project_custom_field_section.id}"
       )
     ) do |section|
-      section.with_title { @project_custom_field_section.name }
+      section.with_title { @project_custom_field_section.localized_name }
 
       flex_layout(classes: "gap-2") do |flex|
         @project_custom_fields.each do |project_custom_field|

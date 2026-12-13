@@ -40,6 +40,7 @@ import { clearDropIndicator, renderDropIndicator } from 'core-common/drag-and-dr
 import { createSortableItemPayloadScope, type SortableItemData } from 'core-common/drag-and-drop/payload';
 import {
   attachClosestEdge,
+  edgeInFlowOrder,
   extractClosestEdge,
   type Edge,
   type SortableAxis,
@@ -411,7 +412,14 @@ export function createSortableRoot(options:SortableRootOptions):SortableRoot {
         targetListId: targetItemData?.listId
           ?? (listTarget!.data as unknown as { listId:string }).listId,
         targetItemId: targetItemData?.itemId ?? null,
-        edge: itemTarget ? extractClosestEdge(itemTarget.data) : null,
+        // Physical edge swapped to list order for horizontal rows in RTL (see edgeInFlowOrder).
+        edge: itemTarget
+          ? edgeInFlowOrder(
+            extractClosestEdge(itemTarget.data),
+            axis,
+            getComputedStyle(itemTarget.element).direction,
+          )
+          : null,
         axis,
       };
       options.onDrop(createTransaction(intent));

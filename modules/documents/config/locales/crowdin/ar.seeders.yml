@@ -7,14 +7,14 @@ ar:
     common:
       document_types:
         item_0:
-          name: Note
+          name: ملاحظة
         item_1:
-          name: Idea
+          name: فكرة
         item_2:
-          name: Proposal
+          name: مقترح
         item_3:
-          name: Specification
+          name: مواصفات
         item_4:
-          name: Report
+          name: تقرير
         item_5:
-          name: Documentation
+          name: توثيق

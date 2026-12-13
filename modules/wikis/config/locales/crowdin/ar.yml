@@ -3,269 +3,269 @@ ar:
   activerecord:
     attributes:
       wikis/page_link:
-        identifier: Identifier
-        provider: Wiki Provider
+        identifier: "المعرّف"
+        provider: "مزوّد الويكي"
       wikis/provider:
-        name: Name
-        universal_identifier: Universal identifier
+        name: "الاسم"
+        universal_identifier: "المعرّف الموحد"
       wikis/xwiki_provider:
-        authentication_method: Authentication method
+        authentication_method: "طريقة المصادقة"
         authentication_methods:
-          oauth2_sso: Single-Sign-On through OpenID Connect Identity Provider
-          two_way_oauth2: Two-way OAuth 2.0 authorization code flow
-        token_exchange_scope: XWiki Scope
-        url: Instance URL
-        wiki_audience: XWiki Audience
+          oauth2_sso: "تسجيل الدخول الموحد عبر مزوّد هوية OpenID Connect"
+          two_way_oauth2: "تدفق رمز تخويل OAuth 2.0 ثنائي الاتجاه"
+        token_exchange_scope: "نطاق XWiki"
+        url: "عنوان URL للنسخة"
+        wiki_audience: "الجهة المستهدفة لـ XWiki"
     errors:
       models:
         wikis/provider:
           attributes:
             url:
-              already_taken: belongs to the wiki provider that's already known as "%{name}".
-              wiki_provider_unreachable: could not be reached.
+              already_taken: "ينتمي إلى مزوّد الويكي المعروف مسبقًا باسم \"%{name}\"."
+              wiki_provider_unreachable: "تعذر الوصول إليه."
     models:
       wikis/inline_page_link:
-        zero: Inline page links
-        one: Inline page link
-        two: Inline page links
-        few: Inline page links
-        many: Inline page links
-        other: Inline page links
+        zero: "روابط الصفحات المضمنة"
+        one: "رابط صفحة مضمن"
+        two: "رابطا صفحة مضمنان"
+        few: "روابط الصفحات المضمنة"
+        many: "رابط صفحة مضمن"
+        other: "رابط صفحة مضمن"
       wikis/internal_provider:
-        zero: Internal providers
-        one: Internal provider
-        two: Internal providers
-        few: Internal providers
-        many: Internal providers
-        other: Internal providers
+        zero: "المزوّدون الداخليون"
+        one: "مزوّد داخلي"
+        two: "مزوّدان داخليان"
+        few: "المزوّدون الداخليون"
+        many: "مزوّدًا داخليًا"
+        other: "مزوّد داخلي"
       wikis/page_link:
-        zero: Page links
-        one: Page link
-        two: Page links
-        few: Page links
-        many: Page links
-        other: Page links
+        zero: "روابط الصفحات"
+        one: "رابط صفحة"
+        two: "رابطا صفحة"
+        few: "روابط الصفحات"
+        many: "رابط صفحة"
+        other: "رابط صفحة"
       wikis/provider:
-        zero: Wiki providers
-        one: Wiki provider
-        two: Wiki providers
-        few: Wiki providers
-        many: Wiki providers
-        other: Wiki providers
+        zero: "مزوّدو الويكي"
+        one: "مزوّد ويكي"
+        two: "مزوّدا ويكي"
+        few: "مزوّدو الويكي"
+        many: "مزوّد ويكي"
+        other: "مزوّد ويكي"
       wikis/relation_page_link:
-        zero: Relation page links
-        one: Relation page link
-        two: Relation page links
-        few: Relation page links
-        many: Relation page links
-        other: Relation page links
+        zero: "روابط الصفحات المرتبطة"
+        one: "رابط صفحة مرتبطة"
+        two: "رابطا صفحة مرتبطة"
+        few: "روابط الصفحات المرتبطة"
+        many: "رابط صفحة مرتبطة"
+        other: "رابط صفحة مرتبطة"
       wikis/xwiki_provider:
-        zero: XWiki providers
-        one: XWiki provider
-        two: XWiki providers
-        few: XWiki providers
-        many: XWiki providers
-        other: XWiki providers
+        zero: "مزوّدو XWiki"
+        one: "مزوّد XWiki"
+        two: "مزوّدا XWiki"
+        few: "مزوّدو XWiki"
+        many: "مزوّد XWiki"
+        other: "مزوّد XWiki"
   menus:
     admin:
-      external_wiki_providers: External wiki providers
-      internal_wiki_provider: Project wikis
-      wikis: Wikis
+      external_wiki_providers: "مزوّدو الويكي الخارجيون"
+      internal_wiki_provider: "ويكي المشاريع"
+      wikis: "الويكي"
     project_settings:
-      wiki: Project wiki
-  permission_manage_wiki_page_links: Manage wiki page links
+      wiki: "ويكي المشروع"
+  permission_manage_wiki_page_links: "إدارة روابط صفحات الويكي"
   wikis:
     admin:
       destroy_confirmation_dialog_component:
-        description_html: The wiki provider %{wiki_provider} and all the related wiki page links will be deleted. In addition, every inline wiki page link will no longer be accessible. This action is irreversible.
-        heading: Permanently delete this wiki provider?
-        title: Delete wiki provider
+        description_html: "سيُحذف مزوّد الويكي %{wiki_provider} وجميع روابط صفحات الويكي المرتبطة به. إضافة إلى ذلك، لن تكون كل روابط صفحات الويكي المضمنة قابلة للوصول بعد الآن. لا يمكن التراجع عن هذا الإجراء."
+        heading: "حذف مزوّد الويكي هذا نهائيًا؟"
+        title: "حذف مزوّد الويكي"
       forms:
         general_info_form_component:
-          provider_description: Please make sure you have administration privileges in your XWiki instance before doing the setup.
+          provider_description: "يرجى التأكد من امتلاكك امتيازات الإدارة في نسخة XWiki لديك قبل إجراء الإعداد."
         oauth_application_form_component:
-          application_id: OpenProject OAuth Application ID
-          application_secret: OpenProject OAuth Application secret
+          application_id: "معرّف تطبيق OAuth الخاص بـ OpenProject"
+          application_secret: "سر تطبيق OAuth الخاص بـ OpenProject"
         oauth_client_form_component:
-          client_id: Wiki OAuth Client ID
-          client_secret: Wiki OAuth Client secret
+          client_id: "معرّف عميل OAuth للويكي"
+          client_secret: "سر عميل OAuth للويكي"
       health_status:
         show:
           actions:
-            download_report: Download
-            rerun_checks: Re-run all checks
-            run_checks: Run checks now
-          last_check: 'Last check: %{datetime}'
-          no_health_report: No report available
-          no_health_report_description: Run the checks now for a full health status report for this wiki provider.
-          title: Health Report
+            download_report: "تنزيل"
+            rerun_checks: "إعادة تشغيل جميع الفحوصات"
+            run_checks: "تشغيل الفحوصات الآن"
+          last_check: "آخر فحص: %{datetime}"
+          no_health_report: "لا يوجد تقرير متاح"
+          no_health_report_description: "شغّل الفحوصات الآن للحصول على تقرير الحالة الصحية الكامل لمزوّد الويكي هذا."
+          title: "التقرير الصحي"
       internal_provider_form:
-        checkbox_caption: Allow projects to use project wikis along with external wiki providers
-        checkbox_label: Enable OpenProject project wikis
+        checkbox_caption: "السماح للمشاريع باستخدام ويكي المشاريع إلى جانب مزوّدي الويكي الخارجيين"
+        checkbox_label: "تفعيل ويكي مشاريع OpenProject"
       internal_wiki_provider:
         show:
-          description: Choose to enable or disable project wikis
+          description: "اختر تفعيل أو تعطيل ويكي المشاريع"
       oauth_application_info_component:
-        confirm_replace_oauth_application: This action will reset the current OAuth credentials. After confirming you will have to reenter the credentials in your XWiki instance and all users will have to reauthorize. Are you sure you want to proceed?
-        label_oauth_client_id: OAuth Client ID
-        replace_oauth_application: Replace OpenProject OAuth application
+        confirm_replace_oauth_application: "سيؤدي هذا الإجراء إلى إعادة تعيين بيانات اعتماد OAuth الحالية. بعد التأكيد سيتعين عليك إعادة إدخال بيانات الاعتماد في نسخة XWiki لديك وسيتعين على جميع المستخدمين إعادة التخويل. هل تريد المتابعة؟"
+        label_oauth_client_id: "معرّف عميل OAuth"
+        replace_oauth_application: "استبدال تطبيق OAuth الخاص بـ OpenProject"
       oauth_client_info_component:
-        confirm_replace_oauth_client: This action will reset the current XWiki OAuth credentials. All users will need to reauthorize against XWiki. Are you sure you want to proceed?
-        label_oauth_client_id: OAuth Client ID
-        replace_oauth_client: Replace XWiki OAuth application
+        confirm_replace_oauth_client: "سيؤدي هذا الإجراء إلى إعادة تعيين بيانات اعتماد OAuth الخاصة بـ XWiki الحالية. سيحتاج جميع المستخدمين إلى إعادة التخويل مع XWiki. هل تريد المتابعة؟"
+        label_oauth_client_id: "معرّف عميل OAuth"
+        replace_oauth_client: "استبدال تطبيق OAuth الخاص بـ XWiki"
       redirect_uri_info_component:
-        description: The redirect URI is generated once the wiki OAuth client is configured.
-        label_uri: URI
-        show_redirect_uri: Show redirect URI
+        description: "يُولّد URI إعادة التوجيه بمجرد تهيئة عميل OAuth للويكي."
+        label_uri: "URI"
+        show_redirect_uri: "إظهار URI إعادة التوجيه"
       side_panel:
         health_status_component:
-          last_check: 'Last check: %{datetime}'
-          open_report: Open full health report
-          run_checks: Run checks now
-          title: Health status report
+          last_check: "آخر فحص: %{datetime}"
+          open_report: "فتح تقرير الحالة الصحية الكامل"
+          run_checks: "تشغيل الفحوصات الآن"
+          title: "تقرير الحالة الصحية"
       wiki_provider_list_component:
-        label_creation_time: Created
-        label_name: Name
-        label_provider: Provider
-        no_results_description: Add a wiki provider to see them here.
-        no_results_title: You don't have any wiki providers set up yet.
+        label_creation_time: "أُنشئ"
+        label_name: "الاسم"
+        label_provider: "المزوّد"
+        no_results_description: "أضف مزوّد ويكي لرؤيتها هنا."
+        no_results_title: "لم يُعدَّ أي مزوّد ويكي بعد."
       wiki_providers:
-        index_description: Add an external wiki service to link work packages to existing wiki pages or create new ones directly from OpenProject.
-        label_add_new: Add new wiki provider
-        label_edit: Edit XWiki provider
-        label_new_provider: New XWiki provider
-        label_wiki_platform: Wiki provider
-        name_caption: Give your wiki provider a name so that users can differentiate between multiple wiki platforms.
-        name_placeholder: XWiki knowledge base
-        new_provider_html: Read our documentation on [setting up an XWiki integration](docs_url) for more information.
-        successful_setup: Wiki provider configured successfully!
+        index_description: "أضف خدمة ويكي خارجية لربط حزم العمل بصفحات ويكي قائمة أو إنشاء صفحات جديدة مباشرة من OpenProject."
+        label_add_new: "إضافة مزوّد ويكي جديد"
+        label_edit: "تعديل مزوّد XWiki"
+        label_new_provider: "مزوّد XWiki جديد"
+        label_wiki_platform: "مزوّد الويكي"
+        name_caption: "امنح مزوّد الويكي اسمًا ليتمكن المستخدمون من التمييز بين عدة منصات ويكي."
+        name_placeholder: "قاعدة معرفة XWiki"
+        new_provider_html: "اقرأ وثائقنا حول [إعداد تكامل XWiki](docs_url) لمزيد من المعلومات."
+        successful_setup: "تم تهيئة مزوّد الويكي بنجاح!"
         oauth:
-          openproject_oauth: OpenProject OAuth
-          redirect_uri: Redirect URI
-          redirect_uri_caption: Copy this value into the Redirect URI field of your XWiki OIDC client registration.
+          openproject_oauth: "OAuth الخاص بـ OpenProject"
+          redirect_uri: "URI إعادة التوجيه"
+          redirect_uri_caption: "انسخ هذه القيمة إلى حقل URI إعادة التوجيه في تسجيل عميل OIDC الخاص بـ XWiki لديك."
         sections:
-          general_information: General information
-          oauth_configuration: OAuth configuration
-        url_caption: The host address of your wiki platform including the https://. It should not be longer than 255 characters.
+          general_information: "معلومات عامة"
+          oauth_configuration: "إعداد OAuth"
+        url_caption: "عنوان المضيف لمنصة الويكي متضمنًا https://. يجب ألا يتجاوز 255 حرفًا."
         xwiki:
           oauth:
-            openproject_oauth_description: Allow XWiki to access OpenProject data using an OAuth application.
-            provider_oauth: Wiki OAuth
-            provider_oauth_configuration: Copy these values to the [XWiki OIDC Connection client](xwiki_oidc_link).
-            provider_oauth_description: Allow OpenProject to access XWiki data using OAuth.
-          openproject_oauth_description: Allow XWiki to access OpenProject data using an OAuth.
-          xwiki_oauth: XWiki OAuth
-          xwiki_oauth_description: Allow OpenProject to access XWiki data using an OAuth.
+            openproject_oauth_description: "السماح لـ XWiki بالوصول إلى بيانات OpenProject باستخدام تطبيق OAuth."
+            provider_oauth: "OAuth الخاص بالويكي"
+            provider_oauth_configuration: "انسخ هذه القيم إلى [عميل اتصال OIDC في XWiki](xwiki_oidc_link)."
+            provider_oauth_description: "السماح لـ OpenProject بالوصول إلى بيانات XWiki باستخدام OAuth."
+          openproject_oauth_description: "السماح لـ XWiki بالوصول إلى بيانات OpenProject باستخدام OAuth."
+          xwiki_oauth: "OAuth الخاص بـ XWiki"
+          xwiki_oauth_description: "السماح لـ OpenProject بالوصول إلى بيانات XWiki باستخدام OAuth."
     buttons:
-      connect_account: Connect %{provider} account
-      done_continue: Done, continue
-      open_wiki: Open wiki
-      save_and_continue: Save and continue
-      wiki_page: Wiki page
+      connect_account: "ربط حساب %{provider}"
+      done_continue: "تم، متابعة"
+      open_wiki: "فتح الويكي"
+      save_and_continue: "حفظ ومتابعة"
+      wiki_page: "صفحة الويكي"
     create_new_wiki_page_dialog:
-      title: Create new wiki page
+      title: "إنشاء صفحة ويكي جديدة"
     deferred_inline_page_link_macro_component:
-      loading: Loading…
+      loading: "جارٍ التحميل…"
     delete_relation_page_link_confirmation_dialog:
-      heading: Delete related wiki page link?
-      title: Delete related wiki page link
+      heading: "حذف رابط صفحة الويكي المرتبطة؟"
+      title: "حذف رابط صفحة الويكي المرتبطة"
     errors:
-      connection_error: Could not connect to the wiki provider.
-      invalid_parent: The selected page is not a valid parent page.
-      invalid_response: The wiki provider responded unexpectedly.
-      missing_token: The user account is not yet connected to the wiki provider.
-      request_failed: The wiki provider experienced an unexpected error.
-      unauthorized: An authorization error occurred.
+      connection_error: "تعذر الاتصال بمزوّد الويكي."
+      invalid_parent: "الصفحة المحددة ليست صفحة أم صالحة."
+      invalid_response: "استجاب مزوّد الويكي بشكل غير متوقع."
+      missing_token: "حساب المستخدم غير مرتبط بمزوّد الويكي بعد."
+      request_failed: "واجه مزوّد الويكي خطأ غير متوقع."
+      unauthorized: "حدث خطأ في التخويل."
     health_checks:
       authentication:
-        existing_token: User token
-        header: Authentication
-        user_bound_request: User-based request authentication
+        existing_token: "رمز المستخدم"
+        header: "المصادقة"
+        user_bound_request: "مصادقة الطلبات المرتبطة بالمستخدم"
       base_configuration:
-        header: Configuration
-        provider_configured: Configuration complete
-        universal_id_known: Provider recognized
+        header: "التهيئة"
+        provider_configured: "التهيئة مكتملة"
+        universal_id_known: "المزوّد معروف"
       errors:
-        connection_error: OpenProject could not connect to the wiki provider.
-        not_configured: The connection could not be validated. Please finish configuration first.
-        uid_mismatch: The universal identifier reported by the wiki provider does not match the identifier that OpenProject recorded during setup.
-        xwiki_oauth_connection_error: OpenProject could not connect to the configured XWiki instance.
-        xwiki_oauth_request_error: An unexpected error occurred when trying to communicate with the XWiki instance.
-        xwiki_oauth_token_missing: OpenProject cannot test the user-level communication with XWiki as the user did not yet connect their XWiki account.
-        xwiki_oauth_unauthorized: The user token was not recognized by XWiki.
+        connection_error: "تعذر على OpenProject الاتصال بمزوّد الويكي."
+        not_configured: "تعذر التحقق من الاتصال. يرجى إكمال الإعداد أولًا."
+        uid_mismatch: "المعرّف الموحد الذي أبلغ عنه مزوّد الويكي لا يطابق المعرّف الذي سجله OpenProject أثناء الإعداد."
+        xwiki_oauth_connection_error: "تعذر على OpenProject الاتصال بنسخة XWiki المكوّنة."
+        xwiki_oauth_request_error: "حدث خطأ غير متوقع أثناء محاولة التواصل مع نسخة XWiki."
+        xwiki_oauth_token_missing: "لا يمكن لـ OpenProject اختبار الاتصال على مستوى المستخدم مع XWiki لأن المستخدم لم يربط حساب XWiki الخاص به بعد."
+        xwiki_oauth_unauthorized: "لم يتعرف XWiki على رمز المستخدم."
     index:
-      column_last_edited: Last edited
-      column_name: Wiki page
-      column_parent: Parent
-      column_project: Project
-      column_sub_pages: Sub-pages
-      filter_by_name: Filter by page name
-      filter_placeholder: Search by name
-      menu_title: Wiki
-      no_results_description: No wiki pages are available.
-      no_results_title: No wiki pages yet
+      column_last_edited: "آخر تعديل"
+      column_name: "صفحة الويكي"
+      column_parent: "الأم"
+      column_project: "المشروع"
+      column_sub_pages: "الصفحات الفرعية"
+      filter_by_name: "التصفية حسب اسم الصفحة"
+      filter_placeholder: "البحث بالاسم"
+      menu_title: "الويكي"
+      no_results_description: "لا توجد صفحات ويكي متاحة."
+      no_results_title: "لا توجد صفحات ويكي بعد"
       queries:
-        all: All wiki pages
-        main: Main wiki pages
+        all: "جميع صفحات الويكي"
+        main: "صفحات الويكي الرئيسية"
       sub_pages_count:
-        zero: "%{count} sub-pages"
-        one: "%{count} sub-page"
-        two: "%{count} sub-pages"
-        few: "%{count} sub-pages"
-        many: "%{count} sub-pages"
-        other: "%{count} sub-pages"
+        zero: "%{count} صفحات فرعية"
+        one: "%{count} صفحة فرعية"
+        two: "صفحتان فرعيتان"
+        few: "%{count} صفحات فرعية"
+        many: "%{count} صفحة فرعية"
+        other: "%{count} صفحة فرعية"
     inline_wiki_page_dialog:
-      title_add: Add existing wiki page
-      title_create: Create new wiki page
+      title_add: "إضافة صفحة ويكي قائمة"
+      title_create: "إنشاء صفحة ويكي جديدة"
     instructions:
       xwiki:
-        integration: XWiki Administration
-        oauth_application_details_html: The client secret value will not be accessible again after you close this window. Please copy these values into the [XWiki OpenProject Integration settings](xwiki_admin_link).
+        integration: "إدارة XWiki"
+        oauth_application_details_html: "لن تكون قيمة سر العميل متاحة مرة أخرى بعد إغلاق هذه النافذة. يرجى نسخ هذه القيم إلى [إعدادات تكامل OpenProject في XWiki](xwiki_admin_link)."
     link_existing_wiki_page_dialog:
-      title: Add existing wiki page
+      title: "إضافة صفحة ويكي قائمة"
     oauth_login_component:
-      connect_button: Connect %{provider} account
-      description: Log in to %{provider} to view and manage related wiki pages from this OpenProject instance.
-      heading: Not connected to %{provider}
+      connect_button: "ربط حساب %{provider}"
+      description: "سجّل الدخول إلى %{provider} لعرض وإدارة صفحات الويكي المرتبطة من نسخة OpenProject هذه."
+      heading: "غير متصل بـ %{provider}"
     page_link_component:
-      add_to_related_pages: Add to related pages
-      remove: Remove page link
+      add_to_related_pages: "إضافة إلى الصفحات المرتبطة"
+      remove: "إزالة رابط الصفحة"
     page_link_forms:
       labels:
-        page_title: Title
-        parent: Parent
-        wiki_page: Wiki page
+        page_title: "العنوان"
+        parent: "الأم"
+        wiki_page: "صفحة الويكي"
       search:
-        no_results: No wiki pages found
-        placeholder: Search for a wiki page (or enter its URL)
+        no_results: "لم يُعثر على صفحات ويكي"
+        placeholder: "ابحث عن صفحة ويكي (أو أدخل عنوان URL الخاص بها)"
     page_links:
-      aria_label: A dynamic link to a wiki page placed using a macro.
+      aria_label: "رابط ديناميكي لصفحة ويكي موضوع باستخدام ماكرو."
       errors:
-        page_access_forbidden: You do not have permission to access this wiki page
-        page_not_found: Linked wiki page no longer available
-        unexpected: An unexpected error occurred
+        page_access_forbidden: "ليست لديك صلاحية للوصول إلى صفحة الويكي هذه"
+        page_not_found: "صفحة الويكي المرتبطة لم تعد متاحة"
+        unexpected: "حدث خطأ غير متوقع"
       source:
-        parent: As parent
+        parent: "كأصل"
     project_settings:
       project_internal_wiki_component:
-        blankslate_description: For this instance, project wikis are disabled globally and therefore can’t be enabled per project. Please, ask your administrator to enable the global wikis in the administration settings.
-        blankslate_title: Project wikis are disabled globally
-        caption: This enables native wiki functionality for this project. Members will be able to create and read wiki pages that are stored in OpenProject.
-        enable: Enable the OpenProject wiki for this project
+        blankslate_description: "في هذه المنصة، ويكي المشاريع معطلة عموميًا وبالتالي لا يمكن تفعيلها لكل مشروع. يرجى مطالبة المدير بتفعيل الويكي العمومي في إعدادات الإدارة."
+        blankslate_title: "ويكي المشاريع معطلة عموميًا"
+        caption: "يفعّل هذا وظيفة الويكي الأصلية لهذا المشروع. سيتمكن الأعضاء من إنشاء وقراءة صفحات الويكي المخزنة في OpenProject."
+        enable: "تفعيل ويكي OpenProject لهذا المشروع"
     provider_types:
       internal:
-        name: OpenProject
+        name: "OpenProject"
       xwiki:
-        name: XWiki
+        name: "XWiki"
     relation_page_links_component:
-      empty_heading: No related pages
-      empty_text: Add wiki pages that are relevant to this work package.
-      link_existing: Existing wiki page
-      link_new: New wiki page
+      empty_heading: "لا توجد صفحات مرتبطة"
+      empty_text: "أضف صفحات ويكي ذات صلة بحزمة العمل هذه."
+      link_existing: "صفحة ويكي قائمة"
+      link_new: "صفحة ويكي جديدة"
     upsell:
       xwiki:
-        description: Connect XWiki with OpenProject and keep documentation and work in sync, link pages, track references and manage everything in one place.
-        title: XWiki Integration
+        description: "اربط XWiki مع OpenProject وأبقِ التوثيق والعمل متزامنين، واربط الصفحات وتتبع المراجع وأدر كل شيء في مكان واحد."
+        title: "تكامل XWiki"
     work_package_wikis_tab_component:
-      inline_page_links: Mentioned in description
-      referencing_pages: Referenced in
+      inline_page_links: "مذكورة في الوصف"
+      referencing_pages: "مُشار إليها في"

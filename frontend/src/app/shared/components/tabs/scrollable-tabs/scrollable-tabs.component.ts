@@ -31,6 +31,7 @@ import { Observable } from 'rxjs';
 import { share } from 'rxjs/operators';
 import { UntilDestroyedMixin } from 'core-app/shared/helpers/angular/until-destroyed.mixin';
 import { I18nService } from 'core-app/core/i18n/i18n.service';
+import { isRtl, scrollEdgeState } from 'core-app/shared/helpers/rtl-scroll';
 
 @Component({
   templateUrl: 'scrollable-tabs.component.html',
@@ -179,8 +180,16 @@ export class ScrollableTabsComponent extends UntilDestroyedMixin implements Afte
   }
 
   private determineScrollButtonVisibility() {
-    this.hideLeftButton = (this.pane.scrollLeft <= 0);
-    this.hideRightButton = (this.pane.scrollWidth - this.pane.scrollLeft <= this.container.clientWidth);
+    const direction = isRtl(this.pane as HTMLElement) ? 'rtl' : 'ltr';
+    const { atLeftEdge, atRightEdge } = scrollEdgeState(
+      this.pane.scrollLeft,
+      this.pane.scrollWidth,
+      this.container.clientWidth,
+      direction,
+    );
+
+    this.hideLeftButton = atLeftEdge;
+    this.hideRightButton = atRightEdge;
 
     this.cdRef.detectChanges();
   }
@@ -205,6 +214,20 @@ export class ScrollableTabsComponent extends UntilDestroyedMixin implements Afte
 
     const position = getPosition(tab);
     const tabRightBorderAt = position.left + tab.offsetWidth;
+
+    if (isRtl(this.pane as HTMLElement)) {
+      // RTL uses negative scrollLeft values (0 at the right edge), so the
+      // LTR formula below never fires and would assign clamped values.
+      // `position` is measured on screen, so it is direction-agnostic:
+      // scroll by whatever offset keeps the tab outside the viewport,
+      // in the direction that brings it back in.
+      if (position.left < 0) {
+        this.pane.scrollLeft += position.left - 40; // 40px to not overlap by buttons
+      } else if (this.container.clientWidth < tabRightBorderAt) {
+        this.pane.scrollLeft += tabRightBorderAt - this.container.clientWidth + 40;
+      }
+      return;
+    }
 
     if (this.pane.scrollLeft + this.container.clientWidth < tabRightBorderAt) {
       this.pane.scrollLeft = tabRightBorderAt - this.container.clientWidth + 40; // 40px to not overlap by buttons

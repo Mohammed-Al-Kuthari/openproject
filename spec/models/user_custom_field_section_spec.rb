@@ -280,3 +280,45 @@ RSpec.describe UserCustomFieldSection do
     end
   end
 end
+
+RSpec.describe UserCustomFieldSection, "built-in default section localization" do
+  describe "#localized_name" do
+    it "returns the stored name for a regular section" do
+      section = build(:user_custom_field_section, name: "My section", built_in: false)
+      expect(section.localized_name).to eq("My section")
+    end
+
+    it "returns the translated label for a built-in section" do
+      section = build(:user_custom_field_section, name: "User attributes", built_in: true)
+      expect(section.localized_name).to eq(I18n.t("settings.user_custom_fields.label_default_section"))
+    end
+
+    it "follows the current locale for a built-in section" do
+      section = build(:user_custom_field_section, name: "User attributes", built_in: true)
+      I18n.with_locale(:de) do
+        expect(section.localized_name).to eq(I18n.t("settings.user_custom_fields.label_default_section", locale: :de))
+      end
+    end
+  end
+
+  describe "renaming" do
+    it "clears the built-in flag so the user-authored name is shown" do
+      section = create(:user_custom_field_section, name: "User attributes", built_in: true)
+      section.update!(name: "Renamed section")
+      expect(section.reload.built_in).to be(false)
+      expect(section.localized_name).to eq("Renamed section")
+    end
+
+    it "keeps the built-in flag on create with the seeded name" do
+      section = create(:user_custom_field_section, name: "User attributes", built_in: true)
+      expect(section.reload.built_in).to be(true)
+    end
+
+    it "keeps the built-in flag when other attributes change" do
+      section = create(:user_custom_field_section, name: "User attributes", built_in: true)
+      section.add_to_order("cf_1")
+      section.save!
+      expect(section.reload.built_in).to be(true)
+    end
+  end
+end

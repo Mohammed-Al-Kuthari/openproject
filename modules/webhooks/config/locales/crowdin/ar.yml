@@ -4,85 +4,80 @@ ar:
     attributes:
       webhooks/log:
         event_name: اسم الحدث
-        response_body: Response
-        response_code: Response code
-        url: Payload URL
+        response_body: "الاستجابة"
+        response_code: "رمز الاستجابة"
+        url: "رابط الحمولة"
       webhooks/webhook:
-        enabled: Enabled
+        enabled: "مفعّل"
         events: الأحداث
-        projects: المشاريع الممكنة
-        secret: Signature secret
-        url: Payload URL
+        projects: "المشاريع المفعّلة"
+        secret: "سر التوقيع"
+        url: "رابط الحمولة"
     models:
       webhooks/log:
-        zero: Webhook logs
-        one: Webhook log
-        two: Webhook logs
-        few: Webhook logs
-        many: Webhook logs
-        other: Webhook logs
+        zero: "سجلات Webhook"
+        one: "سجل Webhook"
+        two: "سجلا Webhook"
+        few: "سجلات Webhook"
+        many: "سجل Webhook"
+        other: "سجل Webhook"
       webhooks/webhook:
-        zero: Webhooks
-        one: Webhook
-        two: Webhooks
-        few: Webhooks
-        many: Webhooks
-        other: Webhooks
+        zero: "Webhooks"
+        one: "Webhook"
+        two: "Webhook"
+        few: "Webhooks"
+        many: "Webhook"
+        other: "Webhook"
   plugin_openproject_webhooks:
-    description: يوفر واجهة برمجة تطبيقات إضافية لدعم OpenProject webhooks من أجل تكامل أفضل مع الطرف الثالث.
-    name: OpenProject Webhooks
+    description: "يوفر واجهة برمجة تطبيقات إضافية لدعم webhooks في OpenProject من أجل تكامل أفضل مع الأطراف الخارجية."
+    name: "OpenProject Webhooks"
   webhooks:
     outgoing:
       deliveries:
-        no_results_table: No deliveries have been made for this webhook in the past days.
-        time: Delivery time
-        title: Recent deliveries
+        no_results_table: "لم تُجر أي عمليات تسليم لهذا Webhook في الأيام الماضية."
+        time: "وقت التسليم"
+        title: "عمليات التسليم الأخيرة"
       events:
         comment: تعليق
         created: تم إنشاؤه
-        internal_comment: Internal comment
+        internal_comment: "تعليق داخلي"
         updated: محدث
-      explanation_html: 'Upon the occurrence of an event like the creation of a work package or an update on a project, OpenProject will send a POST request to the configured web endpoints. Oftentimes, the event is sent after the [configured aggregation period](aggregation_path) has passed.
-
-        '
+      explanation_html: "عند وقوع حدث مثل إنشاء حزمة عمل أو تحديث مشروع، سيرسل OpenProject طلب POST إلى نقاط النهاية المهيأة. غالبًا ما يُرسل الحدث بعد انقضاء [فترة التجميع المهيأة](aggregation_path).\n"
       form:
-        apiv3_doc_url: For more information, visit the API documentation
+        apiv3_doc_url: "لمزيد من المعلومات، راجع توثيق API"
         description:
-          placeholder: Optional description for the webhook.
+          placeholder: "وصف اختياري للـ webhook."
         enabled:
-          description: 'When checked, the webhook will trigger on the selected events. Uncheck to disable the webhook.
-
-            '
+          description: "عند تحديده، سينطلق الـ webhook عند الأحداث المحددة. ألغِ التحديد لتعطيل الـ webhook.\n"
         events:
-          title: Enabled events
-        introduction: 'Send a POST request to the payload URL below for any event in the project you''re subscribed to. Payload will correspond to the APIv3 representation of the object being modified.
-
-          '
+          title: "الأحداث المفعلة"
+        introduction: "أرسل طلب POST إلى رابط الحمولة أدناه لأي حدث في المشروع الذي اشتركت فيه. ستكون الحمولة مطابقة لتمثيل APIv3 للكائن المعدَّل.\n"
         project_ids:
-          all: All projects
-          description: Select for which projects this webhook should be executed for.
-          selected: Selected projects only
-          title: المشاريع الممكنة
+          all: "جميع المشاريع"
+          description: "اختر المشاريع التي يجب أن يُنفَّذ لها هذا الـ webhook."
+          selected: "المشاريع المحددة فقط"
+          title: "المشاريع المفعّلة"
         secret:
-          description: 'If set, this secret value is used by OpenProject to sign the webhook payload.
-
-            '
+          description: "إذا عُيّن، تُستخدم قيمة السر هذه من OpenProject لتوقيع حمولة الـ webhook.\n"
         selected_project_ids:
-          title: Selected projects
-      label_add_new: Add new webhook
-      label_edit: Edit webhook
+          title: "المشاريع المحددة"
+      label_add_new: "إضافة webhook جديد"
+      label_edit: "تعديل webhook"
       label_x_events:
-        one: "%{count} event"
-        other: "%{count} events"
-        zero: No events
-      no_results_table: No webhooks have been defined yet.
+        one: "%{count} حدث"
+        other: "%{count} أحداث"
+        zero: "لا أحداث"
+        two: "حدثان"
+        few: "%{count} أحداث"
+        many: "%{count} حدث"
+      no_results_table: "لم تُعرّف أي webhooks بعد."
       status:
-        disabled: Webhook is disabled
-        disabled_text: Click the edit button to activate the webhook.
-        enabled: Webhook is enabled
-        enabled_text: The webhook will emit payloads for the defined events below.
-    plural: Webhooks
+        disabled: "الـ webhook معطل"
+        disabled_text: "اضغط زر التعديل لتفعيل الـ webhook."
+        enabled: "الـ webhook مفعل"
+        enabled_text: "سيرسل الـ webhook حمولات للأحداث المعرّفة أدناه."
+    plural: "Webhooks"
     resources:
       time_entry:
-        name: Time entry
-    singular: Webhook
+        name: "قيد الوقت"
+    singular: "Webhook"

@@ -507,9 +507,9 @@ export class TeamPlannerComponent extends UntilDestroyedMixin implements OnInit,
             titleFormat: { year: 'numeric', month: 'long', day: 'numeric' },
             initialView: this.initialCalendarView,
             headerToolbar: {
-              left: '',
+              start: '',
               center: 'title',
-              right: 'prev,next today',
+              end: 'prev,next today',
             },
             views: merge(
               {},

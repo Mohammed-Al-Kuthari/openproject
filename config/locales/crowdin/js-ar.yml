@@ -24,384 +24,368 @@ ar:
   js:
     admin:
       type_form:
-        edit_query: Edit query
+        edit_query: "تعديل الاستعلام"
       work_packages_settings:
-        warning_progress_calculation_mode_change_from_field_to_status_html: Changing progress calculation mode from work-based to status-based will result in all existing <i>% Complete</i> values to be lost and replaced with values associated with each status. Existing values for <i>Remaining work</i> may also be recalculated to reflect this change. This action is not reversible.
-        warning_progress_calculation_mode_change_from_status_to_field_html: Changing progress calculation mode from status-based to work-based will make the <i>% Complete</i> field freely editable. If you optionally enter values for <i>Work</i> or <i>Remaining work</i>, they will also be linked to <i>% Complete</i>. Changing <i>Remaining work</i> can then update <i>% Complete</i>.
+        warning_progress_calculation_mode_change_from_field_to_status_html: "سيؤدي تغيير وضع احتساب التقدم من المعتمد على العمل إلى المعتمد على الحالة إلى فقدان جميع قيم <i>نسبة الإنجاز</i> الحالية واستبدالها بالقيم المرتبطة بكل حالة. وقد تُعاد أيضًا حسبة قيم <i>العمل المتبقي</i> الحالية لتعكس هذا التغيير. هذا الإجراء غير قابل للتراجع."
+        warning_progress_calculation_mode_change_from_status_to_field_html: "سيؤدي تغيير وضع احتساب التقدم من المعتمد على الحالة إلى المعتمد على العمل إلى جعل حقل <i>نسبة الإنجاز</i> قابلًا للتعديل بحرية. وإذا أدخلت اختياريًا قيمًا لـ<i>العمل</i> أو <i>العمل المتبقي</i> فستُربط أيضًا بـ<i>نسبة الإنجاز</i>. ويمكن عندها أن يؤدي تغيير <i>العمل المتبقي</i> إلى تحديث <i>نسبة الإنجاز</i>."
       working_days:
-        add_non_working_day: Non-working day
-        already_added_error: A non-working day for this date exists already. There can only be one non-working day created for each unique date.
+        add_non_working_day: "يوم غير عمل"
+        already_added_error: "يوجد يوم غير عمل لهذا التاريخ مسبقًا. لا يمكن إنشاء أكثر من يوم غير عمل واحد لكل تاريخ."
         calendar:
-          empty_state_description: No specific non-working days are defined for this year. Click on "+ Non-working day" below to add a date.
-          empty_state_header: Non-working days
-          new_date: "(new)"
+          empty_state_description: "لم تُحدد أيام غير عمل معينة لهذه السنة. اضغط على \"+ يوم غير عمل\" أدناه لإضافة تاريخ."
+          empty_state_header: "أيام غير العمل"
+          new_date: "(جديد)"
     ajax:
       hide: إخفاء
-      loading: Loading…
-      updating: Updating…
+      loading: "جارٍ التحميل…"
+      updating: "جارٍ التحديث…"
     attachments:
-      delete: Delete attachment
-      delete_confirmation: 'Are you sure you want to delete this file? This action is not reversible.
-
-        '
-      draggable_hint: 'Drag on editor field to inline image or reference attachment. Closed editor fields will be opened while you keep dragging.
-
-        '
-      import_failed_hint: The file could not be imported. It is not available for download.
-      import_prepared_hint: The file is still being imported. It is not available for download yet.
-      quarantined_hint: The file is quarantined, as a virus was found. It is not available for download.
+      delete: "حذف المرفق"
+      delete_confirmation: "هل تريد حذف هذا الملف؟ هذا الإجراء غير قابل للتراجع.\n"
+      draggable_hint: "اسحب إلى حقل المحرر لتضمين الصورة أو الإشارة إلى المرفق. ستُفتح حقول المحرر المغلقة أثناء استمرارك بالسحب.\n"
+      import_failed_hint: "تعذر استيراد الملف. وهو غير متاح للتنزيل."
+      import_prepared_hint: "ما يزال الملف قيد الاستيراد. وهو غير متاح للتنزيل بعد."
+      quarantined_hint: "وُضع الملف في الحجر الصحي بعد اكتشاف فيروس فيه. وهو غير متاح للتنزيل."
     autocomplete_ng_select:
-      add_tag: Add item
-      clear_all: Clear all
-      loading: جاري التحميل...
-      not_found: No items found
-      type_to_search: Type to search
+      add_tag: "إضافة عنصر"
+      clear_all: "مسح الكل"
+      loading: جارٍ التحميل...
+      not_found: "لا توجد عناصر"
+      type_to_search: "اكتب للبحث"
     autocomplete_select:
-      active: Active %{label} %{name}
+      active: "%{label} %{name} نشط"
       placeholder:
-        multi: Add "%{name}"
-        single: Select "%{name}"
-      remove: Remove %{name}
+        multi: "إضافة \"%{name}\""
+        single: "اختيار \"%{name}\""
+      remove: "إزالة %{name}"
     autocompleter:
-      create_label: Create label
-      notFoundText: No items found
-      placeholder: Type to search
+      create_label: "إنشاء تسمية"
+      notFoundText: "لا توجد عناصر"
+      placeholder: "اكتب للبحث"
       project:
-        placeholder: Select project
+        placeholder: "اختيار مشروع"
       search: البحث
     backup:
-      attachments_disabled: Attachments may not be included since they exceed the maximum overall size allowed. You can change this via the configuration (requires a server restart).
-      download_backup: Download backup
-      include_attachments: Include attachments
-      info: 'You can trigger a backup here. The process can take some time depending on the amount of data (especially attachments) you have. You will receive an email once it''s ready.
-
-        '
-      last_backup: Last backup
-      last_backup_from: Last backup from
-      note: 'A new backup will override any previous one. Only a limited number of backups per day can be requested.
-
-        '
+      attachments_disabled: "قد لا تُضمَّن المرفقات لأنها تتجاوز الحد الأقصى للحجم الكلي المسموح. يمكنك تغيير ذلك من التهيئة (يتطلب إعادة تشغيل الخادم)."
+      download_backup: "تنزيل النسخة الاحتياطية"
+      include_attachments: "تضمين المرفقات"
+      info: "يمكنك بدء نسخة احتياطية من هنا. قد تستغرق العملية بعض الوقت حسب كمية البيانات (خصوصًا المرفقات). ستصلك رسالة بريد عندما تجهز.\n"
+      last_backup: "آخر نسخة احتياطية"
+      last_backup_from: "آخر نسخة احتياطية من"
+      note: "ستحل النسخة الاحتياطية الجديدة محل أي نسخة سابقة. ولا يمكن طلب إلا عدد محدود من النسخ الاحتياطية في اليوم.\n"
       options: خيارات
-      request_backup: Request backup
-      title: Backup OpenProject
+      request_backup: "طلب نسخة احتياطية"
+      title: "النسخ الاحتياطي لـOpenProject"
     baseline:
       apply: تطبيق
       clear: إزالة
       drop_down:
-        a_specific_date: a specific date
-        between_two_specific_dates: between two specific dates
+        a_specific_date: "تاريخ محدد"
+        between_two_specific_dates: "بين تاريخين محددين"
         last_month: الشهر الماضي
         last_week: الأسبوع الماضي
-        last_working_day: last working day
+        last_working_day: "آخر يوم عمل"
         none: "-"
         yesterday: الأمس
       from: من
-      header_description: Highlight changes made to this list since any point in the past.
-      help_description: Reference time zone for the baseline.
+      header_description: "تمييز التغييرات التي طرأت على هذه القائمة منذ أي نقطة في الماضي."
+      help_description: "المنطقة الزمنية المرجعية للمقارنة."
       icon_tooltip:
-        added: Added to view within the comparison time period
-        changed: Maintained with modifications
-        removed: Removed from view within the comparison time period
+        added: "أُضيف إلى العرض خلال فترة المقارنة"
+        changed: "بقي مع تعديلات"
+        removed: "أُزيل من العرض خلال فترة المقارنة"
       legends:
-        changes_between: Changes between
-        changes_since: Changes since
-        in_your_timezone: 'In your local timezone:'
-        maintained_with_changes: Maintained with changes
-        no_longer_meets_filter_criteria: No longer meets filter criteria
-        now_meets_filter_criteria: Now meets filter criteria
-        state_at: State at
-      show_changes_since: Show changes since
+        changes_between: "التغييرات بين"
+        changes_since: "التغييرات منذ"
+        in_your_timezone: "بتوقيتك المحلي:"
+        maintained_with_changes: "بقي مع تغييرات"
+        no_longer_meets_filter_criteria: "لم يعد يطابق معايير التصفية"
+        now_meets_filter_criteria: "أصبح يطابق معايير التصفية"
+        state_at: "الحالة في"
+      show_changes_since: "إظهار التغييرات منذ"
       time: الوقت
-      time_description: 'In your local time: %{datetime}'
+      time_description: "بتوقيتك المحلي: %{datetime}"
       to: إلى
-      toggle_title: Baseline
-    breadcrumb: Breadcrumb
-    button_add: أَضِفْ
-    button_add_watcher: إضافة مراقب
-    button_advanced_filter: Advanced filter
-    button_back: الرجوع للخلف
-    button_back_to_list_view: Back to list view
+      toggle_title: "المقارنة المرجعية"
+    breadcrumb: "مسار التنقل"
+    button_add: إضافة
+    button_add_watcher: إضافة متابع
+    button_advanced_filter: "تصفية متقدمة"
+    button_back: رجوع
+    button_back_to_list_view: "رجوع إلى عرض القائمة"
     button_cancel: إلغاء
-    button_change_project: Move to another project
-    button_check_all: اختر الكل
-    button_clear: Clear
-    button_close: أغلِق
-    button_close_details: Close details view
-    button_collapse_all: طَيْ الجميع
-    button_configure-form: Configure form
+    button_change_project: "نقل إلى مشروع آخر"
+    button_check_all: "تحديد الكل"
+    button_clear: "مسح"
+    button_close: إغلاق
+    button_close_details: "إغلاق عرض التفاصيل"
+    button_collapse_all: "طي الكل"
+    button_configure-form: "تهيئة النموذج"
     button_confirm: تأكيد
-    button_continue: Continue
-    button_copy: انسخ
-    button_copy_link_to_clipboard: Copy link to clipboard
+    button_continue: "متابعة"
+    button_copy: نسخ
+    button_copy_link_to_clipboard: "نسخ الرابط إلى الحافظة"
     button_copy_to_clipboard: نسخ إلى الحافظة
-    button_copy_to_other_project: Duplicate in another project
-    button_copy_work_package_id: Copy work package ID
+    button_copy_to_other_project: "تكرار في مشروع آخر"
+    button_copy_work_package_id: "نسخ معرّف حزمة العمل"
     button_create: إنشاء
     button_custom-fields: الحقول المخصصة
-    button_delete: احذف
-    button_delete_watcher: احذف المراقب
+    button_delete: حذف
+    button_delete_watcher: "حذف المتابع"
     button_details_view: عرض التفاصيل
-    button_duplicate: كرِّر
+    button_duplicate: تكرار
     button_edit: تعديل
     button_expand_all: توسيع الجميع
-    button_export-atom: تحميل Atom
-    button_filter: فلترة
-    button_generate_pdf: Generate PDF
+    button_export-atom: "تنزيل Atom"
+    button_filter: تصفية
+    button_generate_pdf: "إنشاء PDF"
     button_list_view: عرض القائمة
-    button_log_time: وقت السجل
+    button_log_time: "تسجيل الوقت"
     button_more: المزيد
-    button_more_actions: More actions
-    button_move_to_position: Move to position
-    button_open_details: عرض التفاصيل المفتوحة
+    button_more_actions: "إجراءات إضافية"
+    button_move_to_position: "نقل إلى موضع"
+    button_open_details: "فتح عرض التفاصيل"
     button_open_fullscreen: فتح عرض كامل الشاشة
     button_quote: اقتباس
     button_save: حفظ
     button_settings: إعدادات
-    button_show_cards: Show card view
-    button_show_fullscreen: Show fullscreen view
-    button_show_gantt: Show Gantt view
-    button_show_list: Show list view
-    button_show_table: Show table view
+    button_show_cards: "عرض البطاقات"
+    button_show_fullscreen: "عرض ملء الشاشة"
+    button_show_gantt: "عرض مخطط غانت"
+    button_show_list: "عرض القائمة"
+    button_show_table: "عرض الجدول"
     button_show_view: عرض ملء الشاشة
-    button_start_timer: Start timer
-    button_stop_timer: Stop timer
+    button_start_timer: "بدء المؤقت"
+    button_stop_timer: "إيقاف المؤقت"
     button_uncheck_all: إلغاء اختيار الكل
-    button_update: التحديث
-    button_view_markdown: View Markdown
-    caption_rate_history: تاريخ السعر
+    button_update: تحديث
+    button_view_markdown: "عرض Markdown"
+    caption_rate_history: سجل الأسعار
     card:
-      add_new: Add new card
+      add_new: "إضافة بطاقة جديدة"
       highlighting:
-        entire_card_by: Entire card by
-        inline: 'Highlight inline:'
-      remove_from_list: Remove card from list
+        entire_card_by: "البطاقة كاملة حسب"
+        inline: "تمييز داخلي:"
+      remove_from_list: "إزالة البطاقة من القائمة"
     chart:
-      axis_criteria: Axis criteria
+      axis_criteria: "معايير المحور"
       description:
-        caption: "%{label}: data"
-        date: Date
-        week: Week of
+        caption: "%{label}: بيانات"
+        date: "التاريخ"
+        week: "الأسبوع من"
       errors:
-        could_not_load: The data to display the graph could not be loaded. The necessary permissions may be lacking.
-      modal_title: Work package graph configuration
+        could_not_load: "تعذر تحميل بيانات الرسم البياني. قد تكون الصلاحيات اللازمة غير متوفرة."
+      modal_title: "تهيئة رسم حزم العمل البياني"
       tabs:
-        dataset: Dataset %{number}
+        dataset: "مجموعة البيانات %{number}"
         graph_settings: عام
-      type: Chart type
+      type: "نوع الرسم البياني"
       types:
-        bar: Bar
-        doughnut: Doughnut
-        horizontal_bar: Horizontal bar
-        line: Line
-        pie: Pie
-        polar_area: Polar area
-        radar: Radar
+        bar: "أعمدة"
+        doughnut: "حلقي"
+        horizontal_bar: "أعمدة أفقية"
+        line: "خطي"
+        pie: "دائري"
+        polar_area: "مساحة قطبية"
+        radar: "راداري"
     clipboard:
-      browser_error: 'Your browser doesn''t support copying to clipboard. Please copy it manually: %{content}'
-      copied_successful: Successfully copied to clipboard!
+      browser_error: "متصفحك لا يدعم النسخ إلى الحافظة. يرجى نسخه يدويًا: %{content}"
+      copied_successful: "تم النسخ إلى الحافظة بنجاح!"
     close_filter_title: إغلاق عامل التصفية
     close_form_title: إغلاق النموذج
     close_popup_title: إغلاق النافذة المنبثقة
     custom_actions:
       date:
-        current_date: Current date
+        current_date: "التاريخ الحالي"
         specific: في
     description_available_columns: الأعمدة المتوفرة
-    description_current_position: 'You are here: '
-    description_select_work_package: 'اختر مجموعة العمل #%{id}'
-    description_subwork_package: 'إنتاج مجموعة العمل #%{id}'
+    description_current_position: "أنت هنا: "
+    description_select_work_package: "اختر حزمة العمل #%{id}"
+    description_subwork_package: "فرعية لحزمة العمل #%{id}"
     editor:
       ai_actions:
-        caption: Assistant
-        start_failed: The Assistant could not start. Please try again.
-      ckeditor_error: An error occurred within CKEditor
-      ckeditor_error_reload: The editor stopped working. Your text is still here, but you cannot change it. Copy any text you want to keep, then reload the page.
-      error_saving_failed: 'Saving the document failed with the following error: %{error}'
+        caption: "المساعد"
+        start_failed: "تعذر بدء المساعد. يرجى المحاولة مجددًا."
+      ckeditor_error: "حدث خطأ داخل CKEditor"
+      ckeditor_error_reload: "توقف المحرر عن العمل. نصك ما يزال موجودًا، لكن لا يمكنك تغييره. انسخ أي نص تريد الاحتفاظ به، ثم أعد تحميل الصفحة."
+      error_saving_failed: "فشل حفظ المستند بالخطأ التالي: %{error}"
       macro:
         attribute_reference:
-          aria_label_project_attribute: A dynamic project attribute placed using a macro.
+          aria_label_project_attribute: "سمة مشروع ديناميكية مضمّنة باستخدام ماكرو."
           aria_label_with_name: "%{name}: %{description}"
-          aria_label_work_package_attribute: A dynamic work package attribute placed using a macro.
-          aria_label_work_package_link: A dynamic link to a work package placed using a macro.
-          invalid_attribute: The selected attribute '%{name}' does not exist.
-          nested_macro: This macro is recursively referencing %{model} %{id}.
-          not_found: Requested resource could not be found
+          aria_label_work_package_attribute: "سمة حزمة عمل ديناميكية مضمّنة باستخدام ماكرو."
+          aria_label_work_package_link: "رابط ديناميكي إلى حزمة عمل مضمّن باستخدام ماكرو."
+          invalid_attribute: "السمة المحددة '%{name}' غير موجودة."
+          nested_macro: "هذا الماكرو يشير إلى %{model} %{id} بشكل متكرر ذاتيًا."
+          not_found: "تعذر العثور على المورد المطلوب"
         child_pages:
-          button: List of sub-pages
-          hint: 'Leave this field empty to list all child pages of the current page. If you want to reference a different page, provide its title or slug.
-
-            '
-          include_parent: Include parent
-          page: صفحة وِيكيبيديا
-          text: "[Placeholder] List of sub-pages of"
-          this_page: this page
+          button: "قائمة الصفحات الفرعية"
+          hint: "اترك هذا الحقل فارغًا لسرد جميع الصفحات الفرعية للصفحة الحالية. وإذا أردت الإشارة إلى صفحة أخرى، فاكتب عنوانها أو اسمها اللطيف.\n"
+          include_parent: "تضمين الصفحة الأم"
+          page: "صفحة الويكي"
+          text: "[عنصر نائب] قائمة الصفحات الفرعية لـ"
+          this_page: "هذه الصفحة"
         code_block:
-          button: Insert code snippet
-          language: Formatting language
-          language_hint: Enter the formatting language that will be used for highlighting (if supported).
-          title: Insert / edit Code snippet
+          button: "إدراج مقتطف برمجي"
+          language: "لغة البرمجة"
+          language_hint: "أدخل لغة البرمجة التي ستُستخدم في التلوين (إن كانت مدعومة)."
+          title: "إدراج / تعديل مقتطف برمجي"
         embedded_calendar:
-          text: "[Placeholder] Embedded calendar"
+          text: "[عنصر نائب] تقويم مضمّن"
         embedded_table:
-          button: Embed work package table
-          text: "[Placeholder] Embedded work package table"
-        error: 'Cannot expand macro: %{message}'
+          button: "تضمين جدول حزم العمل"
+          text: "[عنصر نائب] جدول حزم عمل مضمّن"
+        error: "تعذر توسيع الماكرو: %{message}"
         macro_dropdown:
-          caption: Insert
-        toc: Table of contents
-        toolbar_help: Click to select widget and show the toolbar. Double-click to edit widget
+          caption: "إدراج"
+        toc: "جدول المحتويات"
+        toolbar_help: "اضغط لتحديد الأداة وإظهار شريط الأدوات. واضغط مرتين لتعديل الأداة"
         wiki_page_include:
-          button: Include content of another wiki page
-          hint: |
-            Include the content of another wiki page by specifying its title or slug.
-            You can include the wiki page of another project by separating them with a colon like the following example.
-          not_set: "(Page not yet set)"
-          page: صفحة وِيكيبيديا
-          text: "[Placeholder] Included wiki page of"
+          button: "تضمين محتوى صفحة ويكي أخرى"
+          hint: "ضمّن محتوى صفحة ويكي أخرى بتحديد عنوانها أو اسمها اللطيف.\nيمكنك تضمين صفحة ويكي من مشروع آخر بفصلهما بنقطتين كما في المثال التالي.\n"
+          not_set: "(لم تُحدد الصفحة بعد)"
+          page: "صفحة الويكي"
+          text: "[عنصر نائب] صفحة الويكي المضمّنة من"
         work_package_button:
-          button: Insert create work package button
-          button_style: Use button style
-          button_style_hint: 'Optional: Check to make macro appear as a button, not as a link.'
-          type: Work package type
-          with_type: 'Create work package (Type: %{typename})'
-          without_type: Create work package
+          button: "إدراج زر إنشاء حزمة عمل"
+          button_style: "استخدام نمط الزر"
+          button_style_hint: "اختياري: حدد ليظهر الماكرو كزر لا كرابط."
+          type: "نوع حزمة العمل"
+          with_type: "إنشاء حزمة عمل (النوع: %{typename})"
+          without_type: "إنشاء حزمة عمل"
       mode:
-        manual: Switch to Markdown source
-        wysiwyg: Switch to WYSIWYG editor
-      no_revisions: No local modifications found
-      preview: Toggle preview mode
-      revisions: Show local modifications
-      source_code: Toggle Markdown source mode
+        manual: "التبديل إلى مصدر Markdown"
+        wysiwyg: "التبديل إلى المحرر المرئي"
+      no_revisions: "لا توجد تعديلات محلية"
+      preview: "تبديل وضع المعاينة"
+      revisions: "إظهار التعديلات المحلية"
+      source_code: "تبديل وضع مصدر Markdown"
     enumeration_activities: الأنشطة (تتبع الوقت)
     enumeration_doc_categories: فئات الوثائق
-    enumeration_work_package_priorities: أولويات مجموعة العمل
+    enumeration_work_package_priorities: "أولويات حزمة العمل"
     error:
-      cannot_save_changes_with_message: 'Cannot save your changes due to the following error: %{error}'
-      embedded_table_loading: 'The embedded view could not be loaded: %{message}'
+      cannot_save_changes_with_message: "تعذر حفظ تغييراتك بسبب الخطأ التالي: %{error}"
+      embedded_table_loading: "تعذر تحميل العرض المضمّن: %{message}"
       internal: حدث خطأ داخلي.
-      query_saving: The view could not be saved.
-    error_attachment_upload: 'File failed to upload: %{error}'
-    error_attachment_upload_permission: You don't have the permission to upload files on this resource.
-    error_could_not_resolve_user_name: تعذر حل اسم المستخدم
-    error_could_not_resolve_version_name: تعثّر حل اسم الإصدار
+      query_saving: "تعذر حفظ العرض."
+    error_attachment_upload: "فشل رفع الملف: %{error}"
+    error_attachment_upload_permission: "ليس لديك صلاحية رفع الملفات على هذا المورد."
+    error_could_not_resolve_user_name: تعذّر تحديد اسم المستخدم
+    error_could_not_resolve_version_name: تعذّر تحديد اسم الإصدار
     exclusion_info:
       modal:
-        content: The status '%{status_name}' has been configured to be excluded from hierarchy totals of Work, Remaining work, and % Complete. The totals do not take this value into account.
-        title: Status excluded from hierarchy totals
+        content: "هيّئت الحالة '%{status_name}' لتُستبعد من مجاميع التسلسل الهرمي للعمل والعمل المتبقي ونسبة الإنجاز. لا تأخذ المجاميع هذه القيمة في الحسبان."
+        title: "حالة مستبعدة من مجاميع التسلسل الهرمي"
     favorite_projects:
-      no_results: You have no favorite projects
-      no_results_subtext: Add one or multiple projects as favorite through their overview or in a project list.
-    field_value_enter_prompt: أدخِل قيمة ل '%{field}'
+      no_results: "ليس لديك مشاريع مفضلة"
+      no_results_subtext: "أضف مشروعًا أو عدة مشاريع إلى المفضلة من صفحة النظرة العامة أو من قائمة المشاريع."
+    field_value_enter_prompt: أدخل قيمة لـ'%{field}'
     filter:
       description:
-        text_close_filter: لتحديد قيد مغادرة التركيز على سبيل المثال عن طريق الضغط على زر الدخول. للمغادرة بدون عامل التصفية حدد القيد الأول (فارغ).
-        text_open_filter: فتح هذا المرشح باستخدام 'ALT' و مفاتيح الأسهم.
-      more_values_not_shown: There are %{total} more results, search to filter results.
+        text_close_filter: "لتحديد عنصر، انقل التركيز خارجًا مثلًا بالضغط على زر الإدخال. وللمغادرة دون تصفية، حدد العنصر الأول (الفارغ)."
+        text_open_filter: "افتح عامل التصفية هذا بمفتاح ALT ومفاتيح الأسهم."
+      more_values_not_shown: "توجد %{total} نتيجة أخرى؛ اكتب للبحث وتضييق النتائج."
       noneElement: "(بلا)"
       sorting:
         criteria:
-          one: أولاً يتم فرز المعايير
-          three: ثالثاً يتم فرز المعايير
-          two: ثانياً يتم فرز المعايير
+          one: "معيار الفرز الأول"
+          three: معيار الفرز الثالث
+          two: "معيار الفرز الثاني"
       time_zone_converted:
-        only_end: Till %{to} in your local time.
-        only_start: From %{from} in your local time.
-        two_values: "%{from} - %{to} in your local time."
+        only_end: "حتى %{to} بتوقيتك المحلي."
+        only_start: "من %{from} بتوقيتك المحلي."
+        two_values: "%{from} - %{to} بتوقيتك المحلي."
       value_spacer: "-"
       value_with_project: "%{value} (%{project})"
     forms:
       advanced_settings: الإعدادات المتقدمة
-      load_error_message: There was an error loading the form
-      submit_success_message: The form was successfully submitted
-      validation_error_message: Please fix the errors present in the form
+      load_error_message: "حدث خطأ أثناء تحميل النموذج"
+      submit_success_message: "أُرسل النموذج بنجاح"
+      validation_error_message: "يرجى إصلاح الأخطاء الموجودة في النموذج"
     gantt_chart:
-      button_activate: Show Gantt chart
-      button_deactivate: Hide Gantt chart
+      button_activate: "إظهار مخطط غانت"
+      button_deactivate: "إخفاء مخطط غانت"
       filter:
         noneSelection: "(بلا)"
-      label: Gantt chart
+      label: "مخطط غانت"
       labels:
-        bar: Bar labels
-        description: 'Select the attributes you want to be shown in the respective positions of the Gantt chart at all times. Note that when hovering over an element, its date labels will be shown instead of these attributes.
-
-          '
-        farRight: Far right
-        left: Left
-        right: Right
-        title: Label configuration
+        bar: "تسميات الأشرطة"
+        description: "حدد السمات التي تريد إظهارها دائمًا في المواضع المعنية من مخطط غانت. ولاحظ أنه عند التمرير فوق عنصر ما، ستظهر تسميات تاريخه بدلًا من هذه السمات.\n"
+        farRight: "أقصى اليمين"
+        left: "اليسار"
+        right: "اليمين"
+        title: "تهيئة التسميات"
       quarter_label: Q%{quarter_number}
       selection_mode:
-        notification: Click on any highlighted work package to create the relation. Press escape to cancel.
+        notification: "اضغط على أي حزمة عمل مميزة لإنشاء العلاقة. واضغط مفتاح Esc للإلغاء."
       zoom:
-        auto: Auto zoom
+        auto: "تكبير تلقائي"
         days: أيام
-        description: 'Select the initial zoom level that should be shown when autozoom is not available.
-
-          '
+        description: "حدد مستوى التكبير الابتدائي الذي سيُعرض عندما لا يكون التكبير التلقائي متاحًا.\n"
         in: تكبير
         months: أشهر
         out: تصغير
         quarters: أرباع
         weeks: أسابيع
-        years: السنوات
+        years: سنوات
     general_text_No: لا
     general_text_Yes: نعم
     general_text_no: لا
     general_text_yes: نعم
     global_search:
-      all_projects: In all projects
-      close_search: Close search
-      current_project: In this project
-      current_project_and_all_descendants: In this project + subprojects
-      direct_hit_available: Work package with exact ID found. Press Enter to open it.
-      items_available: "%{count} items available"
-      recently_viewed: Recently viewed
-      search_by_meaning: Search by meaning
-      search_mode: Search mode
-      search_placeholder_expanded: Search work packages by subject, project, type, status or ID
+      all_projects: "في كل المشاريع"
+      close_search: "إغلاق البحث"
+      current_project: "في هذا المشروع"
+      current_project_and_all_descendants: "في هذا المشروع + مشاريعه الفرعية"
+      direct_hit_available: "وُجدت حزمة عمل بالمعرّف المطابق. اضغط Enter لفتحها."
+      items_available: "%{count} عنصرًا متاحًا"
+      recently_viewed: "المعروضة مؤخرًا"
+      search_by_meaning: "البحث بالمعنى"
+      search_mode: "وضع البحث"
+      search_placeholder_expanded: "ابحث في حزم العمل بالموضوع أو المشروع أو النوع أو الحالة أو المعرّف"
       title:
-        all_projects: all projects
-        project_and_subprojects: and all subprojects
-        search_for: Search for
+        all_projects: "كل المشاريع"
+        project_and_subprojects: "وكل المشاريع الفرعية"
+        search_for: "البحث عن"
     hal:
       error:
-        edit_prohibited: Editing %{attribute} is blocked for this resource. Either this attribute is derived from relations (e.g, children) or otherwise not configurable.
+        edit_prohibited: "تعديل %{attribute} محظور لهذا المورد. فهذه السمة إما مشتقة من العلاقات (مثل العناصر الفرعية) أو غير قابلة للتهيئة."
         format:
-          date: "%{attribute} لا تاريخ صحيح--يتوقع YYYY-MM-DD."
+          date: "%{attribute} ليس تاريخًا صحيحًا؛ المتوقع YYYY-MM-DD."
         general: لقد حدث خطأ ما.
-        update_conflict_refresh: Click here to refresh the resource and update to the newest version.
+        update_conflict_refresh: "اضغط هنا لتحديث المورد والحصول على أحدث نسخة."
     help_texts:
-      show_modal: Show help text
+      show_modal: "إظهار نص المساعدة"
     ical_sharing_modal:
-      copy_url_label: Copy URL
-      description: You can use the URL (iCalendar) to subscribe to this calendar in an external client and view up-to-date work package information from there.
-      ical_generation_error_text: An error occurred while generating the calendar URL.
-      inital_setup_error_message: An error occurred while fetching data.
-      success_message: The URL "%{name}" was successfully copied to your clipboard. Paste it in your calendar client to complete the subscription.
-      title: Subscribe to calendar
-      token_name_description_text: If you subscribe to this calendar from multiple devices, this name will help you distinguish between them in your <a href="%{myAccessTokensUrl}" target="_blank">access tokens</a> list.
-      token_name_label: Where will you be using this?
-      token_name_placeholder: Type a name, e.g. "Phone"
-      warning: Please don't share this URL with other users. Anyone with this link will be able to view work package details without an account or password.
+      copy_url_label: "نسخ الرابط"
+      description: "يمكنك استخدام الرابط (iCalendar) للاشتراك في هذا التقويم من تطبيق خارجي وعرض أحدث معلومات حزم العمل من هناك."
+      ical_generation_error_text: "حدث خطأ أثناء إنشاء رابط التقويم."
+      inital_setup_error_message: "حدث خطأ أثناء جلب البيانات."
+      success_message: "نُسخ الرابط \"%{name}\" إلى الحافظة بنجاح. ألصقه في تطبيق التقويم لديك لإتمام الاشتراك."
+      title: "الاشتراك في التقويم"
+      token_name_description_text: "إذا اشتركت في هذا التقويم من عدة أجهزة، سيساعدك هذا الاسم على التمييز بينها في قائمة <a href=\"%{myAccessTokensUrl}\" target=\"_blank\">رموز الوصول</a>."
+      token_name_label: "أين ستستخدم هذا؟"
+      token_name_placeholder: "اكتب اسمًا، مثل \"الجوال\""
+      warning: "يرجى عدم مشاركة هذا الرابط مع مستخدمين آخرين. فأي شخص يملك هذا الرابط سيتمكن من عرض تفاصيل حزم العمل دون حساب أو كلمة مرور."
     include_projects:
       apply: تطبيق
-      clear_selection: Clear selection
-      include_subprojects: Include all sub-projects
-      no_results: No project matches your search criteria.
+      clear_selection: "مسح التحديد"
+      include_subprojects: "تضمين كل المشاريع الفرعية"
+      no_results: "لا يوجد مشروع يطابق معايير بحثك.\n"
       search_placeholder: البحث في المشاريع...
       selected_filter:
-        all: All projects
-        selected: Only selected
+        all: "كل المشاريع"
+        selected: "المحددة فقط"
       title: المشاريع
-      toggle_title: Include projects
+      toggle_title: "تضمين مشاريع"
       tooltip:
-        current_project: This is the current project you are in.
-        does_not_match_search: Project does not match the search criteria.
-        include_all_selected: Project already included since Include all sub-projects is enabled.
+        current_project: "هذا هو المشروع الحالي الذي أنت فيه."
+        does_not_match_search: "المشروع لا يطابق معايير البحث."
+        include_all_selected: "المشروع مضمّن مسبقًا لأن تضمين كل المشاريع الفرعية مفعّل."
     include_workspaces:
       types:
-        portfolio: Portfolio
-        program: Program
+        portfolio: "محفظة"
+        program: "برنامج"
     inplace:
       btn_preview_disable: تعطيل المعاينة
       btn_preview_enable: معاينة
@@ -412,41 +396,41 @@ ar:
       button_save_all: حفظ
       clear_value_label: "-"
       errors:
-        maxlength: "%{field} لا يمكن أن تحتوي على أكثر من %{maxLength} رقم(أرقام)"
+        maxlength: "%{field} لا يمكن أن يزيد عن %{maxLength} من الأرقام"
         messages_on_field: 'هذا الحقل غير صالح: %{messages}'
-        minlength: "%{field} لا يمكن أن تحتوي على أقل من %{minLength} رقم(أرقام)"
-        number: "%{field} ليس عددا صحيحًا"
+        minlength: "%{field} لا يمكن أن يقل عن %{minLength} من الأرقام"
+        number: "%{field} ليس رقمًا صالحًا"
         required: "%{field} لا يمكن أن يكون فارغًا"
       link_formatting_help: المساعدة في تنسيق النص
       null_value_label: لا توجد قيمة
-    invalid_job_response: Invalid response from server.
+    invalid_job_response: "استجابة غير صالحة من الخادم."
     invite_user_modal:
-      invite: Invite
-      placeholder_add_tag: Create placeholder user
+      invite: "دعوة"
+      placeholder_add_tag: "إنشاء مستخدم مؤقت"
     label_activate: تفعيل
-    label_activity_show_all: Show all activities
-    label_activity_show_only_comments: Show activities with comments only
-    label_add_attachments: Attach files
-    label_add_column_after: Add column after
-    label_add_column_before: Add column before
-    label_add_columns: Add columns
-    label_add_comment: أضِف تعليقًا
-    label_add_comment_title: Comment and type @ to notify other people
-    label_add_description: إضافة توصيفات إلى%{file}
-    label_add_row_after: Add row after
-    label_add_row_before: Add row before
-    label_add_selected_columns: اضف الأعمدة المحددة
+    label_activity_show_all: "عرض كل الأنشطة"
+    label_activity_show_only_comments: "إظهار الأنشطة ذات التعليقات فقط"
+    label_add_attachments: "إرفاق ملفات"
+    label_add_column_after: "إضافة عمود بعد"
+    label_add_column_before: "إضافة عمود قبل"
+    label_add_columns: "إضافة أعمدة"
+    label_add_comment: "إضافة تعليق"
+    label_add_comment_title: "علّق واكتب @ لإشعار أشخاص آخرين"
+    label_add_description: "إضافة وصف إلى %{file}"
+    label_add_row_after: "إضافة صف بعد"
+    label_add_row_before: "إضافة صف قبل"
+    label_add_selected_columns: "إضافة الأعمدة المحددة"
     label_added_by: أضيف بواسطة
-    label_added_time_by: Added by <a href="%{authorLink}">%{author}</a> at %{age}
+    label_added_time_by: "أضافه <a href=\"%{authorLink}\">%{author}</a> في %{age}"
     label_ago: أيام مضت
     label_all: الكل
-    label_all_projects: All projects
+    label_all_projects: "كل المشاريع"
     label_all_uppercase: الجميع
-    label_all_work_packages: جميع مجموعات العمل
+    label_all_work_packages: "جميع حزم العمل"
     label_and: و
     label_ascending: ترتيب تصاعدي
-    label_assignee: المُسند إليه
-    label_assignee_alt_text: This work package is assigned to %{name}
+    label_assignee: المكلّف
+    label_assignee_alt_text: "حزمة العمل هذه مسندة إلى %{name}"
     label_attachments: المرفقات
     label_avatar: الصورة الرمزية
     label_between: بين
@@ -454,23 +438,23 @@ ar:
     label_board_locked: مقفل
     label_board_plural: لوحات
     label_board_sticky: مثبت
-    label_cancel_comment: ألغي التعليق
+    label_cancel_comment: "إلغاء التعليق"
     label_change: تغيير
-    label_children_derived_duration: Work package's children derived duration
+    label_children_derived_duration: "مدة حزمة العمل المشتقة من عناصرها الفرعية"
     label_closed_work_packages: مغلق
-    label_collapse: مطوي
-    label_collapse_all: طَيْ الجميع
-    label_collapse_text: Collapse text
+    label_collapse: "طيّ"
+    label_collapse_all: "طي الكل"
+    label_collapse_text: "طي النص"
     label_collapsed: مطوي
     label_columns: الأعمدة
     label_comment: تعليق
     label_contains: يحتوي على
     label_create: إنشاء
-    label_create_work_package: إنشاء حزمة جديدة
-    label_created_by: أنشئ بواسطة
-    label_created_on: تم إنشاؤها على
-    label_current: current
-    label_custom_queries: Private
+    label_create_work_package: إنشاء حزمة عمل جديدة
+    label_created_by: "أنشأه"
+    label_created_on: "أُنشئ في"
+    label_current: "حالي"
+    label_custom_queries: "خاص"
     label_date: التاريخ
     label_date_with_format: 'أدخل %{date_attribute} باستخدام التنسيق التالي: %{format}'
     label_deactivate: تعطيل
@@ -479,522 +463,541 @@ ar:
     label_description: الوصف
     label_details: تفاصيل
     label_display: عرض
-    label_drop_files: Drop files here to attach files.
-    label_drop_folders_hint: You cannot upload folders as an attachment. Please select single files.
-    label_drop_or_click_files: Drop files here or click to attach files.
+    label_drop_files: "أفلت الملفات هنا لإرفاقها."
+    label_drop_folders_hint: "لا يمكنك رفع المجلدات كمرفق. يرجى اختيار ملفات منفردة."
+    label_drop_or_click_files: "أفلت الملفات هنا أو اضغط لإرفاقها."
     label_edit_comment: تعديل هذا التعليق
-    label_edit_status: Edit the status of the work package
-    label_email: البريد الإكتروني
-    label_equals: يكون
-    label_expand: وسّع
+    label_edit_status: "تعديل حالة حزمة العمل"
+    label_email: "البريد الإلكتروني"
+    label_equals: يساوي
+    label_expand: توسيع
     label_expand_all: توسيع الجميع
-    label_expand_project_menu: Expand project menu
-    label_expand_text: Show full text
-    label_expanded: تم التوسع
+    label_expand_project_menu: "توسيع قائمة المشروع"
+    label_expand_text: "إظهار النص كاملًا"
+    label_expanded: موسَّع
     label_export: تصدير
-    label_export_preparing: The export is being prepared and will be downloaded shortly.
-    label_favorites: Favorites
+    label_export_preparing: "يجري تجهيز التصدير وسيُنزَّل بعد قليل."
+    label_favorites: "المفضلة"
     label_filename: ملف
-    label_files_to_upload: 'هذه الملفات ستحمل:'
+    label_files_to_upload: 'ستُرفع هذه الملفات:'
     label_filesize: حجم
-    label_formattable_attachment_hint: Attach and link files by dropping on this field, or pasting from the clipboard.
+    label_formattable_attachment_hint: "أرفق الملفات واربطها بإفلاتها على هذا الحقل أو بلصقها من الحافظة."
     label_general: عام
     label_global_queries: عام
-    label_greater_or_equal: "=<"
+    label_greater_or_equal: "أكبر من أو يساوي"
     label_group: مجموعة
-    label_group_by: تصنيف حسب
+    label_group_by: "تجميع حسب"
     label_group_plural: المجموعات
-    label_hide_attributes: أظهِر أقل
+    label_hide_attributes: عرض أقل
     label_hide_column: إخفاء العمود
-    label_hide_project_menu: Collapse project menu
+    label_hide_project_menu: "طي قائمة المشروع"
     label_import: استيراد
     label_in: في
-    label_in_less_than: في أقل من
-    label_in_more_than: في أكثر من
-    label_in_progress_work_packages: in progress
-    label_incoming_emails: رسائل البريد الالكتروني الواردة
-    label_infinity: Infinity
+    label_in_less_than: خلال أقل من
+    label_in_more_than: خلال أكثر من
+    label_in_progress_work_packages: "قيد التنفيذ"
+    label_incoming_emails: "رسائل البريد الإلكتروني الواردة"
+    label_infinity: "لا نهاية"
     label_information_plural: معلومات
-    label_invalid: Invalid
+    label_invalid: "غير صالح"
     label_last_updated_on: تاريخ آخر تحديث
-    label_latest_activity: Latest activity
-    label_learn_more_link: التعرف على المزيد
-    label_less_or_equal: "=>"
-    label_less_than_ago: أقل من أيام
-    label_loading: جاري التحميل...
+    label_latest_activity: "آخر نشاط"
+    label_learn_more_link: معرفة المزيد
+    label_less_or_equal: "أصغر من أو يساوي"
+    label_less_than_ago: منذ أقل من أيام
+    label_loading: جارٍ التحميل...
     label_mail_notification: إشعارات البريد الإلكتروني
-    label_manage_columns: Manage and reorder columns
-    label_me: لي
+    label_manage_columns: "إدارة الأعمدة وإعادة ترتيبها"
+    label_me: أنا
     label_meeting_agenda: جدول الأعمال
-    label_meeting_minutes: محضر الجلسة
-    label_moderate_comment: Moderate comment
+    label_meeting_minutes: "محضر الاجتماع"
+    label_moderate_comment: "الإشراف على التعليق"
     label_more_than_ago: منذ أكثر من أيام
     label_next: التالي
-    label_no_color: No color
-    label_no_data: لا يوجد بيانات لعرضها
-    label_no_date: no date
-    label_no_due_date: no finish date
-    label_no_start_date: لا يوجد تاريخ بدء
+    label_no_color: "بدون لون"
+    label_no_data: لا توجد بيانات لعرضها
+    label_no_date: "بدون تاريخ"
+    label_no_due_date: "بدون تاريخ انتهاء"
+    label_no_start_date: بدون تاريخ بدء
     label_no_value: لا توجد قيمة
     label_none: لا شيء
-    label_not_available: Not available
+    label_not_available: "غير متاح"
     label_not_contains: لا يحتوي على
-    label_not_equals: ليس
+    label_not_equals: لا يساوي
     label_on: في
-    label_open_context_menu: Open context menu
+    label_open_context_menu: "فتح قائمة السياق"
     label_open_menu: فتح القائمة
-    label_open_work_packages: افتح
-    label_origin: Origin
+    label_open_work_packages: مفتوحة
+    label_origin: "المصدر"
     label_origin_id: ID
-    label_origin_jira_data_center: Jira Data Center
-    label_origin_source: Source
+    label_origin_jira_data_center: "Jira Data Center"
+    label_origin_source: "المصدر"
     label_password: كلمة المرور
     label_per_page: 'لكل صفحة:'
-    label_please_wait: الرجاء الانتظار
-    label_press_enter_to_save: Press enter to save.
+    label_please_wait: يرجى الانتظار
+    label_press_enter_to_save: "اضغط Enter للحفظ."
     label_previous: السابق
     label_project: مشروع
     label_project_plural: المشاريع
     label_public_query: عام
-    label_quote_comment: أقتبس هذا التعليق
-    label_recent: Recent
-    label_rejected_files: 'هذه الملفات لا يمكن أن تحمل:'
-    label_rejected_files_reason: هذه الملفات لا يمكن تحميلها بينما حجمها أكبر من%{maximumFilesize}
+    label_quote_comment: "اقتباس هذا التعليق"
+    label_recent: "الأخيرة"
+    label_rejected_files: 'لا يمكن رفع هذه الملفات:'
+    label_rejected_files_reason: "لا يمكن رفع هذه الملفات لأن حجمها أكبر من %{maximumFilesize}"
     label_remove: إزالة
     label_remove_all_files: حذف كل الملفات
-    label_remove_column: Remove column
+    label_remove_column: "إزالة العمود"
     label_remove_columns: إزالة الأعمدة المختارة
-    label_remove_file: حذف%{fileName}
-    label_remove_row: Remove row
-    label_remove_watcher: حذف المراقب %{name}
+    label_remove_file: "حذف %{fileName}"
+    label_remove_row: "إزالة الصف"
+    label_remove_watcher: حذف المتابع %{name}
     label_report: تقرير
-    label_repository_plural: مستودعات البيانات
+    label_repository_plural: المستودعات
     label_reset: إعادة تعيين
-    label_resize_project_menu: Resize project menu
-    label_save_as: احفظ بشكل
-    label_scroll_left: Scroll left
-    label_scroll_right: Scroll right
-    label_search_columns: Search a column
-    label_select_watcher: اختر مراقبًا...
-    label_selected_filter_list: عوامل التصفية المٌختارة
+    label_resize_project_menu: "تغيير حجم قائمة المشروع"
+    label_save_as: "حفظ باسم"
+    label_scroll_left: "التمرير يسارًا"
+    label_scroll_right: "التمرير يمينًا"
+    label_search_columns: "البحث في عمود"
+    label_select_watcher: اختر متابعًا...
+    label_selected_filter_list: "عوامل التصفية المحددة"
     label_show_attributes: عرض كل السمات
-    label_show_in_menu: Show view in menu
-    label_sort_by: التصنيف حسب
+    label_show_in_menu: "إظهار العرض في القائمة"
+    label_sort_by: "ترتيب حسب"
     label_sort_higher: تحريك للأعلى
-    label_sort_highest: Move to top
+    label_sort_highest: "نقل إلى الأعلى"
     label_sort_lower: تحريك للأسفل
-    label_sort_lowest: Move to bottom
+    label_sort_lowest: "نقل إلى الأسفل"
     label_sorted_by: مرتبة حسب
-    label_sorting: جاري الترتيب
-    label_spent_time: الوقت المستهلك
-    label_star_query: Favorited
-    label_starred_queries: Favorite
+    label_sorting: الترتيب
+    label_spent_time: "الوقت المستغرق"
+    label_star_query: "في المفضلة"
+    label_starred_queries: "مفضل"
     label_subject: الموضوع
     label_sum: المجموع
-    label_sum_for: مجموع ال
+    label_sum_for: المجموع لـ
     label_this_week: هذا الأسبوع
-    label_time_entry_plural: الوقت المستهلك
-    label_to_do_work_packages: to-do
+    label_time_entry_plural: "الوقت المستغرق"
+    label_to_do_work_packages: "للتنفيذ"
     label_today: اليوم
-    label_total_amount: 'Total: %{amount}'
-    label_total_progress: "%{percent} من التقدم الكلي"
-    label_total_sum: Total sum
-    label_unwatch: وقْف المشاهدة
-    label_unwatch_work_package: لا تراقب مجموعة العمل
+    label_total_amount: "الإجمالي: %{amount}"
+    label_total_progress: "%{percent}% من التقدم الكلي"
+    label_total_sum: "المجموع الكلي"
+    label_unwatch: "إيقاف المتابعة"
+    label_unwatch_work_package: "إيقاف متابعة حزمة العمل"
     label_up: الأعلى
     label_updated_on: تم التحديث بتاريخ
-    label_upload_counter: "%{done} من%{count} ملف انهيت"
-    label_upload_notification: Uploading files...
-    label_uploaded_by: تم التحميل بواسطة
-    label_user_plural: المستخدمين
+    label_upload_counter: "أُنجز %{done} من %{count} ملفًا"
+    label_upload_notification: "جارٍ رفع الملفات..."
+    label_uploaded_by: "رفعه"
+    label_user_plural: المستخدمون
     label_validation_error: 'تعذر حفظ حزمة العمل نتيجة للأخطاء التالية:'
-    label_value_derived_from_children: "(value derived from children)"
+    label_value_derived_from_children: "(قيمة مشتقة من العناصر الفرعية)"
     label_version_plural: الإصدارات
-    label_view_has_changed: This view has unsaved changes. Click to save them.
-    label_visibility_settings: Visibility settings
-    label_wait: الرجاء الانتظار للتكوين...
+    label_view_has_changed: "هذا العرض به تغييرات غير محفوظة. اضغط لحفظها."
+    label_visibility_settings: "إعدادات الظهور"
+    label_wait: "يرجى الانتظار للتهيئة..."
     label_warning: تحذير
-    label_watch: مشاهدة
-    label_watch_work_package: مراقبة مجموعة العمل
-    label_watcher_added_successfully: تم إضافة المراقب بنجاح!
-    label_watcher_deleted_successfully: تم حذف المراقب بنجاح!
-    label_work_package: مجموعة العمل
-    label_work_package_context_menu: Work package context menu
-    label_work_package_details_you_are_here: You are on the %{tab} tab for %{type} %{subject}.
-    label_work_package_parent: Parent work package
-    label_work_package_plural: مجموعات العمل
-    label_work_package_upload_notification: تحميل ملفات إلى حزمة العمل%{id}:%{subject}
-    label_wp_id_added_by: "#%{id} added by %{author}"
+    label_watch: متابعة
+    label_watch_work_package: "متابعة حزمة العمل"
+    label_watcher_added_successfully: تمت إضافة المتابع بنجاح!
+    label_watcher_deleted_successfully: تم حذف المتابع بنجاح!
+    label_work_package: "حزمة العمل"
+    label_work_package_context_menu: "قائمة سياق حزمة العمل"
+    label_work_package_details_you_are_here: "أنت في تبويب %{tab} لـ %{type} %{subject}."
+    label_work_package_parent: "حزمة العمل الأم"
+    label_work_package_plural: "حزم العمل"
+    label_work_package_upload_notification: "رفع ملفات إلى حزمة العمل %{id}: %{subject}"
+    label_wp_id_added_by: "أضاف %{author} #%{id}"
     modals:
       button_apply: تطبيق
       button_cancel: إلغاء
-      button_delete: احذف
+      button_delete: حذف
       button_save: حفظ
       button_submit: إرسال
       destroy_time_entry:
-        text: Are you sure you want to delete the following time entry?
-        title: Confirm deletion of time entry
+        text: "هل تريد حذف إدخال الوقت التالي؟"
+        title: "تأكيد حذف إدخال الوقت"
       form_submit:
-        text: Are you sure you want to perform this action?
-        title: Confirm to continue
-      label_delete_page: احذف الصفحة الحالية
+        text: "هل تريد تنفيذ هذا الإجراء؟"
+        title: "التأكيد للمتابعة"
+      label_delete_page: حذف الصفحة الحالية
       label_name: الاسم
-    no_job_id: No job ID returned from server.
+    no_job_id: "لم يرجع الخادم معرّف مهمة."
     notice_bad_request: طلب غير صحيح.
-    notice_job_started: job started.
-    notice_no_results_to_display: No visible results to display.
-    notice_successful_create: إنشاء ناجح.
-    notice_successful_delete: حذف ناجح.
-    notice_successful_update: تحديث ناجح.
+    notice_job_started: "بدأت المهمة."
+    notice_no_results_to_display: "لا توجد نتائج مرئية لعرضها."
+    notice_successful_create: تم الإنشاء بنجاح.
+    notice_successful_delete: تم الحذف بنجاح.
+    notice_successful_update: تم التحديث بنجاح.
     notifications:
       center:
         and_more_users:
-          zero: and %{count} others
-          one: and %{count} other
-          two: and %{count} others
-          few: and %{count} others
-          many: and %{count} others
-          other: and %{count} others
+          zero: "و%{count} آخرون"
+          one: "و%{count} آخر"
+          two: "وآخران"
+          few: "و%{count} آخرون"
+          many: "و%{count} آخر"
+          other: "و%{count} آخرون"
         empty_state:
-          no_notification: Looks like you are all caught up.
-          no_notification_for_filter: Looks like you are all caught up for this filter.
-          no_notification_with_current_filter: Looks like you are all caught up for %{filter} filter.
-          no_notification_with_current_project_filter: Looks like you are all caught up with the selected project.
-          no_selection: Click on a notification to view all activity details.
+          no_notification: "يبدو أنك اطلعت على كل شيء."
+          no_notification_for_filter: "يبدو أنك اطلعت على كل شيء مع هذه التصفية."
+          no_notification_with_current_filter: "يبدو أنك اطلعت على كل شيء مع تصفية %{filter}."
+          no_notification_with_current_project_filter: "يبدو أنك اطلعت على كل شيء في المشروع المحدد."
+          no_selection: "اضغط على إشعار لعرض كل تفاصيل النشاط."
         label_actor_and: و
-        mark_all_read: Mark all as read
-        mark_all_read_confirmation: This will mark all notifications in this view as read. Are you sure you want to do this?
-        mark_as_read: Mark as read
+        mark_all_read: "تحديد الكل كمقروء"
+        mark_all_read_confirmation: "سيحدد هذا كل الإشعارات في هذا العرض كمقروءة. هل أنت متأكد من المتابعة؟"
+        mark_as_read: "تحديد كمقروء"
         new_notifications:
-          link_text: Click here to load them.
-          message: There are new notifications.
+          link_text: "اضغط هنا لتحميلها."
+          message: "توجد إشعارات جديدة."
         no_results:
-          at_all: New notifications will appear here when there is activity that concerns you.
-          with_current_filter: There are no notifications in this view at the moment
-        text_update_date_by: "%{date} by"
-        total_count_warning: Showing the %{newest_count} most recent notifications. %{more_count} more are not displayed.
+          at_all: "ستظهر الإشعارات الجديدة هنا عند وجود نشاط يعنيك."
+          with_current_filter: "لا توجد إشعارات في هذا العرض حاليًا"
+        text_update_date_by: "%{date} بواسطة"
+        total_count_warning: "تُعرض أحدث %{newest_count} إشعارًا. ولا تُعرض %{more_count} أخرى."
       date_alerts:
-        milestone_date: Milestone date
-        overdue: Overdue
-        overdue_since: for %{difference_in_days}.
-        property_is: is in %{difference_in_days}.
-        property_is_deleted: is deleted.
-        property_today: is today.
-        property_was: was %{difference_in_days} ago.
-      no_unread: No unread notifications
+        milestone_date: "تاريخ المعلم"
+        overdue: "متأخرة"
+        overdue_since: "منذ %{difference_in_days}."
+        property_is: "بعد %{difference_in_days}."
+        property_is_deleted: "محذوفة."
+        property_today: "اليوم."
+        property_was: "قبل %{difference_in_days}."
+      no_unread: "لا توجد إشعارات غير مقروءة"
       reasons:
-        assigned: المُسند إليه
+        assigned: مكلّف
         commented: علّق
         created: تم إنشاؤه
-        dateAlert: Date alert
-        mentioned: Mentioned
-        prioritized: Prioritized
-        processed: Processed
-        reminder: Reminder
-        responsible: Accountable
+        dateAlert: "تنبيه تاريخ"
+        mentioned: "إشارة إليك"
+        prioritized: "ذو أولوية"
+        processed: "عولج"
+        reminder: "تذكير"
+        responsible: "مسؤول"
         scheduled: مُجدول
-        shared: Shared
-        watched: المشاهد
+        shared: "مشارَك"
+        watched: متابَع
       reminders:
-        note: 'Note: “%{note}”'
+        note: "ملاحظة: \"%{note}\""
       settings:
-        change_notification_settings: You can modify your <a target="_blank" href="%{url}">notification settings</a> to ensure you never miss an important update.
-        title: Notification settings
-      title: Notifications
+        change_notification_settings: "يمكنك تعديل <a target=\"_blank\" href=\"%{url}\">إعدادات الإشعارات</a> لتضمن ألا يفوتك أي تحديث مهم."
+        title: "إعدادات الإشعارات"
+      title: "الإشعارات"
     onboarding:
       buttons:
-        got_it: Got it
+        got_it: "فهمت"
         next: التالي
-        skip: Skip
+        skip: "تخطي"
       steps:
         boards:
-          add: Click on the plus (+) icon to <b>create a new card</b> or <b>add an existing card</b> to the list on the board.
-          drag: Drag and drop your cards within a given list to reorder them, or to move them to another list. <br> You can click the info (i) icon in the upper right-hand corner or double-click a card to open its details.
-          lists_basic: Here you can create multiple lists (columns) within your agile board.
-          lists_kanban: Here you can create multiple lists (columns) within your board. This feature allows you to create a <b>Kanban board</b>, for example.
-          overview: Select <b>boards</b> to shift the view and manage your project using the agile boards view.
-        help_menu: The Help (?) menu provides <b>additional help resources</b>. Here you can find a user guide, helpful how-to videos and more. <br> Enjoy your work with OpenProject!
-        members: Invite new <b>members</b> to join your project.
-        quick_add_button: Click on the plus (+) icon in the header navigation to <b>create a new project</b> or to <b>invite coworkers</b>.
-        sidebar_arrow: Use the return arrow in the top left corner to return to the project’s <b>main menu</b>.
+          add: "اضغط على أيقونة الزائد (+) <b>لإنشاء بطاقة جديدة</b> أو <b>لإضافة بطاقة موجودة</b> إلى القائمة في اللوحة."
+          drag: "اسحب البطاقات وأفلتها داخل قائمة معينة لإعادة ترتيبها أو لنقلها إلى قائمة أخرى. <br> يمكنك الضغط على أيقونة المعلومات (i) في الزاوية العلوية أو الضغط مرتين على البطاقة لفتح تفاصيلها."
+          lists_basic: "هنا يمكنك إنشاء قوائم (أعمدة) متعددة داخل لوحتك الرشيقة."
+          lists_kanban: "هنا يمكنك إنشاء قوائم (أعمدة) متعددة داخل لوحتك. تتيح لك هذه الميزة إنشاء <b>لوحة كانبان</b> مثلًا."
+          overview: "اختر <b>اللوحات</b> لتحويل العرض وإدارة مشروعك باستخدام عرض اللوحات الرشيقة."
+        help_menu: "توفر قائمة المساعدة (؟) <b>موارد مساعدة إضافية</b>. هنا تجد دليل المستخدم وفيديوهات إرشادية والمزيد. <br> نتمنى لك عملًا ممتعًا مع OpenProject!"
+        members: "ادعُ <b>أعضاء</b> جددًا للانضمام إلى مشروعك."
+        quick_add_button: "اضغط على أيقونة الزائد (+) في شريط التنقل العلوي <b>لإنشاء مشروع جديد</b> أو <b>لدعوة زملاء</b>."
+        sidebar_arrow: "استخدم سهم الرجوع في الزاوية العلوية للعودة إلى <b>القائمة الرئيسية</b> للمشروع."
         team_planner:
-          add_assignee: To get started, add assignees to the team planner.
-          add_existing: Search for existing work packages and drag them to the team planner to instantly assign them to a team member and define start and end dates.
-          calendar: The weekly or biweekly planning board displays all work packages assigned to your team members.
-          card: Drag work packages horizontally to move them backwards or forwards in time, drag the edges to change start and end dates and even drag them vertically to a different row to assign them to another member.
-          overview: The team planner lets you visually assign tasks to team members and get an overview of who is working on what.
-        welcome: Take a three-minute introduction tour to learn the most <b>important features</b>. <br> We recommend completing the steps until the end. You can restart the tour any time.
-        wiki: Within the <b>wiki</b> you can document and share knowledge together with your team.
+          add_assignee: "للبدء، أضف مكلّفين إلى مخطط الفريق."
+          add_existing: "ابحث عن حزم عمل موجودة واسحبها إلى مخطط الفريق لإسنادها فورًا إلى عضو في الفريق وتحديد تاريخي البدء والانتهاء."
+          calendar: "تعرض لوحة التخطيط الأسبوعية أو نصف الأسبوعية جميع حزم العمل المسندة إلى أعضاء فريقك."
+          card: "اسحب حزم العمل أفقيًا لنقلها إلى الأمام أو الخلف في الوقت، واسحب أطرافها لتغيير تاريخي البدء والانتهاء، بل واسحبها عموديًا إلى صف آخر لإسنادها إلى عضو آخر."
+          overview: "يتيح لك مخطط الفريق إسناد المهام إلى أعضاء الفريق بصريًا والاطلاع على من يعمل على ماذا."
+        welcome: "خذ جولة تعريفية مدتها ثلاث دقائق لتتعرف على <b>أهم الميزات</b>. <br> ننصح بإكمال الخطوات حتى النهاية. ويمكنك إعادة تشغيل الجولة في أي وقت."
+        wiki: "في <b>الويكي</b> يمكنك توثيق المعرفة ومشاركتها مع فريقك."
         wp:
-          back_button: Use the return arrow in the top left corner to exit and return to the work package list.
-          create_button: The <b>+ Create</b> button will add a new work package to your project.
-          full_view: The <b>work package details</b> view provides all the relevant information pertaining to a given work package, such as its description, status, priority, activities, dependencies, and comments.
-          gantt_menu: Create project schedules and timelines effortlessly using the Gantt chart module.
-          list: This <b>work</b> package overview provides a list of all the work in your project, such as tasks, milestones, phases, and more. <br> Work packages can be created and edited directly from this view. To access the details of a particular work package, simply double-click its row.
-          timeline: Here you can <b>edit your project plan</b>, create new work packages, such as tasks, milestones, phases, and more, as well as <b>add dependencies</b>. All team members can see and update the latest plan at any time.
-          toggler: Now let's have a look at the <b>work package</b> section, which gives you a more detailed view of your work.
+          back_button: "استخدم سهم الرجوع في الزاوية العلوية للخروج والعودة إلى قائمة حزم العمل."
+          create_button: "سيضيف زر <b>+ إنشاء</b> حزمة عمل جديدة إلى مشروعك."
+          full_view: "يوفر عرض <b>تفاصيل حزمة العمل</b> جميع المعلومات المتعلقة بحزمة عمل معينة، مثل وصفها وحالتها وأولويتها وأنشطتها واعتمادياتها وتعليقاتها."
+          gantt_menu: "أنشئ جداول ومخططات زمنية لمشروعك بسهولة باستخدام وحدة مخطط غانت."
+          list: "تعرض نظرة <b>حزم العمل</b> العامة هذه قائمة بكل الأعمال في مشروعك، مثل المهام والمعالم والمراحل وغيرها. <br> يمكن إنشاء حزم العمل وتعديلها مباشرة من هذا العرض. وللوصول إلى تفاصيل حزمة عمل معينة، اضغط مرتين على صفها."
+          timeline: "هنا يمكنك <b>تعديل خطة مشروعك</b> وإنشاء حزم عمل جديدة، مثل المهام والمعالم والمراحل وغيرها، وكذلك <b>إضافة اعتماديات</b>. ويمكن لجميع أعضاء الفريق رؤية أحدث خطة وتحديثها في أي وقت."
+          toggler: "لنلقِ الآن نظرة على قسم <b>حزمة العمل</b> الذي يمنحك عرضًا أكثر تفصيلًا لعملك."
     open_project_storage_modal:
       waiting_subtitle:
-        network_off: There is a network problem.
-        network_on: Network is back. We are trying.
+        network_off: "توجد مشكلة في الشبكة."
+        network_on: "عادت الشبكة. نحاول مجددًا."
       waiting_title:
-        timeout: Timeout
+        timeout: "انتهت المهلة"
     pagination:
-      no_other_page: أنت في الصفحة فقط.
-      page_navigation: Pagination navigation
+      no_other_page: "هذه هي الصفحة الوحيدة."
+      page_navigation: "التنقل بين الصفحات"
       pages:
-        page_number: Page %{number}
-        show_per_page: Show %{number} per page
-      pages_skipped: Pages skipped.
-      per_page_navigation: Items per page selection
+        page_number: "الصفحة %{number}"
+        show_per_page: "إظهار %{number} في الصفحة"
+      pages_skipped: "تم تخطي صفحات."
+      per_page_navigation: "اختيار عدد العناصر في الصفحة"
     placeholders:
       default: "-"
-      description: 'Description: Click to edit...'
-      description_double_click: 'Description: Double click to edit...'
-      relation_description: انقر لإضافة وصف لهذه العلاقة
-      selection: من فضلك اختر
-      subject: Enter subject here
+      description: "الوصف: اضغط للتعديل..."
+      description_double_click: "الوصف: اضغط مرتين للتعديل..."
+      relation_description: "اضغط لإضافة وصف لهذه العلاقة"
+      selection: "يرجى الاختيار"
+      subject: "أدخل الموضوع هنا"
     project:
       autocompleter:
-        label: Project autocompletion
-      click_to_switch_to_project: 'Project: %{projectname}'
-      context: Project context
-      not_available: Project N/A
-      required_outside_context: 'Please choose a project to create the work package in to see all attributes. You can only select projects which have the type above activated.
-
-        '
+        label: "الإكمال التلقائي للمشاريع"
+      click_to_switch_to_project: "المشروع: %{projectname}"
+      context: "سياق المشروع"
+      not_available: "المشروع غير متاح"
+      required_outside_context: "يرجى اختيار مشروع لإنشاء حزمة العمل فيه لرؤية جميع السمات. يمكنك فقط اختيار المشاريع التي فُعّل فيها النوع أعلاه.\n"
     project_menu_details: تفاصيل
     projects:
       identifier_suggestion:
-        loading: Loading suggestion...
-        set_name_first: Please set the name first.
+        loading: "جارٍ تحميل الاقتراح..."
+        set_name_first: "يرجى تعيين الاسم أولًا."
     relation_buttons:
       abort: إلغاء
-      add_existing: Add existing
-      add_existing_child: أضِف طفلًا
-      add_existing_relation: Add existing relation
-      add_new_child: إنشاء طفل جديد
+      add_existing: "إضافة عنصر موجود"
+      add_existing_child: "إضافة عنصر فرعي موجود"
+      add_existing_relation: "إضافة علاقة قائمة"
+      add_new_child: "إنشاء عنصر فرعي جديد"
       add_new_relation: إنشاء علاقة جديدة
-      add_parent: إضافة والد موجود مسبقًا
-      add_predecessor: Add predecessor
-      add_successor: Add successor
-      change_parent: تغيير الوالد
-      create_new: Create new
-      group_by_relation_type: تصنيف حسب نوع العلاقة
+      add_parent: "إضافة حزمة أم موجودة"
+      add_predecessor: "إضافة حزمة سابقة"
+      add_successor: "إضافة حزمة لاحقة"
+      change_parent: "تغيير الحزمة الأم"
+      create_new: "إنشاء جديد"
+      group_by_relation_type: "تجميع حسب نوع العلاقة"
       group_by_wp_type: تجميع حسب نوع حزمة العمل
-      hierarchy_change_timed_out: The hierarchy could not be changed because the server did not respond. Please try again.
-      hierarchy_indent: Indent hierarchy
-      hierarchy_outdent: Outdent hierarchy
-      hierarchy_refresh_failed: The table could not be refreshed. Indenting and outdenting are unavailable until it has reloaded.
-      remove: حذف علاقة
-      remove_child: إزالة طفل
-      remove_parent: إزالة والد
-      save: إحفظ العلاقة
-      set_parent: Set parent
-      show_relations: Show relations
-      toggle_description: Toggle relation description
-      update_description: Set or update description of this relation
-      update_relation: Click to change the relation type
+      hierarchy_change_timed_out: "تعذر تغيير التسلسل الهرمي لأن الخادم لم يستجب. يرجى المحاولة مجددًا."
+      hierarchy_indent: "إزاحة التسلسل الهرمي للداخل"
+      hierarchy_outdent: "إخراج التسلسل الهرمي"
+      hierarchy_refresh_failed: "تعذر تحديث الجدول. الإزاحة للداخل والإخراج غير متاحتين حتى يُعاد تحميله."
+      remove: إزالة العلاقة
+      remove_child: "إزالة العنصر الفرعي"
+      remove_parent: "إزالة الحزمة الأم"
+      save: "حفظ العلاقة"
+      set_parent: "تعيين حزمة أم"
+      show_relations: "إظهار العلاقات"
+      toggle_description: "تبديل وصف العلاقة"
+      update_description: "تعيين أو تحديث وصف هذه العلاقة"
+      update_relation: "اضغط لتغيير نوع العلاقة"
     relation_labels:
-      blocked: محظور من قِبَل
-      blocks: المحظورون
-      child: Child
-      children: الأطفال
+      blocked: معيقة بواسطة
+      blocks: تعيق
+      child: "فرعية"
+      children: الفرعية
       duplicated: مكرر بواسطة
-      duplicates: التكرارات
-      follows: يتبع
+      duplicates: يُكرِّر
+      follows: يلي
       includes: يتضمن
-      parent: الجذر
+      parent: الأم
       partof: جزء من
       precedes: يسبق
-      relates: متعلق ب
+      relates: مرتبط بـ
       relation_type: نوع العلاقة
-      required: مطلوب من قبل
+      required: مطلوب بواسطة
       requires: يتطلّب
     relations:
-      empty: لا يوجد علاقات
-      remove: حذف علاقة
+      empty: لا توجد علاقات
+      remove: إزالة العلاقة
     relations_autocomplete:
-      parent_placeholder: Choose new parent or press escape to cancel.
-      placeholder: Type to search
+      parent_placeholder: "اختر أصلًا جديدًا أو اضغط مفتاح Esc للإلغاء."
+      placeholder: "اكتب للبحث"
     relations_hierarchy:
-      children_headline: الأطفال
-      hierarchy_headline: Hierarchy
-      parent_headline: الجذر
+      children_headline: الحزم الفرعية
+      hierarchy_headline: "التسلسل الهرمي"
+      parent_headline: الحزمة الأم
     repositories:
-      select_branch: اختر فرع
-      select_tag: حدد العلامة
+      select_branch: "اختيار فرع"
+      select_tag: "اختيار وسم"
     sharing:
-      selected_count: "%{count} selected"
+      selected_count: "%{count} محددًا"
       selection:
-        mixed: Mixed
-      share: شارك
+        mixed: "مختلط"
+      share: مشاركة
     sort:
-      activate_asc: activate to apply an ascending sort
-      activate_dsc: activate to apply a descending sort
-      activate_no: activate to remove the sort
-      sorted_asc: 'Ascending sort applied, '
-      sorted_dsc: 'Descending sort applied, '
-      sorted_no: 'No sort applied, '
-      sorting_disabled: sorting is disabled
+      activate_asc: "فعّل لتطبيق ترتيب تصاعدي"
+      activate_dsc: "فعّل لتطبيق ترتيب تنازلي"
+      activate_no: "فعّل لإزالة الترتيب"
+      sorted_asc: "طُبّق ترتيب تصاعدي، "
+      sorted_dsc: "طُبّق ترتيب تنازلي، "
+      sorted_no: "لم يُطبّق ترتيب، "
+      sorting_disabled: "الترتيب معطّل"
     sortable_lists:
       announcements:
-        batch_too_large: Cannot move %{count} items at once. Select no more than %{max}.
-        fallback_item_label: Item
-        fallback_list_name: another list
-        menu_scope_changed: The menu selection has changed. Reopen the menu before moving items.
-        move_failed_check_position: Move failed. Check the item's current position.
+        batch_too_large: "لا يمكن نقل %{count} عنصرًا دفعة واحدة. اختر %{max} كحد أقصى."
+        fallback_item_label: "عنصر"
+        fallback_list_name: "قائمة أخرى"
+        menu_scope_changed: "تغيّر تحديد القائمة. أعد فتح القائمة قبل نقل العناصر."
+        move_failed_check_position: "فشل النقل. تحقق من الموضع الحالي للعنصر."
         move_failed_check_positions_batch:
-          other: Move failed. Check the items' current positions.
-        move_failed_rolled_back: Move failed. %{label} returned to its previous position.
+          other: "فشل النقل. تحقق من المواضع الحالية للعناصر."
+        move_failed_rolled_back: "فشل النقل. عاد %{label} إلى موضعه السابق."
         move_failed_rolled_back_batch:
-          other: Move failed. %{count} items returned to their previous positions.
-        moved: "%{label} moved to position %{position} of %{total}"
+          other: "فشل النقل. عاد %{count} عنصرًا إلى مواضعها السابقة."
+          zero: "فشل النقل. عاد %{count} عنصر إلى مواضعها السابقة."
+          one: "فشل النقل. عاد عنصر واحد إلى موضعه السابق."
+          two: "فشل النقل. عاد عنصران إلى موضعيهما السابقين."
+          few: "فشل النقل. عادت %{count} عناصر إلى مواضعها السابقة."
+          many: "فشل النقل. عاد %{count} عنصر إلى مواضعها السابقة."
+        moved: "نُقل %{label} إلى الموضع %{position} من %{total}"
         moved_batch:
-          other: "%{count} items moved to positions %{first} through %{last} of %{total}"
+          other: "نُقل %{count} عنصرًا إلى المواضع %{first} حتى %{last} من %{total}"
+          zero: "نُقل %{count} عنصر إلى المواضع %{first} حتى %{last} من %{total}"
+          one: "نُقل عنصر واحد إلى المواضع %{first} حتى %{last} من %{total}"
+          two: "نُقل عنصران إلى المواضع %{first} حتى %{last} من %{total}"
+          few: "نُقلت %{count} عناصر إلى المواضع %{first} حتى %{last} من %{total}"
+          many: "نُقل %{count} عنصر إلى المواضع %{first} حتى %{last} من %{total}"
         moved_batch_to_list:
-          other: "%{count} items moved to %{list}, positions %{first} through %{last} of %{total}"
-        moved_to_list: "%{label} moved to %{list}, position %{position} of %{total}"
+          other: "نُقل %{count} عنصرًا إلى %{list}، المواضع %{first} حتى %{last} من %{total}"
+          zero: "نُقل %{count} عنصر إلى %{list}، المواضع %{first} حتى %{last} من %{total}"
+          one: "نُقل عنصر واحد إلى %{list}، المواضع %{first} حتى %{last} من %{total}"
+          two: "نُقل عنصران إلى %{list}، المواضع %{first} حتى %{last} من %{total}"
+          few: "نُقلت %{count} عناصر إلى %{list}، المواضع %{first} حتى %{last} من %{total}"
+          many: "نُقل %{count} عنصر إلى %{list}، المواضع %{first} حتى %{last} من %{total}"
+        moved_to_list: "نُقل %{label} إلى %{list}، الموضع %{position} من %{total}"
       selection:
-        cleared: Selection cleared.
-        not_selectable: Selection unchanged. This item takes no part in this list's ordering.
-        range_blocked: Selection unchanged. That range contains an item that takes no part in this list's ordering.
+        cleared: "أُلغي التحديد."
+        not_selectable: "لم يتغير التحديد. هذا العنصر لا يشارك في ترتيب هذه القائمة."
+        range_blocked: "لم يتغير التحديد. يحتوي ذلك النطاق عنصرًا لا يشارك في ترتيب هذه القائمة."
         range_restarted:
-          zero: Could not extend the range. %{count} items selected.
-          one: Could not extend the range. %{count} item selected.
-          two: Could not extend the range. %{count} items selected.
-          few: Could not extend the range. %{count} items selected.
-          many: Could not extend the range. %{count} items selected.
-          other: Could not extend the range. %{count} items selected.
-        range_unavailable: Selection unchanged. Expand this list to select that range.
+          zero: "تعذر توسيع النطاق. %{count} عنصر محدد."
+          one: "تعذر توسيع النطاق. %{count} عنصر محدد."
+          two: "تعذر توسيع النطاق. عنصران محددان."
+          few: "تعذر توسيع النطاق. %{count} عناصر محددة."
+          many: "تعذر توسيع النطاق. %{count} عنصر محدد."
+          other: "تعذر توسيع النطاق. %{count} عناصر محددة."
+        range_unavailable: "لم يتغير التحديد. وسّع هذه القائمة لتحديد ذلك النطاق."
         selected:
-          zero: "%{count} items selected."
-          one: "%{count} item selected."
-          two: "%{count} items selected."
-          few: "%{count} items selected."
-          many: "%{count} items selected."
-          other: "%{count} items selected."
+          zero: "%{count} عنصر محدد."
+          one: "%{count} عنصر محدد."
+          two: "عنصران محددان."
+          few: "%{count} عناصر محددة."
+          many: "%{count} عنصر محدد."
+          other: "%{count} عناصر محددة."
     spot:
       drop_modal:
-        close: Close modal
-        focus_grab: This is a focus anchor for modals. Press shift+tab to go back to the modal trigger element.
+        close: "إغلاق النافذة"
+        focus_grab: "هذه نقطة ارتكاز تركيز للنوافذ المنبثقة. اضغط shift+tab للعودة إلى عنصر فتح النافذة."
       filter_chip:
         remove: إزالة
     text_are_you_sure: هل أنت متأكد؟
-    text_are_you_sure_to_cancel: You have unsaved changes on this page. Are you sure you want to discard them?
-    text_data_lost: All entered data will be lost.
-    text_query_destroy_confirmation: Are you sure you want to delete the selected view?
+    text_are_you_sure_to_cancel: "لديك تغييرات غير محفوظة في هذه الصفحة. هل تريد تجاهلها؟"
+    text_data_lost: "ستُفقد جميع البيانات المدخلة."
+    text_query_destroy_confirmation: "هل تريد حذف العرض المحدد؟"
     text_user_wrote: "%{value} كتب:"
-    text_work_packages_destroy_confirmation: هل أنت متأكد من أنك تريد حذف العناصر المحددة؟
+    text_work_packages_destroy_confirmation: هل أنت متأكد من أنك تريد حذف حزم العمل المحددة؟
     time_entry:
-      title: وقت السجل
-      work_package_required: Requires selecting a work package first.
+      title: "تسجيل الوقت"
+      work_package_required: "يتطلب اختيار حزمة عمل أولًا."
     timer:
-      button_stop: Stop current timer
-      start_new_timer: Start new timer
-      timer_already_running: 'To start a new timer, you must first stop the current timer:'
-      timer_already_stopped: No active timer for this work package, have you stopped it in another window?
-      tracking_time: Tracking time
+      button_stop: "إيقاف المؤقت الحالي"
+      start_new_timer: "بدء مؤقت جديد"
+      timer_already_running: "لبدء مؤقت جديد، عليك أولًا إيقاف المؤقت الحالي:"
+      timer_already_stopped: "لا يوجد مؤقت نشط لحزمة العمل هذه؛ هل أوقفته في نافذة أخرى؟"
+      tracking_time: "تتبُّع الوقت"
     tl_toolbar:
       outlines: مستوى التسلسل الهرمي
-      zooms: تكبير المستوى
+      zooms: "مستوى التكبير"
     toolbar:
-      filter: فلترة
-      search_query_label: Search saved views
+      filter: تصفية
+      search_query_label: "البحث في العروض المحفوظة"
       settings:
         columns: الأعمدة
-        configure_view: Configure view
-        delete: احذف
-        display_hierarchy: Display hierarchy
+        configure_view: "تهيئة العرض"
+        delete: حذف
+        display_hierarchy: "إظهار التسلسل الهرمي"
         display_sums: عرض المجاميع
         export: تصدير
-        group_by: تصنيف حسب
-        hide_hierarchy: Hide hierarchy
+        group_by: "تجميع حسب"
+        hide_hierarchy: "إخفاء التسلسل الهرمي"
         hide_sums: إخفاء المجاميع
-        page_settings: Rename view
+        page_settings: "إعادة تسمية العرض"
         save: حفظ
-        save_as: احفظ بشكل
-        share_calendar: Subscribe to calendar
-        sort_by: التصنيف حسب
-        visibility_settings: Visibility settings
-      unselected_title: مجموعة العمل
+        save_as: "حفظ باسم"
+        share_calendar: "الاشتراك في التقويم"
+        sort_by: "ترتيب حسب"
+        visibility_settings: "إعدادات الظهور"
+      unselected_title: "حزمة العمل"
     two_factor_authentication:
-      label_two_factor_authentication: Two-factor authentication
+      label_two_factor_authentication: "المصادقة الثنائية"
     types:
       projects:
         action_menu:
           menu_label:
-            zero: Actions for %{count} selected projects
-            one: Project actions
-            two: Actions for %{count} selected projects
-            few: Actions for %{count} selected projects
-            many: Actions for %{count} selected projects
-            other: Actions for %{count} selected projects
+            zero: "إجراءات %{count} مشروع محدد"
+            one: "إجراءات المشروع"
+            two: "إجراءات المشروعين المحددين"
+            few: "إجراءات %{count} مشاريع محددة"
+            many: "إجراءات %{count} مشروع محدد"
+            other: "إجراءات %{count} مشاريع محددة"
         selection:
-          cleared: Selection cleared.
-          not_selectable: Selection unchanged. This project cannot be selected.
-          range_blocked: Selection unchanged. That range contains a project that cannot be selected.
+          cleared: "أُلغي التحديد."
+          not_selectable: "لم يتغير التحديد. لا يمكن تحديد هذا المشروع."
+          range_blocked: "لم يتغير التحديد. يحتوي ذلك النطاق مشروعًا لا يمكن تحديده."
           range_restarted:
-            zero: Could not extend the range. %{count} projects selected.
-            one: Could not extend the range. %{count} project selected.
-            two: Could not extend the range. %{count} projects selected.
-            few: Could not extend the range. %{count} projects selected.
-            many: Could not extend the range. %{count} projects selected.
-            other: Could not extend the range. %{count} projects selected.
-          range_unavailable: Selection unchanged. Expand this list to select that range.
+            zero: "تعذر توسيع النطاق. %{count} مشروع محدد."
+            one: "تعذر توسيع النطاق. %{count} مشروع محدد."
+            two: "تعذر توسيع النطاق. مشروعان محددان."
+            few: "تعذر توسيع النطاق. %{count} مشاريع محددة."
+            many: "تعذر توسيع النطاق. %{count} مشروع محدد."
+            other: "تعذر توسيع النطاق. %{count} مشاريع محددة."
+          range_unavailable: "لم يتغير التحديد. وسّع هذه القائمة لتحديد ذلك النطاق."
           selected:
-            zero: "%{count} projects selected."
-            one: "%{count} project selected."
-            two: "%{count} projects selected."
-            few: "%{count} projects selected."
-            many: "%{count} projects selected."
-            other: "%{count} projects selected."
+            zero: "%{count} مشروع محدد."
+            one: "%{count} مشروع محدد."
+            two: "مشروعان محددان."
+            few: "%{count} مشاريع محددة."
+            many: "%{count} مشروع محدد."
+            other: "%{count} مشاريع محددة."
     units:
       child_work_packages:
-        zero: "%{count} work package children"
-        one: "%{count} child work package"
-        two: "%{count} work package children"
-        few: "%{count} work package children"
-        many: "%{count} work package children"
-        other: "%{count} work package children"
+        zero: "%{count} حزمة عمل فرعية"
+        one: "%{count} حزمة عمل فرعية"
+        two: "حزمتا عمل فرعيتان"
+        few: "%{count} حزم عمل فرعية"
+        many: "%{count} حزمة عمل فرعية"
+        other: "%{count} حزم عمل فرعية"
       day:
-        one: "%{count} day"
+        one: "%{count} يوم"
         other: "%{count} يوم"
-        zero: 0 days
+        zero: "%{count} أيام"
+        two: "يومان"
+        few: "%{count} أيام"
+        many: "%{count} يوم"
       hour:
-        one: "%{count} h"
-        other: "%{count} h"
-        zero: 0 h
-      hour_string: "%{hours} h"
+        one: "%{count} س"
+        other: "%{count} س"
+        zero: "%{count} س"
+        two: "%{count} س"
+        few: "%{count} س"
+        many: "%{count} س"
+      hour_string: "%{hours} س"
       word:
-        zero: "%{count} words"
-        one: "%{count} word"
-        two: "%{count} words"
-        few: "%{count} words"
-        many: "%{count} words"
-        other: "%{count} words"
+        zero: "%{count} كلمة"
+        one: "%{count} كلمة"
+        two: "كلمتان"
+        few: "%{count} كلمات"
+        many: "%{count} كلمة"
+        other: "%{count} كلمات"
       workPackage:
-        zero: work packages
-        one: work package
-        two: work packages
-        few: work packages
-        many: work packages
-        other: work packages
+        zero: "حزمة عمل"
+        one: "حزمة عمل"
+        two: "حزمتا عمل"
+        few: "حزم عمل"
+        many: "حزمة عمل"
+        other: "حزم عمل"
     upsell:
-      ee_only: Enterprise edition add-on
+      ee_only: "إضافة للنسخة المؤسسية"
     views:
-      card: Cards
-      list: Table
-      timeline: Gantt
+      card: "بطاقات"
+      list: "جدول"
+      timeline: "غانت"
     watchers:
-      label_add: إضافة مراقب
+      label_add: إضافة متابع
       label_discard: تجاهل التحديد
-      label_error_loading: حدث خطأ خلال تحميل المشاهدين
-      label_loading: تحميل مشاهدين...
-      label_search_watchers: البحث عن مشاهدين
-      typeahead_placeholder: Search for possible watchers
+      label_error_loading: "حدث خطأ أثناء تحميل المتابعين"
+      label_loading: "جارٍ تحميل المتابعين..."
+      label_search_watchers: "البحث عن متابعين"
+      typeahead_placeholder: "ابحث عن متابعين محتملين"
     wiki_formatting:
-      code: الرمز المُتّضَمَّن
+      code: "شيفرة مضمّنة"
       deleted: محذوف
       heading1: العنوان 1
       heading2: العنوان 2
@@ -1004,118 +1007,118 @@ ar:
       ordered_list: قائمة مرتبة
       preformatted_text: نص مُنسّقٌ مسبقًا
       quote: اقتباس
-      strong: قوي
+      strong: عريض
       underline: تسطير
       unordered_list: قائمة غير مرتبة
-      unquote: انتهى الاقتباس
-      wiki_link: قُم بوصله إلى صفحة Wiki
+      unquote: "إزالة الاقتباس"
+      wiki_link: "رابط إلى صفحة ويكي"
     work_packages:
       baseline:
-        addition_label: Added to view within the comparison time period
-        column_incompatible: This column does not show changes in Baseline mode.
-        modification_label: Modified within the comparison time period
-        removal_label: Removed from view within the comparison time period
+        addition_label: "أُضيف إلى العرض خلال فترة المقارنة"
+        column_incompatible: "هذا العمود لا يعرض التغييرات في وضع المقارنة المرجعية."
+        modification_label: "عُدّل خلال فترة المقارنة"
+        removal_label: "أُزيل من العرض خلال فترة المقارنة"
       bulk_actions:
-        delete: Bulk delete
-        duplicate: Bulk duplicate
-        edit: Bulk edit
-        move: Bulk change of project
+        delete: "حذف جماعي"
+        duplicate: "تكرار جماعي"
+        edit: "تعديل جماعي"
+        move: "تغيير المشروع جماعيًا"
       button_clear: إزالة
-      button_edit_subject: Edit subject
-      comment_added: التعليق أضيف بنجاح.
-      comment_send_failed: حدث خطأ ما. لاتستطيع تأكيد التعليق.
-      comment_updated: التعليق عدل بنجاح.
-      confirm_edit_cancel: هل أنت متأكد من الغاء تعديل هذه الحزمة؟
+      button_edit_subject: "تعديل الموضوع"
+      comment_added: "أُضيف التعليق بنجاح."
+      comment_send_failed: "حدث خطأ ما. تعذر إرسال التعليق."
+      comment_updated: "عُدّل التعليق بنجاح."
+      confirm_edit_cancel: "هل أنت متأكد من إلغاء تعديل حزمة العمل هذه؟"
       create:
         button: إنشاء
-        header: "%{type} جديد"
+        header: "إضافة %{type}"
         header_no_type: حزمة عمل جديدة (النوع لم يحدد بعد)
-        header_with_parent: "%{type} جديد (طفل %{parent_type} #%{id})"
-        title: مجموعة عمل جديدة
+        header_with_parent: "إضافة %{type} (فرعية لـ %{parent_type} #%{id})"
+        title: "حزمة عمل جديدة"
       default_queries:
-        all_open: كل المفتوح
-        assigned_to_me: مخصص لي
-        created_by_me: Created by me
-        in_progress: In progress
-        latest_activity: Latest activity
-        manually_sorted: New manually sorted query
-        overdue: Overdue
-        recently_created: Recently created
-        shared_with_me: Shared with me
-        shared_with_users: مشترك مع المستخدمين
+        all_open: "جميع المفتوحة"
+        assigned_to_me: "مسندة إليّ"
+        created_by_me: "أنشأتها"
+        in_progress: "قيد التنفيذ"
+        latest_activity: "آخر نشاط"
+        manually_sorted: "عرض مرتب يدويًا"
+        overdue: "متأخرة"
+        recently_created: "أنشئت مؤخرًا"
+        shared_with_me: "مشارَك معي"
+        shared_with_users: "مشارَك مع المستخدمين"
         summary: مُلخّص
-        to_do: To-do
-      description_enter_text: ادخل نصا
-      description_filter: فلترة
+        to_do: "للتنفيذ"
+      description_enter_text: "أدخل نصًا"
+      description_filter: تصفية
       description_options_hide: إخفاء الخيارات
       description_options_show: إظهار الخيارات
       duplicate:
-        title: Duplicate work package
-      edit_attribute: "%{attribute}_ عدل"
+        title: "تكرار حزمة العمل"
+      edit_attribute: "%{attribute} - تعديل"
       faulty_query:
-        description: Your view is erroneous and could not be processed.
-        title: Work packages could not be loaded.
+        description: "عرضك به خطأ وتعذرت معالجته."
+        title: "تعذر تحميل حزم العمل."
       filters:
-        baseline_incompatible: This filter attribute is not taken into consideration in Baseline mode.
-        baseline_warning: Baseline mode is on but some of your active filters are not included in the comparison.
-        title: تصفية مجموعات العمل
+        baseline_incompatible: "سمة التصفية هذه لا تُؤخذ في الحسبان في وضع المقارنة المرجعية."
+        baseline_warning: "وضع المقارنة المرجعية مفعّل لكن بعض عوامل التصفية النشطة غير مشمولة في المقارنة."
+        title: "تصفية حزم العمل"
       hierarchy:
-        children_collapsed: Hierarchy level %{level}, collapsed. Click to show the filtered children
-        children_expanded: Hierarchy level %{level}, expanded. Click to collapse the filtered children
-        hide: Hide hierarchy mode
-        leaf: Work package leaf at level %{level}.
-        show: Show hierarchy mode
-        toggle_button: Click to toggle hierarchy mode.
+        children_collapsed: "مستوى التسلسل الهرمي %{level}، مطوي. اضغط لإظهار العناصر الفرعية المصفّاة"
+        children_expanded: "مستوى التسلسل الهرمي %{level}، موسّع. اضغط لطي العناصر الفرعية المصفّاة"
+        hide: "إخفاء وضع التسلسل الهرمي"
+        leaf: "عنصر طرفي في المستوى %{level}."
+        show: "إظهار وضع التسلسل الهرمي"
+        toggle_button: "اضغط لتبديل وضع التسلسل الهرمي."
       inline_create:
-        title: اضغط هنا لإضافة مجموعة عمل جديدة للقائمة
+        title: "اضغط هنا لإضافة حزمة عمل جديدة للقائمة"
       jump_marks:
-        content: Jump to content
-        label_content: Click here to skip over the menu and go to the content
-        label_pagination: اضغط هنا لتخطي جدول كتب العمل والانتقال للحدود الفاصلة
-        pagination: الانتقال السريع إلى تقسيم الجدول
-      key_value: "%{key}:%{value}"
-      label_collapse_expand_groups: Collapse or expand groups
-      label_column_multiselect: 'نطاق قائمة منسدلة مشتركة: اختر بمفاتيح الأسهم، وأكّد الاختيار بالضغط على مفتاح الإدخال، واحذف بمفتاح التحرك للخلف'
+        content: "الانتقال إلى المحتوى"
+        label_content: "اضغط هنا لتخطي القائمة والانتقال إلى المحتوى"
+        label_pagination: "اضغط هنا لتخطي جدول حزم العمل والانتقال إلى ترقيم الصفحات"
+        pagination: "الانتقال إلى ترقيم صفحات الجدول"
+      key_value: "%{key}: %{value}"
+      label_collapse_expand_groups: "طي المجموعات أو توسيعها"
+      label_column_multiselect: 'حقل قائمة منسدلة مدمج: اختر بمفاتيح الأسهم، وأكّد بالضغط على Enter، واحذف بالضغط على Backspace'
       label_disable_multi_select: تعطيل الاختيار المتعدد
       label_enable_multi_select: السماح بالاختيار المتعدد
       label_filter_add: إضافة عامل تصفية
-      label_filter_by_text: Filter by text
+      label_filter_by_text: "تصفية بالنص"
       label_options: خيارات
-      limited_results: Only %{count} work packages can be shown in manual sorting mode. Please reduce the results by filtering, or switch to automatic sorting.
-      message_error_during_bulk_delete: حدث خطأ ما أثناء محاولة حذف مجموعات العمل.
-      message_successful_bulk_delete: تم حذف مجموعات العمل بنجاح.
-      message_successful_show_in_fullscreen: اضغط هنا لفتح مجموعة العمل هذه بعرض كامل الشاشة.
-      message_view_spent_time: أظهر الوقت المنقضي في رزمة العمل هذه
-      message_work_package_read_only: Work package is locked in this status. No attribute other than status can be altered.
-      message_work_package_status_blocked: Work package status is not writable due to closed status and closed version being assigned.
+      limited_results: "لا يمكن عرض أكثر من %{count} من حزم العمل في وضع الترتيب اليدوي. يرجى تقليل النتائج بالتصفية أو التحويل إلى الترتيب التلقائي."
+      message_error_during_bulk_delete: "حدث خطأ ما أثناء محاولة حذف حزم العمل."
+      message_successful_bulk_delete: "تم حذف حزم العمل بنجاح."
+      message_successful_show_in_fullscreen: "اضغط هنا لفتح حزمة العمل هذه بعرض كامل الشاشة."
+      message_view_spent_time: "عرض الوقت المستغرق لحزمة العمل هذه"
+      message_work_package_read_only: "حزمة العمل مقفلة في هذه الحالة. لا يمكن تغيير أي سمة غير الحالة."
+      message_work_package_status_blocked: "حالة حزمة العمل لا يمكن تعديلها لأن حزمة العمل في حالة مغلقة ومسندة إلى إصدار مغلق."
       no_results:
-        description: إما أنه لا يوجد ما تم إنشاؤه أو أن جميع مجموعات العمل قد تمت فلترتها.
-        title: لا يوجد مجموعات عمل لعرضها.
-      placeholder_filter_by_text: Subject, description, comments, ...
+        description: "إما أنه لم يُنشأ شيء بعد، أو أن التصفية استبعدت جميع حزم العمل."
+        title: "لا توجد حزم عمل لعرضها."
+      placeholder_filter_by_text: "الموضوع، الوصف، التعليقات، ..."
       placeholders:
-        date: Select date
+        date: "اختر التاريخ"
         default: "-"
       progress:
-        title: Work estimates and progress
+        title: "تقديرات العمل والتقدم"
       properties:
-        assignee: المُسند إليه
+        assignee: المكلّف
         author: المؤلف
         category: الفئة
-        createdAt: تم الإنشاء في
+        createdAt: تاريخ الإنشاء
         date: التاريخ
         description: الوصف
-        dueDate: Finish date
+        dueDate: "تاريخ الانتهاء"
         duration: المدّة
-        percentComplete: "% Complete"
-        percentCompleteAlternative: Progress
+        percentComplete: "نسبة الإنجاز %"
+        percentCompleteAlternative: "التقدم"
         percentageDone: النسبة المئوية المُنجزة
         priority: الأولوية
         projectName: مشروع
-        remainingTime: Remaining work
-        remainingWork: Remaining work
+        remainingTime: "العمل المتبقي"
+        remainingWork: "العمل المتبقي"
         remainingWorkAlternative: الساعات المتبقية
         responsible: مسؤول
-        spentTime: الوقت المستهلك
+        spentTime: "الوقت المستغرق"
         startDate: تاريخ البدء
         status: الحالة
         subject: الموضوع
@@ -1125,122 +1128,120 @@ ar:
         updatedAt: تم التحديث بتاريخ
         version: الإصدار
         versionName: الإصدار
-        work: Work
-        workAlternative: الوقت المُقّدَّر
+        work: "العمل"
+        workAlternative: "الوقت المقدّر"
       property_groups:
         details: تفاصيل
         estimatesAndTime: التقديرات والوقت
-        other: اخرى
-        people: الناس
+        other: "أخرى"
+        people: الأشخاص
       query:
-        add_columns: Add columns
-        click_to_edit_query_name: Click to edit title of this view.
+        add_columns: "إضافة أعمدة"
+        click_to_edit_query_name: "اضغط لتعديل عنوان هذا العرض."
         column_names: الأعمدة
-        confirm_edit_cancel: Are you sure you want to cancel editing the name of this view? Title will be set back to previous value.
-        display_sums: عرض المبالغ
+        confirm_edit_cancel: "هل تريد إلغاء تعديل اسم هذا العرض؟ سيُعاد العنوان إلى قيمته السابقة."
+        display_sums: "عرض المجاميع"
         errors:
-          duplicate_query_title: Name of this view already exists. Change anyway?
-          not_found: There is no such view
-          unretrievable_query: Unable to retrieve view from URL
+          duplicate_query_title: "اسم هذا العرض موجود مسبقًا. أتريد التغيير رغم ذلك؟"
+          not_found: "لا يوجد عرض بهذا الاسم"
+          unretrievable_query: "تعذر استرجاع العرض من الرابط"
         filters: عوامل التصفية
-        group_by: نتائج المجموعة حسب
-        group_by_column: Group by %{column}
-        group_by_disabled_by_hierarchy: Group by is disabled due to the hierarchy mode being active.
-        hierarchy_disabled_by_group_by: Hierarchy mode is disabled due to results being grouped by %{column}.
-        move_column_left: انقل العمود لليسار
-        move_column_right: انقل العمود لليمين
-        public_text: 'Publish this view, allowing other users to access your view. Users with the ''Manage public views'' permission can modify or remove public query. This does not affect the visibility of work package results in that view and depending on their permissions, users may see different results.
-
-          '
-        remove_column: Remove column
-        rename_query_placeholder: Name of this view
+        group_by: "تجميع النتائج حسب"
+        group_by_column: "تجميع حسب %{column}"
+        group_by_disabled_by_hierarchy: "التجميع معطّل لأن وضع التسلسل الهرمي نشط."
+        hierarchy_disabled_by_group_by: "وضع التسلسل الهرمي معطّل لأن النتائج مجمعة حسب %{column}."
+        move_column_left: "نقل العمود يسارًا"
+        move_column_right: "نقل العمود يمينًا"
+        public_text: "انشر هذا العرض ليتمكن المستخدمون الآخرون من الوصول إليه. ويمكن للمستخدمين الحاصلين على صلاحية 'إدارة العروض العامة' تعديل الاستعلام العام أو إزالته. لا يؤثر هذا في ظهور نتائج حزم العمل في ذلك العرض، وقد يرى المستخدمون نتائج مختلفة حسب صلاحياتهم.\n"
+        remove_column: "إزالة العمود"
+        rename_query_placeholder: "اسم هذا العرض"
         sort_ascending: ترتيب تصاعدي
         sort_descending: ترتيب تنازلي
-        star_text: Mark this view as favorite and add to the saved views sidebar on the left.
-        text_no_results: No matching views were found.
+        star_text: "حدد هذا العرض كمفضل وأضفه إلى الشريط الجانبي للعروض المحفوظة."
+        text_no_results: "لم يُعثر على عروض مطابقة."
       reminders:
-        button_label: Set reminder
+        button_label: "ضبط تذكير"
         presets:
-          custom: At a particular date/time
-          month: In a month
-          three_days: In 3 days
-          tomorrow: Tomorrow
-          week: In a week
-        subtitle: You will receive a notification for this work package at the chosen time.
+          custom: "في تاريخ/وقت محدد"
+          month: "بعد شهر"
+          three_days: "بعد 3 أيام"
+          tomorrow: "غدًا"
+          week: "بعد أسبوع"
+        subtitle: "سيصلك إشعار لحزمة العمل هذه في الوقت المختار."
         title:
-          edit: Edit reminder
-          new: Set a reminder
+          edit: "تعديل التذكير"
+          new: "ضبط تذكير"
       scheduling:
-        is_parent: The dates of this work package are automatically deduced from its children. Activate 'Manual scheduling' to set the dates.
-        is_switched_from_manual_to_automatic: The dates of this work package may need to be recalculated after switching from manual to automatic scheduling due to relationships with other work packages.
+        is_parent: "تُشتق تواريخ حزمة العمل هذه تلقائيًا من عناصرها الفرعية. فعّل 'الجدولة اليدوية' لتعيين التواريخ."
+        is_switched_from_manual_to_automatic: "قد تحتاج تواريخ حزمة العمل هذه إلى إعادة احتساب بعد التحويل من الجدولة اليدوية إلى التلقائية بسبب العلاقات مع حزم عمل أخرى."
       selection:
         all_selected:
-          zero: All %{count} work packages on this page selected.
-          one: All %{count} work package on this page selected.
-          two: All %{count} work packages on this page selected.
-          few: All %{count} work packages on this page selected.
-          many: All %{count} work packages on this page selected.
-          other: All %{count} work packages on this page selected.
-        cleared: Selection cleared.
+          zero: "حددت جميع حزم العمل (%{count}) في هذه الصفحة."
+          one: "حددت جميع حزم العمل (%{count}) في هذه الصفحة."
+          two: "حددت كلتا حزمتي العمل في هذه الصفحة."
+          few: "حددت جميع حزم العمل الـ%{count} في هذه الصفحة."
+          many: "حددت جميع حزم العمل الـ%{count} في هذه الصفحة."
+          other: "حددت جميع حزم العمل الـ%{count} في هذه الصفحة."
+        cleared: "أُلغي التحديد."
         selected:
-          zero: "%{count} work packages selected."
-          one: "%{count} work package selected."
-          two: "%{count} work packages selected."
-          few: "%{count} work packages selected."
-          many: "%{count} work packages selected."
-          other: "%{count} work packages selected."
+          zero: "%{count} حزمة عمل محددة."
+          one: "%{count} حزمة عمل محددة."
+          two: "حزمتا عمل محددتان."
+          few: "%{count} حزم عمل محددة."
+          many: "%{count} حزمة عمل محددة."
+          other: "%{count} حزم عمل محددة."
       sharing:
         show_all_users: إظهار كل المستخدمين الذين تم مشاركة حزمة العمل معهم
-        title: Share work package
+        title: "مشاركة حزمة العمل"
       table:
-        configure_button: Configure work package table
-        grid_actions_header: Actions
-        grid_baseline_header: Comparison status
-        relations_button: Relations in %{column} for %{work_package}
-        sort_criterion_ascending: "%{column} ascending"
-        sort_criterion_descending: "%{column} descending"
-        sorted_by: Sorted by %{criteria}.
-        sorted_manually: Sorted manually.
+        configure_button: "تهيئة جدول حزم العمل"
+        grid_actions_header: "إجراءات"
+        grid_baseline_header: "حالة المقارنة"
+        relations_button: "العلاقات في %{column} لـ %{work_package}"
+        sort_criterion_ascending: "%{column} تصاعديًا"
+        sort_criterion_descending: "%{column} تنازليًا"
+        sorted_by: "مرتبة حسب %{criteria}."
+        sorted_manually: "مرتبة يدويًا."
       table_configuration:
-        button: Configure this work package table
-        choose_display_mode: Display work packages as
-        columns_help_text: Use the input field above to add columns to your table view. You can drag and drop the columns to reorder them.
+        button: "تهيئة جدول حزم العمل هذا"
+        choose_display_mode: "عرض حزم العمل كـ"
+        columns_help_text: "استخدم حقل الإدخال أعلاه لإضافة أعمدة إلى عرض الجدول. ويمكنك سحب الأعمدة وإفلاتها لإعادة ترتيبها."
         default: الافتراضي
-        default_mode: Flat list
-        display_settings: Display settings
-        display_sums_hint: Display sums of all summable attributes in a row below the table results.
-        hierarchy_hint: All filtered table results will be augmented with their ancestors. Hierarchies can be expanded and collapsed.
-        hierarchy_mode: Hierarchy
-        highlighting: Highlighting
+        default_mode: "قائمة مسطحة"
+        display_settings: "إعدادات العرض"
+        display_sums_hint: "عرض مجاميع جميع السمات القابلة للجمع في صف أسفل نتائج الجدول."
+        hierarchy_hint: "ستُستكمل جميع نتائج الجدول المصفّاة بأصولها. ويمكن توسيع التسلسلات الهرمية وطيها."
+        hierarchy_mode: "التسلسل الهرمي"
+        highlighting: "التمييز"
         highlighting_mode:
-          description: Highlight with color
-          entire_row_by: Entire row by
-          inline: Highlighted attribute(s)
-          inline_all: All attributes
-          none: No highlighting
+          description: "التمييز باللون"
+          entire_row_by: "الصف كاملًا حسب"
+          inline: "السمة (السمات) المميزة"
+          inline_all: "كل السمات"
+          none: "بدون تمييز"
           priority: الأولوية
           status: الحالة
           type: النّوع
-        modal_title: Work package table configuration
+        modal_title: "تهيئة جدول حزم العمل"
         relation_filters:
-          filter_work_packages_by_relation_type: Filter work packages by relation type
-        show_timeline_hint: Show an interactive gantt chart on the right side of the table. You can change its width by dragging the divider between table and gantt chart.
+          filter_work_packages_by_relation_type: "تصفية حزم العمل حسب نوع العلاقة"
+        show_timeline_hint: "إظهار مخطط غانت تفاعلي على جانب الجدول. ويمكنك تغيير عرضه بسحب الفاصل بين الجدول ومخطط غانت."
         sorting_mode:
-          automatic: Automatic
-          description: 'Chose the mode to sort your Work packages:'
-          manually: Manually
-          warning: You will lose your previous sorting when activating the automatic sorting mode.
+          automatic: "تلقائي"
+          description: "اختر وضع ترتيب حزم العمل:"
+          manually: "يدوي"
+          warning: "ستفقد ترتيبك السابق عند تفعيل وضع الترتيب التلقائي."
       tabs:
         activity: النشاط
-        files: الملفّات
+        files: الملفات
         overview: نظرة عامة
-        project_attributes: Project attributes
-        relations: صِلات
-        watchers: المشاهدون
+        project_attributes: "سمات المشروع"
+        relations: العلاقات
+        watchers: المتابعون
       time_relative:
         days: أيام
         months: أشهر
         weeks: أسابيع
     zen_mode:
-      button_activate: Activate zen mode
-      button_deactivate: Deactivate zen mode
+      button_activate: "تفعيل وضع التركيز"
+      button_deactivate: "تعطيل وضع التركيز"

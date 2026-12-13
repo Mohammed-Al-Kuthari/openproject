@@ -34,11 +34,13 @@ $content-padding: 10px
 
 @mixin calc-indentation-name($indentation)
   // This does not work for big font-sizes
-  padding-left: calc(#{$indentation} * #{$project-table--child-indentation} + #{$project-table--start-indentation} - #{$project-table--icon-distance})
+  // Logical property: indents from the text-start side in both LTR and RTL.
+  padding-inline-start: calc(#{$indentation} * #{$project-table--child-indentation} + #{$project-table--start-indentation} - #{$project-table--icon-distance})
 
 @mixin calc-indentation-description($indentation)
   // This does not work for big font-sizes
-  padding-left: calc(#{$indentation} * #{$project-table--child-indentation} + #{$project-table--start-indentation} + #{$project-table--description-indention})
+  // Logical property: indents from the text-start side in both LTR and RTL.
+  padding-inline-start: calc(#{$indentation} * #{$project-table--child-indentation} + #{$project-table--start-indentation} + #{$project-table--description-indention})
 
 .projects-table--hierarchy-icon
   display: none
@@ -105,6 +107,6 @@ $content-padding: 10px
 #type_project_ids
   ul
     margin: 0
-    padding-left: 1em
+    padding-inline-start: 1em
   li
     list-style-type: none

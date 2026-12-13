@@ -3,53 +3,53 @@ ar:
   activerecord:
     models:
       boards/grid:
-        zero: Boards
-        one: Board
-        two: Boards
-        few: Boards
-        many: Boards
-        other: Boards
+        zero: "اللوحات"
+        one: "لوحة"
+        two: "لوحتان"
+        few: "اللوحات"
+        many: "لوحة"
+        other: "لوحة"
   boards:
     board_type_attributes:
-      assignee: المُسند إليه
-      basic: Basic
-      status: Kanban
+      assignee: "المكلّف"
+      basic: "أساسية"
+      status: "كانبان"
       subproject: مشروع فرعي
-      subtasks: الاصل والفرع
+      subtasks: "الأم والفرعية"
       version: الإصدار
     board_type_descriptions:
-      assignee: 'لوحة بأعمدة تلقائية بناءً على المستخدمين المعينين. وتعتبر لوحة مثالية لتوزيع حزم العمل.
+      assignee: 'لوحة بأعمدة تلقائية بناءً على المستخدمين المكلفين. وتعتبر لوحة مثالية لتوزيع حزم العمل.
 
         '
-      basic: 'ابدأ من الصفر بلوحة فارغة. قم بإضافة البطاقات والأعمدة إلى هذه اللوحة يدويًا.
+      basic: 'ابدأ من الصفر بلوحة فارغة. أضف البطاقات والأعمدة إلى هذه اللوحة يدويًا.
 
         '
-      status: 'لوحة أساسية بنمط كانبان مع أعمدة للحالة مثل: المهام، قيد التنفيذ، تم الإنجاز.
+      status: 'لوحة أساسية بنمط كانبان مع أعمدة للحالة مثل: للتنفيذ، قيد التنفيذ، منجز.
 
         '
       subproject: 'لوحة بأعمدة تلقائية للمشاريع الفرعية. يؤدي سحب حزم العمل إلى قوائم أخرى إلى تحديث المشروع (أو المشروع الفرعي) وفقًا لذلك.
 
         '
-      subtasks: 'لوحة بأعمدة تلقائية للعناصر الفرعية. يؤدي سحب حزم العمل إلى قوائم أخرى إلى تحديث العنصر الرئيسي وفقًا لذلك.
+      subtasks: 'لوحة بأعمدة تلقائية للعناصر الفرعية. يؤدي سحب حزم العمل إلى قوائم أخرى إلى تحديث الحزمة الأم وفقًا لذلك.
 
         '
-      version: 'لوحة بأعمدة تلقائية بناءً على الإصدار. و هي مثالية لتخطيط تطوير المنتجات.
+      version: 'لوحة بأعمدة تلقائية بناءً على سمة الإصدار. وهي مثالية لتخطيط تطوير المنتجات.
 
         '
     board_types:
-      action: Action board (%{attribute})
-      free: Basic
+      action: "لوحة إجراءات (%{attribute})"
+      free: "أساسية"
     label_board: لوحة
     label_board_type: نوع اللوحة
     label_boards: اللوحات
-    label_create_new_board: Create new board
+    label_create_new_board: "إنشاء لوحة جديدة"
   ee:
     upsell:
       board_view:
-        description: هل ترغب في أتمتة سير العمل الخاص بك باستخدام اللوحات؟ اللوحات المتقدمة هي إضافة خاصة بالمؤسسات. يرجى الترقية إلى خطة مدفوعة.
+        description: "هل تريد أتمتة مسار العمل لديك باستخدام اللوحات؟ اللوحات المتقدمة إضافة مؤسسية. يرجى الترقية إلى خطة مدفوعة."
   permission_manage_board_views: إدارة اللوحات
-  permission_show_board_views: شاهد لوحات المهمات
+  permission_show_board_views: "عرض اللوحات"
   plugin_openproject_boards:
-    description: Provides board views.
-    name: OpenProject Boards
-  project_module_board_view: لوحات
+    description: "يوفر طرق عرض اللوحات."
+    name: "OpenProject Boards"
+  project_module_board_view: اللوحات

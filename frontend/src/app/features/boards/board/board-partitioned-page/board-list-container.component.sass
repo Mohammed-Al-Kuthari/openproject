@@ -17,7 +17,7 @@ $board-list-top-offset: 18px
 .boards-list-item-handle
   position: absolute
   font-size: 14px
-  left: 0
+  inset-inline-start: 0
   top: $board-list-top-offset
   z-index: 100
   opacity: 0
@@ -58,7 +58,7 @@ $board-list-top-offset: 18px
   position: relative
 
   &:first-of-type
-    margin-left: 5px
+    margin-inline-start: 5px
 
   &.cdk-drag-placeholder
     @include modifying--placeholder
@@ -69,4 +69,4 @@ $board-list-top-offset: 18px
 
 .boards-list--enterprise-banner
   display: block
-  margin-left: $spot-spacing-1
+  margin-inline-start: $spot-spacing-1

@@ -198,4 +198,42 @@ RSpec.describe ProjectCustomFieldSection do
       expect(described_class.grouped_in_order(ProjectCustomField.none)).to eq([])
     end
   end
+
+  describe "#localized_name" do
+    it "returns the stored name for a non-built-in section" do
+      section = build(:project_custom_field_section, name: "My section", built_in: false)
+      expect(section.localized_name).to eq("My section")
+    end
+
+    it "returns the localized default label for a built-in (seeder-created) section" do
+      section = build(:project_custom_field_section, name: "Project attributes", built_in: true)
+      expect(section.localized_name).to eq(I18n.t("admin.settings.project_custom_field_sections.label_default_section"))
+    end
+
+    it "follows the current UI locale" do
+      section = build(:project_custom_field_section, name: "Project attributes", built_in: true)
+      I18n.with_locale(:de) do
+        expect(section.localized_name)
+          .to eq(I18n.t("admin.settings.project_custom_field_sections.label_default_section", locale: :de))
+      end
+    end
+
+    it "clears built_in on rename, preserving the user-authored name" do
+      section = create(:project_custom_field_section, name: "Project attributes", built_in: true)
+      section.update!(name: "Renamed section")
+      expect(section.reload.built_in).to be(false)
+      expect(section.localized_name).to eq("Renamed section")
+    end
+
+    it "keeps built_in on create (the seeder marks its default section)" do
+      section = create(:project_custom_field_section, name: "Project attributes", built_in: true)
+      expect(section.reload.built_in).to be(true)
+    end
+
+    it "keeps built_in when an unrelated attribute changes" do
+      section = create(:project_custom_field_section, name: "Project attributes", built_in: true)
+      section.update!(overview: CustomFieldSection::OVERVIEW__MAIN_AREA_KEY)
+      expect(section.reload.built_in).to be(true)
+    end
+  end
 end

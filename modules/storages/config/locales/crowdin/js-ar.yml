@@ -2,110 +2,84 @@
 ar:
   js:
     storages:
-      authentication_error: Authentication with %{storageType} failed
-      choose_location: Choose location
-      drop_files: Drop files here to upload them to %{name}.
-      drop_or_click_files: Drop files here or click to upload them to %{name}.
+      authentication_error: "فشلت المصادقة مع %{storageType}"
+      choose_location: "اختيار موقع"
+      drop_files: "أفلت الملفات هنا لرفعها إلى %{name}."
+      drop_or_click_files: "أفلت الملفات هنا أو اضغط لرفعها إلى %{name}."
       file_links:
-        already_linked_directory: This directory is already linked to this work package.
-        already_linked_file: This file is already linked to this work package.
-        download: Download %{fileName}
-        empty: 'Currently there are no linked files to this work package. Start linking files with the action below or from within %{storageType}.
-
-          '
-        link_uploaded_file_error: 'An error occurred linking the recently uploaded file ''%{fileName}'' to the work package %{workPackageId}.
-
-          '
-        open: Open file on storage
-        open_location: Open file in location
-        remove: Remove file link
-        remove_confirmation: 'Are you sure you want to unlink the file from this work package? Unlinking does not affect the original file and only removes the connection to this work package.
-
-          '
-        remove_short: Remove link
-        select: Select files
-        select_all: اختر الجميع
+        already_linked_directory: "هذا الدليل مرتبط بحزمة العمل هذه بالفعل."
+        already_linked_file: "هذا الملف مرتبط بحزمة العمل هذه بالفعل."
+        download: "تنزيل %{fileName}"
+        empty: "لا توجد حاليًا ملفات مرتبطة بحزمة العمل هذه. ابدأ بربط الملفات بالإجراء أدناه أو من داخل %{storageType}.\n"
+        link_uploaded_file_error: "حدث خطأ أثناء ربط الملف المرفوع حديثًا '%{fileName}' بحزمة العمل %{workPackageId}.\n"
+        open: "فتح الملف في المخزن"
+        open_location: "فتح الملف في موقعه"
+        remove: "إزالة رابط الملف"
+        remove_confirmation: "هل تريد إلغاء ربط الملف بحزمة العمل هذه؟ إلغاء الربط لا يؤثر في الملف الأصلي ويزيل فقط الارتباط بحزمة العمل هذه.\n"
+        remove_short: "إزالة الرابط"
+        select: "اختيار ملفات"
+        select_all: "تحديد الكل"
         selection:
-          none: Select files to link
-          one: Link %{count} file
-          other: Link %{count} files
+          none: "اختر ملفات لربطها"
+          one: "ربط %{count} ملف"
+          other: "ربط %{count} ملف"
+          two: "ربط ملفين"
+          few: "ربط %{count} ملفات"
+          many: "ربط %{count} ملف"
+          zero: "ربط %{count} ملفات"
         success_create:
-          zero: Successfully created %{count} file links.
-          one: Successfully created %{count} file link.
-          two: Successfully created %{count} file links.
-          few: Successfully created %{count} file links.
-          many: Successfully created %{count} file links.
-          other: Successfully created %{count} file links.
+          zero: "تم إنشاء %{count} روابط ملفات بنجاح."
+          one: "تم إنشاء %{count} رابط ملف بنجاح."
+          two: "تم إنشاء رابطي ملف بنجاح."
+          few: "تم إنشاء %{count} روابط ملفات بنجاح."
+          many: "تم إنشاء %{count} رابط ملف بنجاح."
+          other: "تم إنشاء %{count} رابط ملف بنجاح."
         tooltip:
-          not_found: This file cannot be found.
-          not_logged_in: Please log in to the storage to access this file.
-          view_not_allowed: You have no permission to see this file.
+          not_found: "لا يمكن العثور على هذا الملف."
+          not_logged_in: "يرجى تسجيل الدخول إلى المخزن للوصول إلى هذا الملف."
+          view_not_allowed: "ليس لديك صلاحية لرؤية هذا الملف."
         upload_error:
-          403: 'Your file (%{fileName}) could not be uploaded due to system restrictions. Please contact your administrator for more information.
-
-            '
-          413: 'Your file (%{fileName}) is bigger than what OpenProject can upload to %{storageType}. You can upload it directly to %{storageType} first and then link the file.
-
-            '
-          507: 'Your file (%{fileName}) is bigger than the storage quota allows. Contact your administrator to modify this quota.
-
-            '
-          default: 'Your file (%{fileName}) could not be uploaded.
-
-            '
+          403: "تعذر رفع ملفك (%{fileName}) بسبب قيود النظام. يرجى التواصل مع المدير لمزيد من المعلومات.\n"
+          413: "ملفك (%{fileName}) أكبر مما يمكن لـ OpenProject رفعه إلى %{storageType}. يمكنك رفعه مباشرة إلى %{storageType} أولًا ثم ربط الملف.\n"
+          507: "ملفك (%{fileName}) أكبر مما تسمح به حصة التخزين. تواصل مع المدير لتعديل هذه الحصة.\n"
+          default: "تعذر رفع ملفك (%{fileName}).\n"
           detail:
-            nextcloud: 'Please check that the latest version of the Nextcloud App "OpenProject Integration" is installed and contact your administrator for more information.
-
-              '
+            nextcloud: "يرجى التحقق من تثبيت أحدث إصدار من تطبيق \"OpenProject Integration\" في Nextcloud والتواصل مع المدير لمزيد من المعلومات.\n"
       files:
-        already_existing_body: 'A file with the name "%{fileName}" already exists in the location where you are trying to upload this file. What would you like to do?
-
-          '
-        already_existing_header: This file already exists
-        cannot_create_folder: Failed to create folder. Avoid using special characters and symbols and make sure the folder does not exist already.
-        directory_not_writeable: You do not have permission to add files to this folder.
-        dragging_folder: The upload to %{storageType} does not support folders.
-        dragging_many_files: The upload to %{storageType} supports only one file at once.
-        empty_folder: This folder is empty.
-        empty_folder_location_hint: Click the button below to upload the file to this location.
-        file_not_selectable_location: Selecting a file is not possible in the process of choosing a location.
-        managed_project_folder_no_access: 'You have no access yet to the managed project folder. Please wait a bit and try again.
-
-          '
-        managed_project_folder_not_available: 'The automatically managed project folder was not yet found. Please wait a bit, reload the page to fetch the newest data, and try again.
-
-          '
-        project_folder_no_access: 'You have no access to the project folder. Please, contact your administrator to get access or upload the file in another location.
-
-          '
-        upload_keep_both: Keep both
-        upload_replace: Replace
+        already_existing_body: "يوجد بالفعل ملف بالاسم \"%{fileName}\" في الموقع الذي تحاول رفع هذا الملف إليه. ماذا تريد أن تفعل؟\n"
+        already_existing_header: "هذا الملف موجود بالفعل"
+        cannot_create_folder: "فشل إنشاء المجلد. تجنب استخدام الأحرف والرموز الخاصة وتأكد من عدم وجود المجلد مسبقًا."
+        directory_not_writeable: "ليس لديك صلاحية لإضافة ملفات إلى هذا المجلد."
+        dragging_folder: "الرفع إلى %{storageType} لا يدعم المجلدات."
+        dragging_many_files: "الرفع إلى %{storageType} يدعم ملفًا واحدًا فقط في كل مرة."
+        empty_folder: "هذا المجلد فارغ."
+        empty_folder_location_hint: "اضغط الزر أدناه لرفع الملف إلى هذا الموقع."
+        file_not_selectable_location: "لا يمكن اختيار ملف أثناء عملية اختيار موقع."
+        managed_project_folder_no_access: "ليس لديك وصول بعد إلى مجلد المشروع المدار. يرجى الانتظار قليلًا والمحاولة مجددًا.\n"
+        managed_project_folder_not_available: "لم يُعثر على مجلد المشروع المدار تلقائيًا بعد. يرجى الانتظار قليلًا وإعادة تحميل الصفحة لجلب أحدث البيانات والمحاولة مجددًا.\n"
+        project_folder_no_access: "ليس لديك وصول إلى مجلد المشروع. يرجى التواصل مع المدير للحصول على الوصول أو رفع الملف في موقع آخر.\n"
+        upload_keep_both: "الاحتفاظ بكليهما"
+        upload_replace: "استبدال"
       information:
-        authentication_error: The request to %{storageType} could not be authenticated, that's an error.
-        connection_error: 'Some %{storageType} settings are not working. Please contact your %{storageType} administrator.
-
-          '
-        live_data_error: Error fetching file details
-        live_data_error_description: 'Some %{storageType} data could not be fetched. Please try to reload this page or contact your %{storageType} administrator.
-
-          '
-        no_file_links: In order to link files to this work package please do it via %{storageType}.
-        not_logged_in: 'To add a link, see or upload files related to this work package, please login to %{storageType}.
-
-          '
-        suggest_logout: You can try whether logging out and back in fixes this problem.
-        suggest_relink: You can try whether re-linking your account via the login button below fixes this problem.
-      link_existing_files: Link existing files
-      link_files_in_storage: Link files in %{storageType}
-      login: "%{storageType} login"
-      login_to: Login to %{storageType}
-      new_folder: New folder
-      no_connection: No %{storageType} connection
-      open_storage: Open %{storageType}
-      select_location: Select location
+        authentication_error: "تعذرت مصادقة الطلب إلى %{storageType}، هذا خطأ."
+        connection_error: "بعض إعدادات %{storageType} لا تعمل. يرجى التواصل مع مدير %{storageType}.\n"
+        live_data_error: "خطأ في جلب تفاصيل الملف"
+        live_data_error_description: "تعذر جلب بعض بيانات %{storageType}. يرجى محاولة إعادة تحميل هذه الصفحة أو التواصل مع مدير %{storageType}.\n"
+        no_file_links: "لربط ملفات بحزمة العمل هذه، يرجى فعل ذلك عبر %{storageType}."
+        not_logged_in: "لإضافة رابط أو رؤية أو رفع ملفات متعلقة بحزمة العمل هذه، يرجى تسجيل الدخول إلى %{storageType}.\n"
+        suggest_logout: "يمكنك تجربة ما إذا كان تسجيل الخروج ثم الدخول مجددًا يحل هذه المشكلة."
+        suggest_relink: "يمكنك تجربة ما إذا كانت إعادة ربط حسابك عبر زر تسجيل الدخول أدناه تحل هذه المشكلة."
+      link_existing_files: "ربط ملفات قائمة"
+      link_files_in_storage: "ربط ملفات في %{storageType}"
+      login: "تسجيل الدخول إلى %{storageType}"
+      login_to: "تسجيل الدخول إلى %{storageType}"
+      new_folder: "مجلد جديد"
+      no_connection: "لا يوجد اتصال بـ %{storageType}"
+      open_storage: "فتح %{storageType}"
+      select_location: "اختيار موقع"
       types:
-        default: Storage
-        nextcloud: Nextcloud
-        one_drive: OneDrive
-        sharepoint: SharePoint
-      upload_files: Upload files
+        default: "مخزن"
+        nextcloud: "Nextcloud"
+        one_drive: "OneDrive"
+        sharepoint: "SharePoint"
+      upload_files: "رفع ملفات"

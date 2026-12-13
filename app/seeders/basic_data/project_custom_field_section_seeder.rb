@@ -36,7 +36,10 @@ module BasicData
     def model_attributes(section_data)
       {
         name: section_data["name"],
-        position: section_data["position"]
+        position: section_data["position"],
+        # Only seed rows explicitly flagged (the default section) are marked;
+        # renaming a built-in section clears the flag and keeps the new name.
+        built_in: section_data.fetch("built_in", false)
       }
     end
   end

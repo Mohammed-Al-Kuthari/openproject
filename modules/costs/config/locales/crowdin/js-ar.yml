@@ -22,13 +22,13 @@
 ---
 ar:
   js:
-    button_log_costs: سجل تكاليف الوحدة
+    button_log_costs: "تسجيل تكاليف الوحدة"
     costs:
       widgets:
         actual_costs:
-          chart_label: Actual costs by month chart
+          chart_label: "مخطط التكاليف الفعلية حسب الشهر"
           chart_month: "%{month}: %{values}"
-          chart_summary: 'Actual costs by month: %{months}.'
+          chart_summary: "التكاليف الفعلية حسب الشهر: %{months}."
           chart_value: "%{label}: %{value}"
     label_hour: الساعة
     label_hours: الساعات
@@ -36,6 +36,6 @@ ar:
     work_packages:
       properties:
         overallCosts: التكاليف الإجمالية
-        spentUnits: الوحدات المستهلكة
+        spentUnits: "الوحدات المستغرقة"
       property_groups:
         costs: التكاليف

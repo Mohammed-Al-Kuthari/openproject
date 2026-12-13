@@ -3,28 +3,28 @@ ar:
   activerecord:
     models:
       job_status/status:
-        zero: Background job statuses
-        one: Background job status
-        two: Background job statuses
-        few: Background job statuses
-        many: Background job statuses
-        other: Background job statuses
+        zero: "حالات مهام الخلفية"
+        one: "حالة مهمة خلفية"
+        two: "حالتا مهمة خلفية"
+        few: "حالات مهام الخلفية"
+        many: "حالة مهمة خلفية"
+        other: "حالة مهمة خلفية"
   job_status_dialog:
-    click_to_download: Or [click here](download_url) to download.
-    download_starts: The download should start automatically.
-    errors: Something went wrong
+    click_to_download: "أو [انقر هنا](download_url) للتنزيل."
+    download_starts: "من المفترض أن يبدأ التنزيل تلقائيًا."
+    errors: "حدث خطأ ما"
     generic_messages:
-      cancelled: The job has been cancelled due to an error.
-      error: The job has failed to complete.
-      in_process: The job is currently being processed.
-      in_queue: The job has been queued and will be processed shortly.
-      not_found: This job could not be found.
-      success: The job completed successfully.
-    redirect: You are being redirected.
-    redirect_errors: Due to these errors, you will not be redirected automatically.
-    redirect_link: Please click here to continue.
-    title: Background job status
-  label_job_status_plural: Job statuses
+      cancelled: "أُلغيت المهمة بسبب خطأ."
+      error: "تعذر إكمال المهمة."
+      in_process: "المهمة قيد المعالجة حاليًا."
+      in_queue: "المهمة في قائمة الانتظار وستُعالج قريبًا."
+      not_found: "تعذر العثور على هذه المهمة."
+      success: "اكتملت المهمة بنجاح."
+    redirect: "يجري إعادة توجيهك."
+    redirect_errors: "بسبب هذه الأخطاء، لن تتم إعادة توجيهك تلقائيًا."
+    redirect_link: "يرجى النقر هنا للمتابعة."
+    title: "حالة مهمة الخلفية"
+  label_job_status_plural: "حالات المهام"
   plugin_openproject_job_status:
-    description: Listing and status of background jobs.
-    name: OpenProject Job status
+    description: "سرد وحالة مهام الخلفية."
+    name: "OpenProject Job status"

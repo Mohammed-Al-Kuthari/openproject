@@ -182,6 +182,7 @@ project_custom_field_sections:
   - reference: :default_project_attributes
     name: Project attributes
     position: 1
+    built_in: true
 
 labels:
   - reference: :label__website

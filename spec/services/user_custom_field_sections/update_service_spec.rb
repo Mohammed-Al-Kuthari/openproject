@@ -41,6 +41,16 @@ RSpec.describe UserCustomFieldSections::UpdateService do
       expect(call).to be_success
       expect(section.reload.name).to eq("Updated name")
     end
+
+    context "with a built-in (seeder-created) section" do
+      let(:section) { create(:user_custom_field_section, name: "User attributes", built_in: true) }
+
+      it "clears the built_in flag so the custom rename is preserved" do
+        expect(call).to be_success
+        expect(section.reload.built_in).to be(false)
+        expect(section.localized_name).to eq("Updated name")
+      end
+    end
   end
 
   context "when called by a non-admin" do

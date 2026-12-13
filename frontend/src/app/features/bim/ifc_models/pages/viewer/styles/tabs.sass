@@ -30,7 +30,7 @@
   .xeokit-tab-content
     display: none
     position: absolute
-    left: 0
+    inset-inline-start: 0
     padding: 1.5em 15px
     width: 100%
 
@@ -110,7 +110,7 @@
         overflow-wrap: anywhere
 
       td
-        text-align: left
+        text-align: start
         font-size: 0.9rem
         line-height: 1.6
         padding-top: 0.5rem
@@ -123,12 +123,12 @@ $pill-padding-left: 8px
 .xeokit-tab
   ul:not(.TreeViewRootUlStyles)
     list-style: none
-    padding-left: 30px
-    margin-left: -1 * $pill-padding-left
+    padding-inline-start: 30px
+    margin-inline-start: -1 * $pill-padding-left
 
     li
       line-height: 30px
-      padding-left: $pill-padding-left
+      padding-inline-start: $pill-padding-left
 
       a
         display: inline-block
@@ -167,7 +167,7 @@ $pill-padding-left: 8px
         border-radius: 3px
 
       input
-        margin-right: 5px
+        margin-inline-end: 5px
         vertical-align: middle
 
       span
@@ -178,11 +178,12 @@ $pill-padding-left: 8px
           vertical-align: middle
 
   .xeokit-tree-panel > ul
-    padding-left: 0
+    padding-inline-start: 0
 
 .xeokit-modelsTab
   .xeokit-form-check
-    padding: 2px 0 2px 15px
+    padding: 2px 0
+    padding-inline-start: 15px
     line-height: 3ex
 
     input
@@ -190,7 +191,7 @@ $pill-padding-left: 8px
 
     span
       color: var(--main-menu-font-color)
-      padding-left: 3px
+      padding-inline-start: 3px
       width: calc(100% - 16px)
       vertical-align: middle
 
@@ -203,4 +204,4 @@ $pill-padding-left: 8px
 // Temporary fix until fixed upstream: The first two buttons in the "Models" tab are separate by a space character
 // between the elements. There is no such space before the "Add model" button. We need to emulate it.
 .xeokit-addModel
-  margin-left: 4px
+  margin-inline-start: 4px

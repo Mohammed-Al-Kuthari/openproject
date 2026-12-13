@@ -34,7 +34,7 @@
       box-shadow: -4px -4px 10px 4px var(--op-wp-single-card-bg-color)
 
   &_new
-    padding-right: 25px
+    padding-inline-end: 25px
 
   &_ghosted
     opacity: 0.5
@@ -106,12 +106,12 @@
       @include text-shortener
     &-type
       grid-area: type
-      margin-right: 4px
+      margin-inline-end: 4px
     &-subject-line
       grid-area: subject
       @include text-shortener(false)
     &-assignee
-      margin-right: auto
+      margin-inline-end: auto
       grid-area: avatar
       max-width: 140px
       color: var(--fgColor-muted)
@@ -122,7 +122,7 @@
       font-size: 12px
     &-status-baseline
       grid-area: status
-      margin-right: 5px
+      margin-inline-end: 5px
       max-width: 6.5rem
       display: flex
 
@@ -135,7 +135,7 @@
     &-status
       overflow: hidden
     &-baseline
-      margin-left: $spot-spacing-0_5
+      margin-inline-start: $spot-spacing-0_5
 
       &-tooltip
         width: 6.5rem
@@ -166,7 +166,7 @@
     height: 2px
     position: absolute
     top: 0
-    left: 0
+    inset-inline-start: 0
     border-radius: var(--borderRadius-medium) var(--borderRadius-medium) 0 0
 
   // Primer's role=button ring is an inset outline, which the highlight bar and
@@ -191,7 +191,7 @@
     display: flex
     position: absolute
     top: 9px
-    right: 0
+    inset-inline-end: 0
 
   &--card-action
     z-index: 2
@@ -201,13 +201,13 @@
 
   &--inline-buttons
     opacity: 0
-    padding-right: 4px
+    padding-inline-end: 4px
     white-space: nowrap
 
     // For selected cards the padding needs to be smaller
     // Otherwise the left-side color shading can overflow the card (e.g. in small cards in the team planner)
     .op-wp-single-card_selected &
-      padding-left: 15px
+      padding-inline-start: 15px
 
     .op-icon--wrapper
       background: var(--op-wp-single-card-bg-color)

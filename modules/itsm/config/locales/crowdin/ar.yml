@@ -3,144 +3,142 @@ ar:
   activerecord:
     attributes:
       itsm/email_message:
-        direction: Direction
-        from_address: From
-        journal: Journal
-        message_id: Message ID
-        status: Status
-        subject: Subject
+        direction: "الاتجاه"
+        from_address: "من"
+        journal: "اليومية"
+        message_id: "معرّف الرسالة"
+        status: "الحالة"
+        subject: "الموضوع"
       itsm/email_thread:
-        recipients: Recipients
-        requester_email: Requester email
-        requester_name: Requester name
-        work_package: Work package
+        recipients: "المستلمون"
+        requester_email: "بريد مقدم الطلب"
+        requester_name: "اسم مقدم الطلب"
+        work_package: "حزمة العمل"
       itsm/incoming_mailbox:
-        active: Active
-        aliases: Known email addresses
-        email: Email address
-        mail_server: IMAP server
-        password: Password
-        project: Project
-        username: Username
+        active: "نشط"
+        aliases: "عناوين البريد المعروفة"
+        email: "عنوان البريد الإلكتروني"
+        mail_server: "خادم IMAP"
+        password: "كلمة المرور"
+        project: "المشروع"
+        username: "اسم المستخدم"
       itsm/mail_server:
-        encryption: Encryption
-        host: Server name
-        incoming_mailboxes: Incoming mailboxes
-        name: Name
-        outgoing_mailboxes: Outgoing mailboxes
-        port: Port
-        protocol: Protocol
+        encryption: "التشفير"
+        host: "اسم الخادم"
+        incoming_mailboxes: "صناديق البريد الوارد"
+        name: "الاسم"
+        outgoing_mailboxes: "صناديق البريد الصادر"
+        port: "المنفذ"
+        protocol: "البروتوكول"
       itsm/outgoing_mailbox:
-        mail_server: SMTP server
-        password: Password
-        project: Project
-        sender_email: Sender email
-        sender_name: Sender name
-        username: Username
+        mail_server: "خادم SMTP"
+        password: "كلمة المرور"
+        project: "المشروع"
+        sender_email: "بريد المرسل"
+        sender_name: "اسم المرسل"
+        username: "اسم المستخدم"
     errors:
       models:
         itsm/email_message:
-          delivery_failed: The email could not be sent.
-          delivery_rejected: The SMTP server rejected the email.
-          not_delivered: The email was not sent because all recipients are blocked or the email limit is reached.
-          unexpected_error: The email could not be sent because of an unexpected error.
+          delivery_failed: "تعذر إرسال البريد الإلكتروني."
+          delivery_rejected: "رفض خادم SMTP البريد الإلكتروني."
+          not_delivered: "لم يُرسل البريد الإلكتروني لأن جميع المستلمين محظورون أو بسبب بلوغ حد البريد."
+          unexpected_error: "تعذر إرسال البريد الإلكتروني بسبب خطأ غير متوقع."
         itsm/email_thread:
-          address_not_allowed: The SMTP server address is not allowed.
-          no_outgoing_mailbox: The project has no outgoing mailbox.
-          too_many_confirmations: Too many confirmations were sent to the requester recently.
-          unreachable: The SMTP server could not be reached.
+          address_not_allowed: "عنوان خادم SMTP غير مسموح."
+          no_outgoing_mailbox: "المشروع ليس لديه صندوق بريد صادر."
+          too_many_confirmations: "أُرسلت تأكيدات كثيرة جدًا إلى مقدم الطلب مؤخرًا."
+          unreachable: "تعذر الوصول إلى خادم SMTP."
         itsm/incoming_mailbox:
           attributes:
             base:
-              address_not_allowed: The mail server resolves to a blocked address. If it runs on an internal network, allow its IP via the OPENPROJECT_SSRF__PROTECTION__IP__ALLOWLIST environment variable.
-              authentication_failed: 'The mail server rejected the login: %{server_message}'
-              fetch_in_progress: The mailbox is already being checked.
-              inactive: The mailbox is paused.
-              processing_failed: The emails could not be processed. They stay in the mailbox and are tried again. Check the OpenProject worker logs for details.
-              server_error: 'The mail server returned an error: %{server_message}'
-              timeout: The mail server stopped responding.
-              tls_failed: No secure connection to the mail server could be established. Check its certificate.
-              unreachable: The mail server could not be reached.
-              work_package_not_created: No work package could be created from an email, for example because of a required custom field without a default value. The email stays in the mailbox and is tried again. Check the OpenProject worker logs for details.
+              address_not_allowed: "خادم البريد يشير إلى عنوان محظور. إذا كان يعمل على شبكة داخلية، اسمح بعنوان IP الخاص به عبر متغير البيئة OPENPROJECT_SSRF__PROTECTION__IP__ALLOWLIST."
+              authentication_failed: "رفض خادم البريد تسجيل الدخول: %{server_message}"
+              fetch_in_progress: "يجري فحص صندوق البريد بالفعل."
+              inactive: "صندوق البريد متوقف مؤقتًا."
+              processing_failed: "تعذرت معالجة الرسائل. تبقى في صندوق البريد وتُعاد محاولتها. راجع سجلات عامل OpenProject للتفاصيل."
+              server_error: "أعاد خادم البريد خطأ: %{server_message}"
+              timeout: "توقف خادم البريد عن الاستجابة."
+              tls_failed: "تعذر إنشاء اتصال آمن بخادم البريد. تحقق من شهادته."
+              unreachable: "تعذر الوصول إلى خادم البريد."
+              work_package_not_created: "تعذر إنشاء حزمة عمل من بريد إلكتروني، مثلًا بسبب حقل مخصص مطلوب بلا قيمة افتراضية. يبقى البريد في صندوق البريد ويُعاد محاولته. راجع سجلات عامل OpenProject للتفاصيل."
     models:
       itsm/email_message:
-        zero: Email messages
-        one: Email message
-        two: Email messages
-        few: Email messages
-        many: Email messages
-        other: Email messages
+        zero: "رسائل البريد الإلكتروني"
+        one: "رسالة بريد إلكتروني"
+        two: "رسالتا بريد إلكتروني"
+        few: "رسائل البريد الإلكتروني"
+        many: "رسالة بريد إلكتروني"
+        other: "رسالة بريد إلكتروني"
       itsm/email_thread:
-        zero: Email threads
-        one: Email thread
-        two: Email threads
-        few: Email threads
-        many: Email threads
-        other: Email threads
+        zero: "محادثات البريد الإلكتروني"
+        one: "محادثة بريد إلكتروني"
+        two: "محادثتا بريد إلكتروني"
+        few: "محادثات البريد الإلكتروني"
+        many: "محادثة بريد إلكتروني"
+        other: "محادثة بريد إلكتروني"
       itsm/helpdesk_role:
-        zero: Help desk roles
-        one: Help desk role
-        two: Help desk roles
-        few: Help desk roles
-        many: Help desk roles
-        other: Help desk roles
+        zero: "أدوار مكتب المساعدة"
+        one: "دور مكتب مساعدة"
+        two: "دورا مكتب مساعدة"
+        few: "أدوار مكتب المساعدة"
+        many: "دور مكتب مساعدة"
+        other: "دور مكتب مساعدة"
       itsm/incoming_mailbox:
-        zero: Incoming mailboxes
-        one: Incoming mailbox
-        two: Incoming mailboxes
-        few: Incoming mailboxes
-        many: Incoming mailboxes
-        other: Incoming mailboxes
+        zero: "صناديق البريد الوارد"
+        one: "صندوق بريد وارد"
+        two: "صندوقا بريد وارد"
+        few: "صناديق البريد الوارد"
+        many: "صندوق بريد وارد"
+        other: "صندوق بريد وارد"
       itsm/mail_server:
-        zero: Mail servers
-        one: Mail server
-        two: Mail servers
-        few: Mail servers
-        many: Mail servers
-        other: Mail servers
+        zero: "خوادم البريد"
+        one: "خادم بريد"
+        two: "خادما بريد"
+        few: "خوادم البريد"
+        many: "خادم بريد"
+        other: "خادم بريد"
       itsm/outgoing_mailbox:
-        zero: Outgoing mailboxes
-        one: Outgoing mailbox
-        two: Outgoing mailboxes
-        few: Outgoing mailboxes
-        many: Outgoing mailboxes
-        other: Outgoing mailboxes
+        zero: "صناديق البريد الصادر"
+        one: "صندوق بريد صادر"
+        two: "صندوقا بريد صادر"
+        few: "صناديق البريد الصادر"
+        many: "صندوق بريد صادر"
+        other: "صندوق بريد صادر"
   itsm:
     admin:
-      description: Enables the functionality to create work packages by sending emails using an IMAP server and reply to those using an SMTP server.
-      enable_helpdesk: Enable help desk in this instance
-      helpdesk_not_enabled: 'The help desk could not be turned on, because its role or user could not be created: %{reason}'
-      helpdesk_set_by_environment: The help desk feature is set by an environment variable and not changeable here.
+      description: "يفعّل إمكانية إنشاء حزم عمل بإرسال رسائل بريد إلكتروني عبر خادم IMAP والرد عليها عبر خادم SMTP."
+      enable_helpdesk: "تفعيل مكتب المساعدة في هذه المنصة"
+      helpdesk_not_enabled: "تعذر تشغيل مكتب المساعدة، لأنه تعذر إنشاء دوره أو مستخدمه: %{reason}"
+      helpdesk_set_by_environment: "ميزة مكتب المساعدة معيّنة بمتغير بيئة ولا يمكن تغييرها هنا."
       imap_server_configuration_component:
-        description: Configure the IMAP server to transform incoming emails to work packages.
-        edit: Edit IMAP server configuration
-        title: IMAP server configuration
-      mail_servers: Mail servers
-      port: Port
+        description: "هيئ خادم IMAP لتحويل رسائل البريد الواردة إلى حزم عمل."
+        edit: "تعديل تهيئة خادم IMAP"
+        title: "تهيئة خادم IMAP"
+      mail_servers: "خوادم البريد"
+      port: "المنفذ"
       server_configuration_form:
-        encryption: Encryption
+        encryption: "التشفير"
         imap:
-          instruction: 'Configure the IMAP server to transform incoming emails to work packages. Note that OpenProject has no mechanism to stop email spoofing, please, ensure that the configured mail server performs SPF, DKIM, and DMARC checks, and quarantines emails that fail them.
-
-            '
-          title: IMAP server configuration
-        name: Server name
-        port: Server port
+          instruction: "هيئ خادم IMAP لتحويل رسائل البريد الواردة إلى حزم عمل. لاحظ أن OpenProject ليس لديه آلية لإيقاف انتحال البريد، لذا يرجى التأكد من أن خادم البريد المهيأ يجري فحوصات SPF و DKIM و DMARC، ويعزل الرسائل التي تفشل فيها.\n"
+          title: "تهيئة خادم IMAP"
+        name: "اسم الخادم"
+        port: "منفذ الخادم"
         smtp:
-          instruction: Configure the SMTP server to reply emails directly from the work packages activity.
-          title: SMTP server configuration
+          instruction: "هيئ خادم SMTP للرد على الرسائل مباشرة من نشاط حزم العمل."
+          title: "تهيئة خادم SMTP"
       smtp_server_configuration_component:
-        description: Configure the SMTP server to reply emails directly from the work packages activity.
-        edit: Edit SMTP server configuration
-        title: SMTP server configuration
+        description: "هيئ خادم SMTP للرد على الرسائل مباشرة من نشاط حزم العمل."
+        edit: "تعديل تهيئة خادم SMTP"
+        title: "تهيئة خادم SMTP"
     helpdesk_mailer:
       confirmation:
-        greeting: Hello %{name},
-        received: we have received your request "%{subject}" and recorded it as %{id}.
-        reply: To add information to your request, reply to this email.
-  label_email_without_subject: "(no subject)"
-  label_helpdesk: Help desk
-  label_helpdesk_role: Help desk
-  label_helpdesk_user: Help desk
-  permission_manage_helpdesk: Manage help desk
-  project_module_helpdesk: Help desk
+        greeting: "مرحبًا %{name}،"
+        received: "تلقينا طلبك \"%{subject}\" وسجلناه كـ %{id}."
+        reply: "لإضافة معلومات إلى طلبك، رد على هذا البريد."
+  label_email_without_subject: "(بلا موضوع)"
+  label_helpdesk: "مكتب المساعدة"
+  label_helpdesk_role: "مكتب المساعدة"
+  label_helpdesk_user: "مكتب المساعدة"
+  permission_manage_helpdesk: "إدارة مكتب المساعدة"
+  project_module_helpdesk: "مكتب المساعدة"

@@ -25,81 +25,96 @@ ar:
     backlogs:
       action_menu:
         menu_label:
-          zero: Actions for %{count} selected work packages
-          one: Work package actions
-          two: Actions for %{count} selected work packages
-          few: Actions for %{count} selected work packages
-          many: Actions for %{count} selected work packages
-          other: Actions for %{count} selected work packages
+          zero: "إجراءات %{count} حزمة عمل محددة"
+          one: "إجراءات حزمة العمل"
+          two: "إجراءات حزمتي العمل المحددتين"
+          few: "إجراءات %{count} حزم العمل المحددة"
+          many: "إجراءات %{count} حزمة العمل المحددة"
+          other: "إجراءات %{count} حزمة عمل محددة"
       announcements:
-        batch_too_large: Cannot move %{count} work packages at once. Select no more than %{max}.
+        batch_too_large: "لا يمكن نقل %{count} حزمة عمل دفعة واحدة. اختر ما لا يزيد عن %{max}."
         fallback_item_label: " "
-        fallback_list_name: another list
-        menu_scope_changed: The menu selection has changed. Reopen the menu before moving work packages.
-        move_failed_check_position: Move failed. Check the work package's current position.
+        fallback_list_name: "قائمة أخرى"
+        menu_scope_changed: "تغيّر تحديد القائمة. أعد فتح القائمة قبل نقل حزم العمل."
+        move_failed_check_position: "فشل النقل. تحقق من الموضع الحالي لحزمة العمل."
         move_failed_check_positions_batch:
-          other: Move failed. Check the work packages' current positions.
-        move_failed_rolled_back: Move failed. %{label} returned to its previous position.
+          other: "فشل النقل. تحقق من المواضع الحالية لحزم العمل."
+        move_failed_rolled_back: "فشل النقل. عاد %{label} إلى موضعه السابق."
         move_failed_rolled_back_batch:
-          other: Move failed. %{count} work packages returned to their previous positions.
-        moved: "%{label} moved to position %{position} of %{total}"
+          other: "فشل النقل. عادت %{count} حزمة عمل إلى مواضعها السابقة."
+          zero: "فشل النقل. عادت %{count} حزمة عمل إلى مواضعها السابقة."
+          one: "فشل النقل. عادت حزمة عمل واحدة إلى موضعها السابق."
+          two: "فشل النقل. عادت حزمتا عمل إلى موضعيهما السابقين."
+          few: "فشل النقل. عادت %{count} حزم عمل إلى مواضعها السابقة."
+          many: "فشل النقل. عادت %{count} حزمة عمل إلى مواضعها السابقة."
+        moved: "نُقل %{label} إلى الموضع %{position} من %{total}"
         moved_batch:
-          other: "%{count} work packages moved to positions %{first} through %{last} of %{total}"
+          other: "نُقلت %{count} حزمة عمل إلى المواضع من %{first} إلى %{last} من %{total}"
+          zero: "نُقلت %{count} حزمة عمل إلى المواضع من %{first} إلى %{last} من %{total}"
+          one: "نُقلت حزمة عمل واحدة إلى المواضع من %{first} إلى %{last} من %{total}"
+          two: "نُقلت حزمتا عمل إلى المواضع من %{first} إلى %{last} من %{total}"
+          few: "نُقلت %{count} حزم عمل إلى المواضع من %{first} إلى %{last} من %{total}"
+          many: "نُقلت %{count} حزمة عمل إلى المواضع من %{first} إلى %{last} من %{total}"
         moved_batch_to_list:
-          other: "%{count} work packages moved to %{list}, positions %{first} through %{last} of %{total}"
-        moved_to_list: "%{label} moved to %{list}, position %{position} of %{total}"
+          other: "نُقلت %{count} حزمة عمل إلى %{list}، المواضع من %{first} إلى %{last} من %{total}"
+          zero: "نُقلت %{count} حزمة عمل إلى %{list}، المواضع من %{first} إلى %{last} من %{total}"
+          one: "نُقلت حزمة عمل واحدة إلى %{list}، المواضع من %{first} إلى %{last} من %{total}"
+          two: "نُقلت حزمتا عمل إلى %{list}، المواضع من %{first} إلى %{last} من %{total}"
+          few: "نُقلت %{count} حزم عمل إلى %{list}، المواضع من %{first} إلى %{last} من %{total}"
+          many: "نُقلت %{count} حزمة عمل إلى %{list}، المواضع من %{first} إلى %{last} من %{total}"
+        moved_to_list: "نُقل %{label} إلى %{list}، الموضع %{position} من %{total}"
       selection:
-        card_state: Selected
-        cleared: Selection cleared.
-        not_selectable: Selection unchanged. This work package takes no part in this list's ordering.
-        range_blocked: Selection unchanged. That range contains a work package that takes no part in this list's ordering.
+        card_state: "محددة"
+        cleared: "أُلغي التحديد."
+        not_selectable: "التحديد لم يتغير. حزمة العمل هذه لا تشارك في ترتيب هذه القائمة."
+        range_blocked: "التحديد لم يتغير. ذلك النطاق يحتوي حزمة عمل لا تشارك في ترتيب هذه القائمة."
         range_restarted:
-          zero: Could not extend the range. %{count} work packages selected.
-          one: Could not extend the range. %{count} work package selected.
-          two: Could not extend the range. %{count} work packages selected.
-          few: Could not extend the range. %{count} work packages selected.
-          many: Could not extend the range. %{count} work packages selected.
-          other: Could not extend the range. %{count} work packages selected.
-        range_unavailable: Selection unchanged. Expand this list to select that range.
+          zero: "تعذر توسيع النطاق. %{count} حزمة عمل محددة."
+          one: "تعذر توسيع النطاق. %{count} حزمة عمل محددة."
+          two: "تعذر توسيع النطاق. حزمتا عمل محددتان."
+          few: "تعذر توسيع النطاق. %{count} حزم عمل محددة."
+          many: "تعذر توسيع النطاق. %{count} حزمة عمل محددة."
+          other: "تعذر توسيع النطاق. %{count} حزمة عمل محددة."
+        range_unavailable: "التحديد لم يتغير. وسّع هذه القائمة لتحديد ذلك النطاق."
         selected:
-          zero: "%{count} work packages selected."
-          one: "%{count} work package selected."
-          two: "%{count} work packages selected."
-          few: "%{count} work packages selected."
-          many: "%{count} work packages selected."
-          other: "%{count} work packages selected."
+          zero: "%{count} حزمة عمل محددة."
+          one: "%{count} حزمة عمل محددة."
+          two: "حزمتا عمل محددتان."
+          few: "%{count} حزم عمل محددة."
+          many: "%{count} حزمة عمل محددة."
+          other: "%{count} حزمة عمل محددة."
     burndown_chart:
-      chart_label: Burndown chart
+      chart_label: "مخطط الاحتراق التنازلي"
     burnup_chart:
-      chart_label: Burnup chart
+      chart_label: "مخطط الاحتراق التصاعدي"
     created_resolved_chart:
-      chart_label: Created vs. resolved chart
-      work_packages: Work packages
+      chart_label: "مخطط المُنشأ مقابل المحلول"
+      work_packages: "حزم العمل"
     sprint_charts:
       column_with_unit: "%{label} (%{unit})"
-      description_summary: "%{label} data: %{from} – %{to}. %{values}."
+      description_summary: "بيانات %{label}: %{from} – %{to}. %{values}."
       description_value: "%{label}: %{value}"
-      non_working_day: Non-working day
+      non_working_day: "يوم غير عمل"
       unit:
-        story_points: story points
+        story_points: "نقاط القصة"
       value_with_unit:
         story_points:
-          zero: "%{value} story points"
-          one: "%{value} story point"
-          two: "%{value} story points"
-          few: "%{value} story points"
-          many: "%{value} story points"
-          other: "%{value} story points"
+          zero: "%{value} نقطة قصة"
+          one: "%{value} نقطة قصة"
+          two: "نقطتا قصة"
+          few: "%{value} نقاط قصة"
+          many: "%{value} نقطة قصة"
+          other: "%{value} نقطة قصة"
       y_axis_title:
-        story_points: Story points
-        time: Estimated time
+        story_points: "نقاط القصة"
+        time: "الوقت المقدّر"
     sprint_work_package_graph:
-      chart_label: Work packages by status chart
-      count_column: Work packages
-      status_column: Status
+      chart_label: "مخطط حزم العمل حسب الحالة"
+      count_column: "حزم العمل"
+      status_column: "الحالة"
     velocity_chart:
-      chart_label: Velocity chart
-      sprint_column: Sprint
+      chart_label: "مخطط السرعة"
+      sprint_column: "السبرنت"
     work_packages:
       properties:
         storyPoints: نقاط القصة

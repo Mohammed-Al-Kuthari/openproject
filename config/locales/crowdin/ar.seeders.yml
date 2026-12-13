@@ -36,25 +36,25 @@ ar:
           name: الأسود
       project_phase_colors:
         item_0:
-          name: PM2 Orange
+          name: "برتقالي PM2"
         item_1:
-          name: PM2 Red
+          name: "أحمر PM2"
         item_2:
-          name: PM2 Magenta
+          name: "أرجواني وردي PM2"
         item_3:
-          name: PM2 Green Yellow
+          name: "أخضر مصفر PM2"
       project_query_roles:
         item_0:
-          name: Project query viewer
+          name: "عارض استعلامات المشاريع"
         item_1:
-          name: Project query editor
+          name: "محرر استعلامات المشاريع"
       work_package_roles:
         item_0:
-          name: Work package editor
+          name: "محرر حزم العمل"
         item_1:
-          name: Work package commenter
+          name: "معلّق حزم العمل"
         item_2:
-          name: Work package viewer
+          name: "عارض حزم العمل"
       project_roles:
         item_0:
           name: من غير الأعضاء
@@ -68,45 +68,45 @@ ar:
           name: مدير المشروع
       global_roles:
         item_0:
-          name: Staff and projects manager
+          name: "مدير الموظفين والمشاريع"
         item_1:
-          name: Standard global role
+          name: "دور عام قياسي"
       ai_text_actions:
         item_0:
-          label: Structure
+          label: "هيكلة"
         item_1:
-          label: Proofread
+          label: "تدقيق"
         item_2:
-          label: Rewrite
+          label: "إعادة صياغة"
         item_3:
-          label: Friendly
+          label: "ودّي"
         item_4:
-          label: Professional
+          label: "مهني"
         item_5:
-          label: Concise
+          label: "موجز"
         item_6:
-          label: Summarize
+          label: "تلخيص"
         item_7:
-          label: Key points
+          label: "النقاط الرئيسية"
         item_8:
-          label: List
+          label: "قائمة"
         item_9:
-          label: Table
+          label: "جدول"
         item_10:
-          label: Suggest subject
+          label: "اقتراح موضوع"
     standard:
       project_phases:
         item_0:
-          name: Initiating
+          name: "البدء"
         item_1:
           name: تخطيط
-          start_gate: Ready for Planning
+          start_gate: "جاهز للتخطيط"
         item_2:
-          name: Executing
-          start_gate: Ready for Executing
+          name: "التنفيذ"
+          start_gate: "جاهز للتنفيذ"
         item_3:
-          name: Closing
-          start_gate: Ready for Closing
+          name: "الإغلاق"
+          start_gate: "جاهز للإغلاق"
       priorities:
         item_0:
           name: منخفضة
@@ -118,353 +118,248 @@ ar:
           name: عاجلة
       departments:
         item_0:
-          name: Marketing & Communications
+          name: "التسويق والاتصالات"
         item_1:
-          name: Public Relations
+          name: "العلاقات العامة"
         item_2:
-          name: Design & Content
+          name: "التصميم والمحتوى"
         item_3:
-          name: Events & Operations
+          name: "الفعاليات والعمليات"
         item_4:
-          name: Web & IT
+          name: "الويب وتقنية المعلومات"
         item_5:
-          name: Finance & Administration
+          name: "المالية والإدارة"
         item_6:
-          name: Quality Assurance
+          name: "ضمان الجودة"
       labels:
         item_0:
-          name: Website
+          name: "الموقع الإلكتروني"
         item_1:
-          name: Marketing
+          name: "التسويق"
         item_2:
-          name: Speakers
+          name: "المتحدثون"
         item_3:
-          name: Security
+          name: "الأمان"
         item_4:
-          name: UX
+          name: "تجربة المستخدم"
       projects:
         demo-project:
-          name: Demo project
-          status_explanation: All tasks are on schedule. The people involved know their tasks. The system is completely set up.
-          description: This is a short summary of the goals of this demo project.
+          name: "مشروع تجريبي"
+          status_explanation: "جميع المهام تسير وفق الجدول. ويعرف المعنيون مهامهم. والنظام معدّ بالكامل."
+          description: "هذا ملخص قصير لأهداف هذا المشروع التجريبي."
           news:
             item_0:
-              title: Welcome to your demo project
-              summary: |
-                We are glad you joined.
-                In this module you can communicate project news to your team members.
-              description: The actual news
+              title: "مرحبًا بك في مشروعك التجريبي"
+              summary: "يسعدنا انضمامك.\nفي هذه الوحدة يمكنك إيصال أخبار المشروع إلى أعضاء فريقك.\n"
+              description: "الخبر الفعلي"
           categories:
-            item_0: Category 1 (to be changed in Project settings)
+            item_0: "الفئة 1 (تُغيّر في إعدادات المشروع)"
           queries:
             item_0:
-              name: Project plan
+              name: "خطة المشروع"
             item_1:
-              name: الأحداث الرئيسية
+              name: المعالم
             item_2:
-              name: Tasks
+              name: "المهام"
             item_3:
               name: مخطط الفريق
           boards:
             kanban:
-              name: Kanban board
+              name: "لوحة كانبان"
             basic:
-              name: Basic board
+              name: "لوحة أساسية"
               lists:
                 item_0:
-                  name: Wish list
+                  name: "قائمة الأمنيات"
                 item_1:
-                  name: Short list
+                  name: "القائمة المختصرة"
                 item_2:
-                  name: Priority list for today
+                  name: "قائمة أولويات اليوم"
                 item_3:
-                  name: أبداً
+                  name: أبدًا
             parent_child:
-              name: Work breakdown structure
+              name: "هيكل تجزئة العمل"
           project-overview:
             widgets:
               item_0:
                 options:
-                  name: Welcome
+                  name: "مرحبًا"
               item_1:
                 options:
                   name: الشروع في البدء
-                  text: |
-                    We are glad you joined! We suggest to try a few things to get started in OpenProject.
-
-                    Discover the most important features with our [Guided Tour]({{opSetting:base_url}}/projects/demo-project/work_packages/?start_onboarding_tour=true).
-
-                    _Try the following steps:_
-
-                    1. *Invite new members to your project*: &rightarrow; Go to [Members]({{opSetting:base_url}}/projects/demo-project/members) in the project navigation.
-                    2. *View the work in your project*: &rightarrow; Go to [Work packages]({{opSetting:base_url}}/projects/demo-project/work_packages) in the project navigation.
-                    3. *Create a new work package*: &rightarrow; Go to [Work packages &rightarrow; Create]({{opSetting:base_url}}/projects/demo-project/work_packages/new).
-                    4. *Create and update a project plan*: &rightarrow; Go to [Project plan]({{opSetting:base_url}}/projects/demo-project/work_packages?query_id=##query.id:demo_project__query__project_plan) in the project navigation.
-                    5. *Activate further modules*: &rightarrow; Go to [Project settings &rightarrow; Modules]({{opSetting:base_url}}/projects/demo-project/settings/modules).
-                    6. *Complete your tasks in the project*: &rightarrow; Go to [Work packages &rightarrow; Tasks]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).
-
-                    Here you will find our [User Guides](https://www.openproject.org/docs/user-guide/).
-                    Please let us know if you have any questions or need support. Contact us: [support[at]openproject.com](mailto:support@openproject.com).
+                  text: "يسعدنا انضمامك! نقترح تجربة بعض الأمور للبدء في OpenProject.\n\nاكتشف أهم الميزات مع [جولتنا الإرشادية]({{opSetting:base_url}}/projects/demo-project/work_packages/?start_onboarding_tour=true).\n\n_جرّب الخطوات التالية:_\n\n1. *ادعُ أعضاء جددًا إلى مشروعك*: &rightarrow; اذهب إلى [الأعضاء]({{opSetting:base_url}}/projects/demo-project/members) في تنقل المشروع.\n2. *اعرض العمل في مشروعك*: &rightarrow; اذهب إلى [حزم العمل]({{opSetting:base_url}}/projects/demo-project/work_packages) في تنقل المشروع.\n3. *أنشئ حزمة عمل جديدة*: &rightarrow; اذهب إلى [حزم العمل &rightarrow; إنشاء]({{opSetting:base_url}}/projects/demo-project/work_packages/new).\n4. *أنشئ خطة مشروع وحدّثها*: &rightarrow; اذهب إلى [خطة المشروع]({{opSetting:base_url}}/projects/demo-project/work_packages?query_id=##query.id:demo_project__query__project_plan) في تنقل المشروع.\n5. *فعّل وحدات إضافية*: &rightarrow; اذهب إلى [إعدادات المشروع &rightarrow; الوحدات]({{opSetting:base_url}}/projects/demo-project/settings/modules).\n6. *أكمل مهامك في المشروع*: &rightarrow; اذهب إلى [حزم العمل &rightarrow; المهام]({{opSetting:base_url}}/projects/demo-project/work_packages/details/##wp.id:set_date_and_location_of_conference/overview?query_id=##query.id:demo_project__query__tasks).\n\nستجد هنا [أدلة المستخدم](https://www.openproject.org/docs/user-guide/) الخاصة بنا.\nيسعدنا إجابتك عن أي أسئلة أو تقديم الدعم. تواصل معنا: [support[at]openproject.com](mailto:support@openproject.com).\n"
               item_5:
                 options:
-                  name: مجموعات العمل
+                  name: حزم العمل
               item_6:
                 options:
-                  name: الأحداث الرئيسية
+                  name: المعالم
           work_packages:
             item_0:
-              subject: Start of project
+              subject: "بداية المشروع"
             item_1:
-              subject: Organize open source conference
+              subject: "تنظيم مؤتمر المصادر المفتوحة"
               children:
                 item_0:
-                  subject: Set date and location of conference
+                  subject: "تحديد تاريخ ومكان المؤتمر"
                   children:
                     item_0:
-                      subject: Send invitation to speakers
+                      subject: "إرسال الدعوات إلى المتحدثين"
                     item_1:
-                      subject: Contact sponsoring partners
+                      subject: "التواصل مع الشركاء الراعين"
                     item_2:
-                      subject: Create sponsorship brochure and hand-outs
+                      subject: "إعداد كتيب الرعاية والمطبوعات"
                 item_1:
-                  subject: Invite attendees to conference
+                  subject: "دعوة الحضور إلى المؤتمر"
                 item_2:
-                  subject: Setup conference website
+                  subject: "إنشاء موقع المؤتمر"
             item_2:
-              subject: Test and quality-check the conference website
+              subject: "اختبار موقع المؤتمر وفحص جودته"
             item_3:
-              subject: Conference
+              subject: "المؤتمر"
             item_4:
-              subject: Follow-up tasks
+              subject: "مهام المتابعة"
               children:
                 item_0:
-                  subject: Upload presentations to website
+                  subject: "رفع العروض التقديمية إلى الموقع"
                 item_1:
-                  subject: Party for conference supporters :-)
-                  description: |-
-                    *   [ ] Beer
-                    *   [ ] Snacks
-                    *   [ ] Music
-                    *   [ ] Even more beer
+                  subject: "حفلة لداعمي المؤتمر :-)"
+                  description: "*   [ ] مشروبات\n*   [ ] مأكولات خفيفة\n*   [ ] موسيقى\n*   [ ] المزيد من المشروبات"
             item_5:
-              subject: End of project
-          wiki: |
-            _In this wiki you can collaboratively create and edit pages and sub-pages to create a project wiki._
-
-            **You can:**
-
-            * Insert text and images, also with copy and paste from other documents
-            * Create a page hierarchy with parent pages
-            * Include wiki pages to the project menu
-            * Use macros to include, e.g. table of contents, work package lists, or Gantt charts
-            * Include wiki pages in other text fields, e.g. project overview page
-            * Include links to other documents
-            * View the change history
-            * View as Markdown
-
-            More information: [https://www.openproject.org/docs/user-guide/wiki/](https://www.openproject.org/docs/user-guide/wiki/)
+              subject: "نهاية المشروع"
+          wiki: "_في هذا الويكي يمكنك إنشاء الصفحات والصفحات الفرعية وتعديلها بالتعاون مع الآخرين لبناء ويكي المشروع._\n\n**يمكنك:**\n\n* إدراج نصوص وصور، وكذلك بالنسخ واللصق من مستندات أخرى\n* إنشاء تسلسل هرمي للصفحات بصفحات أم\n* تضمين صفحات الويكي في قائمة المشروع\n* استخدام الماكروهات لتضمين جدول محتويات أو قوائم حزم عمل أو مخططات غانت مثلًا\n* تضمين صفحات الويكي في حقول نصية أخرى، كصفحة نظرة عامة على المشروع\n* تضمين روابط إلى مستندات أخرى\n* عرض سجل التغييرات\n* العرض بصيغة Markdown\n\nمزيد من المعلومات: [https://www.openproject.org/docs/user-guide/wiki/\u200e](https://www.openproject.org/docs/user-guide/wiki/)\n"
         scrum-project:
-          name: Scrum project
-          status_explanation: All tasks are on schedule. The people involved know their tasks. The system is completely set up.
-          description: This is a short summary of the goals of this demo Scrum project.
+          name: "مشروع سكرم"
+          status_explanation: "جميع المهام تسير وفق الجدول. ويعرف المعنيون مهامهم. والنظام معدّ بالكامل."
+          description: "هذا ملخص قصير لأهداف مشروع سكرم التجريبي هذا."
           news:
             item_0:
-              title: Welcome to your Scrum demo project
-              summary: |
-                We are glad you joined.
-                In this module you can communicate project news to your team members.
+              title: "مرحبًا بك في مشروع سكرم التجريبي"
+              summary: "يسعدنا انضمامك.\nفي هذه الوحدة يمكنك إيصال أخبار المشروع إلى أعضاء فريقك.\n"
           versions:
             item_0:
               wiki:
-                title: Release 1.0
-                content: |
-                  ### Release 1.0
-
-                  _Please document here what this release contains._
-
-                  * The work packages of this release are the ones with the target version 1.0.
-                  * The release date is the date of the *Release v1.0* milestone.
-                  * Open the [Roadmap]({{opSetting:base_url}}/projects/your-scrum-project/roadmap) to follow the progress of all versions.
-                  * Open [Project settings &rightarrow; Versions]({{opSetting:base_url}}/projects/your-scrum-project/settings/versions) to link another wiki page to a version.
+                title: "الإصدار 1.0"
+                content: "### الإصدار 1.0\n\n_يرجى توثيق ما يحتويه هذا الإصدار هنا._\n\n* حزم عمل هذا الإصدار هي تلك ذات إصدار الهدف 1.0.\n* تاريخ الإصدار هو تاريخ معلم *الإصدار v1.0*.\n* افتح [خارطة الطريق]({{opSetting:base_url}}/projects/your-scrum-project/roadmap) لمتابعة تقدم جميع الإصدارات.\n* افتح [إعدادات المشروع &rightarrow; الإصدارات]({{opSetting:base_url}}/projects/your-scrum-project/settings/versions) لربط صفحة ويكي أخرى بإصدار.\n"
           categories:
-            item_0: Category 1 (to be changed in Project settings)
+            item_0: "الفئة 1 (تُغيّر في إعدادات المشروع)"
           queries:
             item_0:
-              name: Project plan
+              name: "خطة المشروع"
             item_1:
-              name: Version 1.1
+              name: "الإصدار 1.1"
             item_2:
-              name: Version 1.0
+              name: "الإصدار 1.0"
             item_3:
-              name: Tasks
+              name: "المهام"
           boards:
             kanban:
-              name: Kanban board
+              name: "لوحة كانبان"
             basic:
               name: لوحة المهمة
               lists:
                 item_0:
-                  name: Wish list
+                  name: "قائمة الأمنيات"
                 item_1:
-                  name: Short list
+                  name: "القائمة المختصرة"
                 item_2:
-                  name: Priority list for today
+                  name: "قائمة أولويات اليوم"
                 item_3:
-                  name: أبداً
+                  name: أبدًا
           project-overview:
             widgets:
               item_0:
                 options:
-                  name: Welcome
+                  name: "مرحبًا"
               item_1:
                 options:
                   name: الشروع في البدء
-                  text: |
-                    We are glad you joined! We suggest to try a few things to get started in OpenProject.
-
-                    _Try the following steps:_
-
-                    1. *Invite new members to your project*: &rightarrow; Go to [Members]({{opSetting:base_url}}/projects/your-scrum-project/members) in the project navigation.
-                    2. *View your Product backlog and Sprint backlogs*: &rightarrow; Go to [Backlogs]({{opSetting:base_url}}/projects/your-scrum-project/backlogs) in the project navigation.
-                    3. *Create a sprint*: &rightarrow; Go to [Backlogs]({{opSetting:base_url}}/projects/your-scrum-project/backlogs) and click "+ Sprint" to create a new sprint. Move work packages from the backlog to the sprint to plan the work to be done. When ready, click "Start sprint".
-                    4. *View your Sprint board*: &rightarrow; Go to [Boards]({{opSetting:base_url}}/projects/your-scrum-project/backlogs) &rightarrow; Open the sprint's board by clicking on the sprint's name.
-                    5. *Create a new work package*: &rightarrow; Go to [Work packages &rightarrow; Create]({{opSetting:base_url}}/projects/your-scrum-project/work_packages/new).
-                    6. *Create and update a project plan*: &rightarrow; Go to [Project plan](##query:scrum_project__query__project_plan) in the project navigation.
-                    7. *Activate further modules*: &rightarrow; Go to [Project settings &rightarrow; Modules]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).
-
-
-                    Here you will find our [User Guides](https://www.openproject.org/docs/user-guide/).
-                    Please let us know if you have any questions or need support. Contact us: [support[at]openproject.com](mailto:support@openproject.com).
+                  text: "يسعدنا انضمامك! نقترح تجربة بعض الأمور للبدء في OpenProject.\n\n_جرّب الخطوات التالية:_\n\n1. *ادعُ أعضاء جددًا إلى مشروعك*: &rightarrow; اذهب إلى [الأعضاء]({{opSetting:base_url}}/projects/your-scrum-project/members) في تنقل المشروع.\n2. *اعرض قائمة مهام المنتج المتراكمة وقوائم مهام السبرنت*: &rightarrow; اذهب إلى [قوائم المهام المتراكمة]({{opSetting:base_url}}/projects/your-scrum-project/backlogs) في تنقل المشروع.\n3. *أنشئ سبرنتًا*: &rightarrow; اذهب إلى [قوائم المهام المتراكمة]({{opSetting:base_url}}/projects/your-scrum-project/backlogs) وانقر \"+ سبرنت\" لإنشاء سبرنت جديد. انقل حزم العمل من قائمة المهام المتراكمة إلى السبرنت لتخطيط العمل المطلوب إنجازه. وعند الجاهزية، انقر \"بدء السبرنت\".\n4. *اعرض لوحة السبرنت*: &rightarrow; اذهب إلى [اللوحات]({{opSetting:base_url}}/projects/your-scrum-project/backlogs) &rightarrow; افتح لوحة السبرنت بالنقر على اسم السبرنت.\n5. *أنشئ حزمة عمل جديدة*: &rightarrow; اذهب إلى [حزم العمل &rightarrow; إنشاء]({{opSetting:base_url}}/projects/your-scrum-project/work_packages/new).\n6. *أنشئ خطة مشروع وحدّثها*: &rightarrow; اذهب إلى [خطة المشروع](##query:scrum_project__query__project_plan) في تنقل المشروع.\n7. *فعّل وحدات إضافية*: &rightarrow; اذهب إلى [إعدادات المشروع &rightarrow; الوحدات]({{opSetting:base_url}}/projects/your-scrum-project/settings/modules).\n\n\nستجد هنا [أدلة المستخدم](https://www.openproject.org/docs/user-guide/) الخاصة بنا.\nيسعدنا إجابتك عن أي أسئلة أو تقديم الدعم. تواصل معنا: [support[at]openproject.com](mailto:support@openproject.com).\n"
               item_5:
                 options:
-                  name: مجموعات العمل
+                  name: حزم العمل
               item_6:
                 options:
-                  name: Project plan
+                  name: "خطة المشروع"
           work_packages:
             item_0:
-              subject: New login screen
+              subject: "شاشة دخول جديدة"
             item_1:
-              subject: Password reset does not send email
+              subject: "إعادة تعيين كلمة المرور لا ترسل بريدًا إلكترونيًا"
             item_2:
-              subject: New website
+              subject: "موقع إلكتروني جديد"
               children:
                 item_0:
-                  subject: Newsletter registration form
+                  subject: "نموذج التسجيل في النشرة البريدية"
                 item_1:
-                  subject: Implement product tour
+                  subject: "تنفيذ الجولة التعريفية بالمنتج"
                 item_2:
-                  subject: New landing page
+                  subject: "صفحة هبوط جديدة"
                   children:
                     item_0:
-                      subject: Create wireframes for new landing page
+                      subject: "إنشاء الإطارات الشبكية للصفحة الهبوط الجديدة"
             item_3:
-              subject: Contact form
+              subject: "نموذج التواصل"
             item_4:
-              subject: Feature carousel
+              subject: "شريط الميزات المتداول"
               children:
                 item_0:
-                  subject: Make screenshots for feature tour
+                  subject: "التقاط لقطات شاشة للجولة التعريفية بالميزات"
             item_5:
-              subject: Wrong hover color
+              subject: "لون تحويم خاطئ"
             item_6:
-              subject: SSL certificate
+              subject: "شهادة SSL"
             item_7:
-              subject: Set-up Staging environment
+              subject: "إعداد بيئة التدريج"
             item_8:
-              subject: Choose a content management system
+              subject: "اختيار نظام إدارة محتوى"
             item_9:
-              subject: Website navigation structure
+              subject: "هيكل تنقل الموقع الإلكتروني"
               children:
                 item_0:
-                  subject: Set up navigation concept for website.
+                  subject: "إعداد مفهوم التنقل للموقع الإلكتروني."
             item_10:
-              subject: Internal link structure
+              subject: "هيكل الروابط الداخلية"
             item_11:
-              subject: Develop v1.0
+              subject: "تطوير v1.0"
             item_12:
-              subject: Release v1.0
+              subject: "إصدار v1.0"
             item_13:
-              subject: Develop v1.1
+              subject: "تطوير v1.1"
             item_14:
-              subject: Release v1.1
+              subject: "إصدار v1.1"
             item_15:
-              subject: Develop v2.0
+              subject: "تطوير v2.0"
             item_16:
-              subject: Release v2.0
-          wiki: |
-            ### Sprint planning meeting
-
-            _Please document here topics to the Sprint planning meeting_
-
-            * Time boxed (8 h)
-            * Input: Product Backlog
-            * Output: Sprint Backlog
-
-            * Divided into two additional time boxes of 4 h:
-
-                * The Product Owner presents the [Product Backlog]({{opSetting:base_url}}/projects/your-scrum-project/backlogs) and the priorities to the team and explains the Sprint Goal, to which the team must agree. Together, they prioritize the topics from the Product Backlog which the team will take care of in the next sprint. The team commits to the discussed delivery.
-                * The team plans autonomously (without the Product Owner) in detail and breaks down the tasks from the discussed requirements to consolidate a [Sprint Backlog]({{opSetting:base_url}}/projects/your-scrum-project/backlogs).
-
-
-            ### Daily Scrum meeting
-
-            _Please document here topics to the Daily Scrum meeting_
-
-            * Short, daily status meeting of the team.
-            * Time boxed (max. 15 min).
-            * Stand-up meeting to discuss the following topics from the Task board.
-                * What do I plan to do until the next Daily Scrum?
-                * What has blocked my work (Impediments)?
-            * Scrum Master moderates and notes down Sprint Impediments.
-            * Product Owner may participate may participate in order to stay informed.
-
-            ### Sprint Review meeting
-
-            _Please document here topics to the Sprint Review meeting_
-
-            * Time boxed (4 h).
-            * A maximum of one hour of preparation time per person.
-            * The team shows the product owner and other interested persons what has been achieved in this sprint.
-            * Important: no dummies and no PowerPoint! Just finished product functionality (Increments) should be demonstrated.
-            * Feedback from Product Owner, stakeholders and others is desired and will be included in further work.
-            * Based on the demonstrated functionalities, the Product Owner decides to go live with this increment or to develop it further. This possibility allows an early ROI.
-
-
-            ### Sprint Retrospective
-
-            _Please document here topics to the Sprint Retrospective meeting_
-
-            * Time boxed (3 h).
-            * After Sprint Review, will be moderated by Scrum Master.
-            * The team discusses the sprint: what went well, what needs to be improved to be more productive for the next sprint or even have more fun.
+              subject: "إصدار v2.0"
+          wiki: "### اجتماع تخطيط السبرنت\n\n_يرجى توثيق مواضيع اجتماع تخطيط السبرنت هنا_\n\n* محدد زمنيًا (8 ساعات)\n* المدخل: قائمة مهام المنتج المتراكمة\n* المخرج: قائمة مهام السبرنت المتراكمة\n\n* يُقسم إلى فترتين زمنيتين إضافيتين من 4 ساعات:\n\n    * يعرض مالك المنتج [قائمة مهام المنتج المتراكمة]({{opSetting:base_url}}/projects/your-scrum-project/backlogs) والأولويات على الفريق ويشرح هدف السبرنت الذي يجب أن يوافق عليه الفريق. ويحددون معًا أولويات المواضيع من قائمة مهام المنتج المتراكمة التي سيتولاها الفريق في السبرنت التالي. ويلتزم الفريق بالتسليم المتفق عليه.\n    * يخطط الفريق باستقلالية (بدون مالك المنتج) بالتفصيل ويجزئ المهام من المتطلبات المتفق عليها لتجميع [قائمة مهام السبرنت المتراكمة]({{opSetting:base_url}}/projects/your-scrum-project/backlogs).\n\n\n### اجتماع سكرم اليومي\n\n_يرجى توثيق مواضيع اجتماع سكرم اليومي هنا_\n\n* اجتماع حالة يومي قصير للفريق.\n* محدد زمنيًا (15 دقيقة كحد أقصى).\n* اجتماع وقوف لمناقشة المواضيع التالية من لوحة المهام.\n    * ماذا أخطط أن أفعل حتى سكرم اليومي التالي؟\n    * ما الذي عطّل عملي (العوائق)؟\n* يدير سكرم ماستر الاجتماع ويدوّن عوائق السبرنت.\n* يجوز لمالك المنتج المشاركة للبقاء على اطلاع.\n\n### اجتماع مراجعة السبرنت\n\n_يرجى توثيق مواضيع اجتماع مراجعة السبرنت هنا_\n\n* محدد زمنيًا (4 ساعات).\n* ساعة واحدة كحد أقصى من وقت التحضير لكل شخص.\n* يعرض الفريق على مالك المنتج والمعنيين الآخرين ما أُنجز في هذا السبرنت.\n* مهم: لا نماذج وهمية ولا PowerPoint! فقط وظائف المنتج المكتملة (الزيادات) هي ما يُعرض.\n* الملاحظات من مالك المنتج وأصحاب المصلحة والآخرين مرغوبة وستُدرج في العمل اللاحق.\n* بناءً على الوظائف المعروضة، يقرر مالك المنتج إطلاق هذه الزيادة أو تطويرها أكثر. وتتيح هذه الإمكانية عائد استثمار مبكرًا.\n\n\n### اجتماع مراجعة السبرنت الاسترجاعية\n\n_يرجى توثيق مواضيع اجتماع مراجعة السبرنت الاسترجاعية هنا_\n\n* محدد زمنيًا (3 ساعات).\n* يعقد بعد مراجعة السبرنت، ويديره سكرم ماستر.\n* يناقش الفريق السبرنت: ما سار جيدًا، وما يحتاج إلى تحسين ليكون أكثر إنتاجية في السبرنت التالي أو حتى أكثر متعة.\n"
       statuses:
         item_0:
           name: جديد
         item_1:
-          name: المواصفات
+          name: قيد التوصيف
         item_2:
-          name: محدد
+          name: تم توصيفه
         item_3:
-          name: تم التأكيد
+          name: مؤكَّد
         item_4:
-          name: سيتم جدولته
+          name: بانتظار الجدولة
         item_5:
-          name: مُجدول
+          name: مجدول
         item_6:
-          name: بصدد الإنجاز
+          name: قيد التنفيذ
         item_7:
-          name: مطور
+          name: تم التطوير
         item_8:
           name: قيد الاختبار
         item_9:
-          name: تم اختباره
+          name: اجتاز الاختبار
         item_10:
           name: فشل الاختبار
         item_11:
           name: مغلق
         item_12:
-          name: في الانتظار
+          name: معلّق
         item_13:
           name: مرفوض
       time_entry_activities:
@@ -479,51 +374,36 @@ ar:
         item_4:
           name: الدعم
         item_5:
-          name: اخرى
+          name: أخرى
       types:
         item_0:
-          name: المهمة
+          name: مهمة
         item_1:
-          name: الحدث الرئيسي
+          name: معلم
         item_2:
-          name: Summary task
+          name: "مهمة ملخصة"
         item_3:
           name: ميزة
         item_4:
-          name: موجه على التوازي
+          name: ملحمة
         item_5:
-          name: رواية المستخدم
+          name: قصة مستخدم
         item_6:
-          name: خلَل
+          name: خطأ
       global_queries:
         item_0:
-          name: 'Epic children: User stories and bugs'
+          name: "أبناء الملحمة: قصص المستخدم والأخطاء"
         item_1:
-          name: 'User story children: Tasks'
+          name: "أبناء قصة المستخدم: المهام"
       type_configuration:
         item_0:
           form_configuration:
             item_0:
-              group_name: User stories and bugs
+              group_name: "قصص المستخدم والأخطاء"
         item_1:
           form_configuration:
             item_0:
-              group_name: Tasks
+              group_name: "المهام"
       welcome:
         title: مرحبًا بك في OpenProject!
-        text: |
-          OpenProject is the leading open source project management software. It supports classic, agile as well as hybrid project management and gives you full control over your data.
-
-          Core features and use cases:
-
-          * [Project Portfolio Management](https://www.openproject.org/collaboration-software-features/project-portfolio-management/)
-          * [Project Planning and Scheduling](https://www.openproject.org/collaboration-software-features/project-planning-scheduling/)
-          * [Task Management and Issue Tracking](https://www.openproject.org/collaboration-software-features/task-management/)
-          * [Agile Boards (Scrum and Kanban)](https://www.openproject.org/collaboration-software-features/agile-project-management/)
-          * [Requirements Management and Release Planning](https://www.openproject.org/collaboration-software-features/product-development/)
-          * [Time and Cost Tracking, Budgets](https://www.openproject.org/collaboration-software-features/time-tracking/)
-          * [Team Collaboration and Documentation](https://www.openproject.org/collaboration-software-features/team-collaboration/)
-
-          Welcome to the future of project management.
-
-          For Admins: You can change this welcome text [here]({{opSetting:base_url}}/admin/settings/general).
+        text: "OpenProject هو البرنامج الرائد مفتوح المصدر لإدارة المشاريع. وهو يدعم إدارة المشاريع الكلاسيكية والرشيقة والهجينة، ويمنحك تحكمًا كاملًا في بياناتك.\n\nالميزات الأساسية وحالات الاستخدام:\n\n* [إدارة محافظ المشاريع](https://www.openproject.org/collaboration-software-features/project-portfolio-management/)\n* [تخطيط المشاريع وجدولتها](https://www.openproject.org/collaboration-software-features/project-planning-scheduling/)\n* [إدارة المهام وتتبع القضايا](https://www.openproject.org/collaboration-software-features/task-management/)\n* [اللوحات الرشيقة (سكرم وكانبان)](https://www.openproject.org/collaboration-software-features/agile-project-management/)\n* [إدارة المتطلبات وتخطيط الإصدارات](https://www.openproject.org/collaboration-software-features/product-development/)\n* [تتبع الوقت والتكاليف والميزانيات](https://www.openproject.org/collaboration-software-features/time-tracking/)\n* [تعاون الفرق والتوثيق](https://www.openproject.org/collaboration-software-features/team-collaboration/)\n\nمرحبًا بك في مستقبل إدارة المشاريع.\n\nللمديرين: يمكنك تغيير نص الترحيب هذا [من هنا]({{opSetting:base_url}}/admin/settings/general).\n"

@@ -357,9 +357,11 @@ export class WorkPackagesCalendarComponent extends UntilDestroyedMixin implement
       return false;
     }
     return {
-      right: 'dayGridMonth,dayGridWeek',
+      // start/end follow the document direction (left/right are physical and leave the
+      // navigation on the wrong side in RTL).
+      end: 'dayGridMonth,dayGridWeek',
       center: 'title',
-      left: 'prev,next today',
+      start: 'prev,next today',
     };
   }
 

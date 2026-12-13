@@ -3,178 +3,163 @@ ar:
   activerecord:
     attributes:
       openid_connect/group_link:
-        oidc_group_name: OpenID group identifier
+        oidc_group_name: "معرّف مجموعة OpenID"
       openid_connect/provider:
-        acr_values: ACR values
-        authorization_endpoint: Authorization endpoint
-        claims: Claims
-        client_id: Client ID
-        client_secret: Client secret
+        acr_values: "قيم ACR"
+        authorization_endpoint: "نقطة نهاية التخويل"
+        claims: "المطالبات"
+        client_id: "معرّف العميل"
+        client_secret: "سر العميل"
         display_name: اسم العرض
-        end_session_endpoint: End session endpoint
-        grant_types_supported: Supported grant types
-        group_regexes: Patterns (regular expressions)
-        groups_claim: Groups claim
-        icon: Custom icon
-        issuer: Issuer
-        jwks_uri: JWKS URI
-        limit_self_registration: Limit self registration
-        metadata_url: Metadata URL
+        end_session_endpoint: "نقطة نهاية إنهاء الجلسة"
+        grant_types_supported: "أنواع المنح المدعومة"
+        group_regexes: "الأنماط (تعابير نمطية)"
+        groups_claim: "مطالبة المجموعات"
+        icon: "أيقونة مخصصة"
+        issuer: "المُصدر"
+        jwks_uri: "JWKS URI"
+        limit_self_registration: "حصر التسجيل الذاتي"
+        metadata_url: "رابط البيانات الوصفية"
         name: الاسم
-        post_logout_redirect_uri: Post logout redirect URI
-        redirect_url: Redirect URL
+        post_logout_redirect_uri: "URI إعادة التوجيه بعد تسجيل الخروج"
+        redirect_url: "رابط إعادة التوجيه"
         scope: النطاق
         secret: السر
-        slug: Unique identifier
-        sync_groups: Synchronize groups
-        tenant: Tenant
-        token_endpoint: Token endpoint
-        userinfo_endpoint: User information endpoint
+        slug: "المعرّف الفريد"
+        sync_groups: "مزامنة المجموعات"
+        tenant: "المستأجر"
+        token_endpoint: "نقطة نهاية الرمز المميز"
+        userinfo_endpoint: "نقطة نهاية معلومات المستخدم"
     errors:
       models:
         openid_connect/provider:
           attributes:
             metadata_url:
-              format: Discovery endpoint URL %{message}
-              response_is_not_json: " does not return JSON body."
-              response_is_not_successful: " responds with %{status}."
-              response_misses_required_attributes: " does not return required attributes. Missing attributes are: %{missing_attributes}."
-          invalid_claims_essential: does not define a boolean at %{attribute}.
-          invalid_claims_location: 'contain unsupported locations: %{invalid}. Supported locations are: %{supported}.'
-          invalid_claims_values: does not define an array at %{attribute}.
-          non_object_attribute: does not define a JSON object at %{attribute}.
+              format: "رابط نقطة نهاية الاكتشاف %{message}"
+              response_is_not_json: " لا يعيد جسم JSON."
+              response_is_not_successful: " يستجيب بـ %{status}."
+              response_misses_required_attributes: " لا يعيد السمات المطلوبة. السمات المفقودة: %{missing_attributes}."
+          invalid_claims_essential: "لا يعرّف قيمة منطقية عند %{attribute}."
+          invalid_claims_location: "تتضمن مواقع غير مدعومة: %{invalid}. المواقع المدعومة: %{supported}."
+          invalid_claims_values: "لا يعرّف مصفوفة عند %{attribute}."
+          non_object_attribute: "لا يعرّف كائن JSON عند %{attribute}."
     models:
       openid_connect/provider:
-        zero: OpenID Connect providers
-        one: OpenID Connect provider
-        two: OpenID Connect providers
-        few: OpenID Connect providers
-        many: OpenID Connect providers
-        other: OpenID Connect providers
+        zero: "مزوّدو OpenID Connect"
+        one: "مزوّد OpenID Connect"
+        two: "مزوّدا OpenID Connect"
+        few: "مزوّدو OpenID Connect"
+        many: "مزوّد OpenID Connect"
+        other: "مزوّد OpenID Connect"
       openid_connect/user_token:
-        zero: OpenID Connect tokens
-        one: OpenID Connect token
-        two: OpenID Connect tokens
-        few: OpenID Connect tokens
-        many: OpenID Connect tokens
-        other: OpenID Connect tokens
-  logout_warning_link: 'You have been logged out. The contents of any form you submit may be lost. Please [log in](login).
-
-    '
+        zero: "رموز OpenID Connect"
+        one: "رمز OpenID Connect"
+        two: "رمزا OpenID Connect"
+        few: "رموز OpenID Connect"
+        many: "رمز OpenID Connect"
+        other: "رمز OpenID Connect"
+  logout_warning_link: "سُجل خروجك. قد تُفقد محتويات أي نموذج ترسله. يرجى [تسجيل الدخول](login).\n"
   openid_connect:
-    delete_heading: Delete this OpenID Connect provider?
-    delete_title: Delete OpenID Connect provider
-    group_links_heading: OpenID Connect group links
+    delete_heading: "حذف مزوّد OpenID Connect هذا؟"
+    delete_title: "حذف مزوّد OpenID Connect"
+    group_links_heading: "روابط مجموعات OpenID Connect"
     groups:
       match_preview_component:
-        placeholder_none: No groups currently match the pattern.
-        title: Extracted group names
+        placeholder_none: "لا توجد مجموعات تطابق النمط حاليًا."
+        title: "أسماء المجموعات المستخرجة"
       match_preview_dialog_component:
-        description: This allows you to test your regular expression pattern against sample data to verify that the group names you want extracted are indeed extracted properly. You can modify your pattern here but the test string and matches themselves will not be saved with the configuration.
-        group_names_description: Enter one group name per line as it would appear in the OIDC claim, to see how your regular expression patterns affect them.
-        group_names_label: Test group names
-        show_button: Test pattern
-        title: Test regular expressions
+        description: "يتيح لك هذا اختبار نمط التعبير النمطي مقابل بيانات عينة للتحقق من أن أسماء المجموعات التي تريد استخراجها تُستخرج فعلًا بشكل صحيح. يمكنك تعديل نمطك هنا لكن نص الاختبار والمطابقات نفسها لن تُحفظ مع التهيئة."
+        group_names_description: "أدخل اسم مجموعة واحدًا في كل سطر كما سيظهر في مطالبة OIDC، لترى كيف تؤثر أنماط تعابيرك النمطية عليها."
+        group_names_label: "أسماء مجموعات للاختبار"
+        show_button: "اختبار النمط"
+        title: "اختبار التعابير النمطية"
     instructions:
-      acr_values: 'Request non-essential claims in an easier format. See [our documentation on acr_values](docs_url) for more information.
-
-        '
-      claims: 'You can request additional claims for the userinfo and id token endpoints. Please see [our OpenID connect documentation](docs_url) for more information.
-
-        '
-      client_id: This is the client ID given to you by your OpenID Connect provider
-      client_secret: This is the client secret given to you by your OpenID Connect provider
-      display_name: The name of the provider. This will be displayed as the login button and in the list of providers.
-      endpoint_url: The endpoint URL given to you by the OpenID Connect provider
-      group_regexes: One regular expression pattern per line. Please read [the documentation](docs_url) for more information on how to do this.
-      group_regexes_detail_html: Optionally define patterns using regular expressions to match group names from the groups claim. For example, entering a pattern like <code>^Level1/Level2/([\w/]+)$</code> will extract the group “Groupname/SubGroup” from a response including “Level1/Level2/GroupName/SubGroup”. If no pattern matches, the group is ignored. Leave empty to synchronize all groups using their full group name.
-      group_regexes_testing: Click on 'Test pattern' to test your regular expression pattern against sample OIDC userinfo.
-      group_sync: Automatically extract and synchronize group membership information from the identity provider.
-      groups_claim: Specify the name of the claim that's expected to indicate the group names that the user is a member of.
-      limit_self_registration: If enabled, users can only register using this provider if configuration on the provider's end allows it.
-      mapping_admin: 'Provide a custom mapping in the userinfo response to be used for the admin status. It expects a boolean attribute to be returned.
-
-        '
-      mapping_email: 'Provide a custom mapping in the userinfo response to be used for the email attribute.
-
-        '
-      mapping_first_name: 'Provide a custom mapping in the userinfo response to be used for the first name.
-
-        '
-      mapping_last_name: 'Provide a custom mapping in the userinfo response to be used for the last name.
-
-        '
-      mapping_login: 'Provide a custom mapping in the userinfo response to be used for the login attribute.
-
-        '
-      metadata_none: I don't have this information
-      metadata_url: I have a discovery endpoint URL
-      oidc_information: These values are needed to configure the OpenID Connect provider.
-      post_logout_redirect_uri: The URL the OpenID Connect provider should redirect to after a logout request.
-      scope: If you want to request custom scopes, you can add one or multiple scope values separated by spaces here. For more information, see the [OpenID Connect documentation](docs_url).
-      tenant_html: Please replace the default tenant with your own if applicable. See <a href=" https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc#find-your-apps-openid-configuration-document-uri">this</a>.
-    menu_title: مزودو OpenID
+      acr_values: "اطلب مطالبات غير أساسية بتنسيق أسهل. راجع [توثيقنا حول acr_values](docs_url) لمزيد من المعلومات.\n"
+      claims: "يمكنك طلب مطالبات إضافية لنقطتي نهاية userinfo و id token. يرجى مراجعة [توثيق OpenID Connect](docs_url) لمزيد من المعلومات.\n"
+      client_id: "هذا هو معرّف العميل الممنوح لك من مزوّد OpenID Connect"
+      client_secret: "هذا هو سر العميل الممنوح لك من مزوّد OpenID Connect"
+      display_name: "اسم المزوّد. سيُعرض كزر تسجيل الدخول وفي قائمة المزوّدين."
+      endpoint_url: "رابط نقطة النهاية الممنوح لك من مزوّد OpenID Connect"
+      group_regexes: "نمط تعبير نمطي واحد في كل سطر. يرجى قراءة [التوثيق](docs_url) لمزيد من المعلومات حول كيفية فعل ذلك."
+      group_regexes_detail_html: "اختياريًا، عرّف أنماطًا باستخدام تعابير نمطية لمطابقة أسماء المجموعات من مطالبة المجموعات. مثلًا، إدخال نمط مثل <code>^Level1/Level2/([\\w/]+)$</code> سيستخرج المجموعة “Groupname/SubGroup” من استجابة تتضمن “Level1/Level2/GroupName/SubGroup”. إذا لم يطابق أي نمط، تُتجاهل المجموعة. اتركه فارغًا لمزامنة جميع المجموعات بأسمائها الكاملة."
+      group_regexes_testing: "انقر على 'اختبار النمط' لاختبار نمط تعبيرك النمطي مقابل بيانات OIDC userinfo عينة."
+      group_sync: "استخراج ومزامنة معلومات عضوية المجموعة تلقائيًا من مزوّد الهوية."
+      groups_claim: "حدد اسم المطالبة المتوقع أن تشير إلى أسماء المجموعات التي يكون المستخدم عضوًا فيها."
+      limit_self_registration: "إذا فُعل، يمكن للمستخدمين التسجيل باستخدام هذا المزوّد فقط إذا سمحت التهيئة لدى المزوّد بذلك."
+      mapping_admin: "وفّر تعيينًا مخصصًا في استجابة userinfo ليُستخدم لحالة المدير. يتوقع إعادة سمة منطقية.\n"
+      mapping_email: "وفّر تعيينًا مخصصًا في استجابة userinfo ليُستخدم لسمة البريد الإلكتروني.\n"
+      mapping_first_name: "وفّر تعيينًا مخصصًا في استجابة userinfo ليُستخدم للاسم الأول.\n"
+      mapping_last_name: "وفّر تعيينًا مخصصًا في استجابة userinfo ليُستخدم لاسم العائلة.\n"
+      mapping_login: "وفّر تعيينًا مخصصًا في استجابة userinfo ليُستخدم لسمة تسجيل الدخول.\n"
+      metadata_none: "ليس لدي هذه المعلومات"
+      metadata_url: "لدي رابط نقطة نهاية اكتشاف"
+      oidc_information: "هذه القيم مطلوبة لتهيئة مزوّد OpenID Connect."
+      post_logout_redirect_uri: "الرابط الذي يجب أن يعيد مزوّد OpenID Connect التوجيه إليه بعد طلب تسجيل الخروج."
+      scope: "إذا أردت طلب scopes مخصصة، يمكنك إضافة قيمة scope واحدة أو أكثر مفصولة بمسافات هنا. لمزيد من المعلومات، راجع [توثيق OpenID Connect](docs_url)."
+      tenant_html: "يرجى استبدال المستأجر الافتراضي بمستأجرك إن كان ذلك ينطبق. راجع <a href=\" https://learn.microsoft.com/en-us/entra/identity-platform/v2-protocols-oidc#find-your-apps-openid-configuration-document-uri\">هذا</a>."
+    menu_title: مزوّدو OpenID
     providers:
-      client_details_description: Configuration details of OpenProject as an OIDC client
+      client_details_description: "تفاصيل تهيئة OpenProject كعميل OIDC"
       custom:
-        name: Custom
+        name: "مخصص"
       google:
-        name: Google
-      label_add_new: إضافة مزود OpenID جديد
-      label_advanced_configuration: Advanced configuration
-      label_attribute_mapping: Attribute mapping
-      label_automatic_configuration: التكوين التلقائي
-      label_client_details: Client details
-      label_configuration_details: Metadata
-      label_edit: تعديل موفر OpenID %{name}
-      label_empty_description: Add a provider to see them here.
-      label_empty_title: No OpenID providers configured yet.
-      label_group_mapping: Group mapping
-      label_metadata: OpenID Connect Discovery Endpoint
-      label_optional_configuration: Optional configuration
-      label_providers: Providers
+        name: "Google"
+      label_add_new: إضافة مزوّد OpenID جديد
+      label_advanced_configuration: "تهيئة متقدمة"
+      label_attribute_mapping: "تعيين السمات"
+      label_automatic_configuration: التهيئة التلقائي
+      label_client_details: "تفاصيل العميل"
+      label_configuration_details: "البيانات الوصفية"
+      label_edit: تعديل مزوّد OpenID %{name}
+      label_empty_description: "أضف مزوّدًا لرؤيته هنا."
+      label_empty_title: "لم يُهيأ أي مزوّد OpenID بعد."
+      label_group_mapping: "تعيين المجموعات"
+      label_metadata: "نقطة نهاية اكتشاف OpenID Connect"
+      label_optional_configuration: "تهيئة اختيارية"
+      label_providers: "المزوّدون"
       microsoft_entra:
-        name: Microsoft Entra
-      no_results_table: لم يتم تعريف أى مزودين حتى الآن
-      notice_created: A new OpenID provider was successfully created.
-      plural: مزودو OpenID
+        name: "Microsoft Entra"
+      no_results_table: "لم يُعرَّف أي مزوّد بعد."
+      notice_created: "أُنشئ مزوّد OpenID جديد بنجاح."
+      plural: مزوّدو OpenID
       section_texts:
-        attribute_mapping: Configure the mapping of attributes between OpenProject and the OpenID Connect provider.
-        claims: Request additional claims for the ID token or userinfo response.
-        configuration: Configuration details of the OpenID Connect provider
-        configuration_metadata: The information has been pre-filled using the supplied discovery endpoint. In most cases, they do not require editing.
-        display_name: The display name visible to users.
-        group_mapping: Map group names provided by the identity provider to groups in OpenProject.
-        metadata: Pre-fill configuration using an OpenID Connect discovery endpoint URL
-        metadata_form_banner: Editing the discovery endpoint may override existing pre-filled metadata values.
-        metadata_form_description: If your identity provider has a discovery endpoint URL. Use it below to pre-fill configuration.
-        metadata_form_title: OpenID Connect Discovery endpoint
+        attribute_mapping: "هيئ تعيين السمات بين OpenProject ومزوّد OpenID Connect."
+        claims: "اطلب مطالبات إضافية لرمز ID أو استجابة userinfo."
+        configuration: "تفاصيل تهيئة مزوّد OpenID Connect"
+        configuration_metadata: "مُلئت المعلومات مسبقًا باستخدام نقطة نهاية الاكتشاف المزوّدة. في معظم الحالات، لا تتطلب تعديلًا."
+        display_name: "اسم العرض المرئي للمستخدمين."
+        group_mapping: "عيّن أسماء المجموعات المزوّدة من مزوّد الهوية إلى مجموعات في OpenProject."
+        metadata: "املأ التهيئة مسبقًا باستخدام رابط نقطة نهاية اكتشاف OpenID Connect"
+        metadata_form_banner: "قد يتجاوز تعديل نقطة نهاية الاكتشاف قيم البيانات الوصفية المعبأة مسبقًا القائمة."
+        metadata_form_description: "إذا كان لدى مزوّد هويتك رابط نقطة نهاية اكتشاف، استخدمه أدناه لملء التهيئة مسبقًا."
+        metadata_form_title: "نقطة نهاية اكتشاف OpenID Connect"
       side_panel:
         information_component:
-          backchannel_logout_url: Backchannel logout URL
-      singular: مزود OpenID
+          backchannel_logout_url: "رابط تسجيل الخروج عبر القناة الخلفية"
+      singular: مزوّد OpenID
       upsell:
-        description: Connect OpenProject to an OpenID connect identity provider
-        title: Single Sign-On (SSO) with OpenID connect
+        description: "اربط OpenProject بمزوّد هوية OpenID Connect"
+        title: "تسجيل الدخول الموحد (SSO) مع OpenID Connect"
     setting_instructions:
-      limit_self_registration: 'If enabled users can only register using this provider if the self registration setting allows for it.
-
-        '
+      limit_self_registration: "إذا فُعل، يمكن للمستخدمين التسجيل باستخدام هذا المزوّد فقط إذا سمح إعداد التسجيل الذاتي بذلك.\n"
     settings:
-      endpoint_url: Endpoint URL
-      metadata_none: I don't have this information
-      metadata_url: I have a discovery endpoint URL
+      endpoint_url: "رابط نقطة النهاية"
+      metadata_none: "ليس لدي هذه المعلومات"
+      metadata_url: "لدي رابط نقطة نهاية اكتشاف"
   plugin_openproject_openid_connect:
-    description: يضيف مزودي استراتيجية OmniAuth OpenID Connect إلى OpenProject.
-    name: OpenProject OpenID Connect
+    description: يضيف مزوّدي استراتيجية OmniAuth OpenID Connect إلى OpenProject.
+    name: "OpenProject OpenID Connect"
   provider:
     delete_warning:
-      delete_result_1: Remove the provider from the list of available providers.
-      delete_result_direct: This provider is marked as a direct login provider. The setting will be removed and users will no longer be redirected to the provider for login.
+      delete_result_1: "إزالة المزوّد من قائمة المزوّدين المتاحين."
+      delete_result_direct: "هذا المزوّد موسوم كمزوّد تسجيل دخول مباشر. سيُزال الإعداد ولن يُعاد توجيه المستخدمين إلى المزوّد لتسجيل الدخول بعد الآن."
       delete_result_user_count:
-        one: "%{count} user is currently still using this provider. They will need to be re-invited or logging in with another provider."
-        other: "%{count} users are currently still using this provider. They will need to be re-invited or logging in with another provider."
-        zero: No users are currently using this provider. No further action is required.
-      input_delete_confirmation_html: Enter the provider name %{name} to confirm deletion.
-      irreversible_notice: Deleting an SSO provider is an irreversible action.
-      provider_html: 'Are you sure you want to delete the SSO provider %{name}? Be aware, that this will:'
+        one: "%{count} مستخدم لا يزال يستخدم هذا المزوّد حاليًا. سيحتاج إلى إعادة دعوته أو تسجيل الدخول بمزوّد آخر."
+        other: "%{count} مستخدمين لا يزالون يستخدمون هذا المزوّد حاليًا. سيحتاجون إلى إعادة دعوتهم أو تسجيل الدخول بمزوّد آخر."
+        zero: "لا يوجد مستخدمون يستخدمون هذا المزوّد حاليًا. لا حاجة لأي إجراء إضافي."
+        two: "مستخدمان لا يزالان يستخدمان هذا المزوّد حاليًا. سيحتاجان إلى إعادة دعوتهما أو تسجيل الدخول بمزوّد آخر."
+        few: "%{count} مستخدمين لا يزالون يستخدمون هذا المزوّد حاليًا. سيحتاجون إلى إعادة دعوتهم أو تسجيل الدخول بمزوّد آخر."
+        many: "%{count} مستخدم لا يزال يستخدم هذا المزوّد حاليًا. سيحتاج إلى إعادة دعوته أو تسجيل الدخول بمزوّد آخر."
+      input_delete_confirmation_html: "أدخل اسم المزوّد %{name} لتأكيد الحذف."
+      irreversible_notice: "حذف مزوّد SSO إجراء لا يمكن التراجع عنه."
+      provider_html: "هل تريد حذف مزوّد SSO %{name}؟ انتبه، سيؤدي هذا إلى:"

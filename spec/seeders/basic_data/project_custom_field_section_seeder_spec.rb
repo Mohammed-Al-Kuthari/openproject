@@ -65,6 +65,11 @@ RSpec.describe BasicData::ProjectCustomFieldSectionSeeder do
       expect(seed_data.find_reference(:section_two)).to eq(created_status)
     end
 
+    it "does not mark sections built_in unless the seed row says so" do
+      expect(ProjectCustomFieldSection.find_by(name: "Project Attributes").built_in).to be(false)
+      expect(ProjectCustomFieldSection.find_by(name: "Project Attributes Two").built_in).to be(false)
+    end
+
     context "when seeding a second time" do
       subject(:second_seeder) { described_class.new(second_seed_data) }
 
@@ -81,6 +86,24 @@ RSpec.describe BasicData::ProjectCustomFieldSectionSeeder do
         expect(second_seed_data.find_reference(:section_two))
           .to eq(seed_data.find_reference(:section_two))
       end
+    end
+  end
+
+  context "with a default section explicitly flagged built_in in the seed data" do
+    let(:data_hash) do
+      YAML.load <<~SEEDING_DATA_YAML
+        project_custom_field_sections:
+          - reference: :default_section
+            name: Project attributes
+            position: 1
+            built_in: true
+      SEEDING_DATA_YAML
+    end
+
+    it "creates it marked built_in so its name localizes at display time" do
+      section = ProjectCustomFieldSection.find_by!(name: "Project attributes")
+      expect(section.built_in).to be(true)
+      expect(section.localized_name).to eq(I18n.t("admin.settings.project_custom_field_sections.label_default_section"))
     end
   end
 

@@ -92,9 +92,9 @@ export class OpNonWorkingDaysListComponent implements OnInit {
     initialView: 'listYear',
     contentHeight: 'auto',
     headerToolbar: {
-      right: '',
+      end: '',
       center: '',
-      left: 'prev,next,title',
+      start: 'prev,next,title',
     },
     events: this.calendarEventsFunction.bind(this),
     eventDidMount: (evt:CalendarViewEvent) => {

@@ -10,7 +10,7 @@
         test_selector: "project-custom-field-section-#{@project_custom_field_section.id}"
       )
     ) do |list|
-      list.with_header(title: @project_custom_field_section.name) do |header|
+      list.with_header(title: @project_custom_field_section.localized_name) do |header|
         header.with_action_button(
           tag: :a,
           href: enable_all_of_section_project_settings_project_custom_fields_path(

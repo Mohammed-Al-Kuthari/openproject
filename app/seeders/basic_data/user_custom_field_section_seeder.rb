@@ -32,6 +32,7 @@ module BasicData
     def seed_data!
       UserCustomFieldSection.create!(
         name: I18n.t("settings.user_custom_fields.label_default_section", locale: Setting.default_language),
+        built_in: true,
         position: 1,
         attribute_order: UserCustomFieldSection::BUILT_IN_ATTRIBUTES
       )

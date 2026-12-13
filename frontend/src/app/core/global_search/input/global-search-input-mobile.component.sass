@@ -18,7 +18,7 @@ $search-input-height-mobile: 36px
 
         .ng-clear-wrapper
           width: 40px
-          right: 0
+          inset-inline-end: 0
 
         .ng-select-bottom
           height: auto
@@ -32,7 +32,7 @@ $search-input-height-mobile: 36px
 
         .ng-value-container
           width: 0 !important
-          padding-left: 0.75rem !important
+          padding-inline-start: 0.75rem !important
 
         .ng-input
           height: 36px
@@ -50,6 +50,11 @@ $search-input-height-mobile: 36px
       color: var(--header-item-font-color)
       &:hover, &:focus, &:active
         text-decoration: none
+
+      // The arrow points back toward the inline start, so it flips in RTL
+      [dir=rtl] &
+        .icon-arrow-left1:before
+          content: "\f115"
 
     .top-menu-search--loading
       top: var(--header-height) + 1px

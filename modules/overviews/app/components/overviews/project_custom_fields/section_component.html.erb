@@ -6,7 +6,7 @@
         test_selector: "project-custom-field-section-#{@project_custom_field_section.id}"
       )
     ) do |section|
-      section.with_title { @project_custom_field_section.name }
+      section.with_title { @project_custom_field_section.localized_name }
 
       render(
         Overviews::ProjectCustomFields::ItemsComponent.new(

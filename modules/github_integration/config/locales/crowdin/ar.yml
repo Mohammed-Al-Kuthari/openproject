@@ -24,83 +24,75 @@ ar:
   activerecord:
     models:
       deploy_status_check:
-        zero: Deployment status checks
-        one: Deployment status check
-        two: Deployment status checks
-        few: Deployment status checks
-        many: Deployment status checks
-        other: Deployment status checks
+        zero: "فحوصات حالة النشر"
+        one: "فحص حالة نشر"
+        two: "فحصا حالة نشر"
+        few: "فحوصات حالة النشر"
+        many: "فحص حالة نشر"
+        other: "فحص حالة نشر"
       deploy_target:
-        zero: Deployment targets
-        one: Deployment target
-        two: Deployment targets
-        few: Deployment targets
-        many: Deployment targets
-        other: Deployment targets
+        zero: "أهداف النشر"
+        one: "هدف نشر"
+        two: "هدفا نشر"
+        few: "أهداف النشر"
+        many: "هدف نشر"
+        other: "هدف نشر"
       github_check_run:
-        zero: GitHub check runs
-        one: GitHub check run
-        two: GitHub check runs
-        few: GitHub check runs
-        many: GitHub check runs
-        other: GitHub check runs
+        zero: "عمليات فحص GitHub"
+        one: "عملية فحص GitHub"
+        two: "عمليتا فحص GitHub"
+        few: "عمليات فحص GitHub"
+        many: "عملية فحص GitHub"
+        other: "عملية فحص GitHub"
       github_pull_request:
-        zero: GitHub pull requests
-        one: GitHub pull request
-        two: GitHub pull requests
-        few: GitHub pull requests
-        many: GitHub pull requests
-        other: GitHub pull requests
+        zero: "طلبات سحب GitHub"
+        one: "طلب سحب GitHub"
+        two: "طلبا سحب GitHub"
+        few: "طلبات سحب GitHub"
+        many: "طلب سحب GitHub"
+        other: "طلب سحب GitHub"
       github_user:
-        zero: GitHub users
-        one: GitHub user
-        two: GitHub users
-        few: GitHub users
-        many: GitHub users
-        other: GitHub users
+        zero: "مستخدمو GitHub"
+        one: "مستخدم GitHub"
+        two: "مستخدما GitHub"
+        few: "مستخدمو GitHub"
+        many: "مستخدم GitHub"
+        other: "مستخدم GitHub"
   attributes:
-    additions_count: Number of additions
-    changed_files_count: Changed files
-    comments_count: Comments count
-    deletions_count: Number of deletions
-    github: GitHub identifier
-    github_app_owner_avatar_url: Owner avatar URL
-    github_avatar_url: Avatar URL
-    github_html_url: Pull Request URL
-    github_login: GitHub login
-    github_updated_at: Updated at
+    additions_count: "عدد الإضافات"
+    changed_files_count: "الملفات المتغيرة"
+    comments_count: "عدد التعليقات"
+    deletions_count: "عدد الحذوفات"
+    github: "معرّف GitHub"
+    github_app_owner_avatar_url: "رابط صورة المالك الرمزية"
+    github_avatar_url: "رابط الصورة الرمزية"
+    github_html_url: "رابط طلب السحب"
+    github_login: "تسجيل دخول GitHub"
+    github_updated_at: "حُدث في"
     host: المضيف
-    labels: Labels
-    repository: مستودع البيانات
-    review_comments_count: Review comments count
-  button_add_deploy_target: إضافة هدف النشر
-  label_deploy_target: نشر الهدف
-  label_deploy_target_new: نشر هدف جديد
-  label_deploy_target_plural: نشر الهدف
-  label_github_comment_user: GitHub actor
+    labels: "التسميات"
+    repository: المستودع
+    review_comments_count: "عدد تعليقات المراجعة"
+  button_add_deploy_target: "إضافة هدف نشر"
+  label_deploy_target: "هدف النشر"
+  label_deploy_target_new: "هدف نشر جديد"
+  label_deploy_target_plural: "أهداف النشر"
+  label_github_comment_user: "المستخدم المنفِّذ في GitHub"
   label_github_integration: التكامل مع GitHub
-  label_github_webhook_secret: Webhook secret
-  notice_deploy_target_created: نشر هدف تم إنشاؤه
-  notice_deploy_target_destroyed: تم حذف نشر الهدف
-  permission_introspection: قراءة تشغيل الإصدار الأساسي من OpenProject وبناء SHA
+  label_github_webhook_secret: "سر Webhook"
+  notice_deploy_target_created: "أُنشئ هدف النشر."
+  notice_deploy_target_destroyed: "حُذف هدف النشر."
+  permission_introspection: "قراءة إصدار نواة OpenProject قيد التشغيل وبصمة البناء SHA"
   permission_show_github_content: عرض محتوى GitHub
   plugin_openproject_github_integration:
-    description: Integrates OpenProject and GitHub for a better workflow
-    name: OpenProject GitHub Integration
-  project_module_github: GitHub
-  text_deploy_target_api_key_info: 'An OpenProject [API key](docs_url) belonging to a user who has the global introspection permission.
+    description: "يدمج OpenProject وGitHub لمسار عمل أفضل"
+    name: "OpenProject GitHub Integration"
+  project_module_github: "GitHub"
+  text_deploy_target_api_key_info: "[مفتاح API](docs_url) في OpenProject يعود لمستخدم لديه صلاحية الفحص الذاتي العام.\n"
+  text_deploy_target_type_info: 'حاليًا، لا ندعم سوى OpenProject نفسه.
 
     '
-  text_deploy_target_type_info: 'حتى الآن نحن ندعم OpenProject نفسه فقط.
-
-    '
-  text_github_comment_user_info: 'The OpenProject user whose API key must be used to authenticate incoming webhook requests. When set, requests authenticated with any other user''s credentials are rejected. This user also posts automated deploy-status comments on work packages. Defaults to the system user when not set.
-
-    '
-  text_github_webhook_secret_info: 'A secret token shared with GitHub when configuring the webhook. When set, OpenProject verifies the X-Hub-Signature-256 header on every incoming request, rejecting payloads that do not match. Leave blank to skip verification (not recommended).
-
-    '
-  text_github_webhook_secret_missing_warning: 'No webhook secret is configured. Any request to the GitHub webhook endpoint will be accepted without verification, which may allow unauthorized actors to forge events. It is strongly recommended to set a secret.
-
-    '
-  text_pull_request_deployed_to: "%{pr_link} deployed to %{deploy_target_link}"
+  text_github_comment_user_info: "مستخدم OpenProject الذي يجب استخدام مفتاح API الخاص به لمصادقة طلبات webhook الواردة. عند تعيينه، تُرفض الطلبات المصادق عليها ببيانات اعتماد أي مستخدم آخر. ينشر هذا المستخدم أيضًا تعليقات آلية عن حالة النشر على حزم العمل. عند عدم التعيين، يُستخدم مستخدم النظام.\n"
+  text_github_webhook_secret_info: "رمز سري مشترك مع GitHub عند تهيئة الـ webhook. عند تعيينه، يتحقق OpenProject من ترويسة X-Hub-Signature-256 في كل طلب وارد، رافضًا الحمولات غير المطابقة. اتركه فارغًا لتخطي التحقق (غير مستحسن).\n"
+  text_github_webhook_secret_missing_warning: "لم يُهيأ سر webhook. سيُقبل أي طلب إلى نقطة نهاية GitHub webhook دون تحقق، ما قد يسمح لجهات غير مصرح لها بتزوير الأحداث. يُستحسن بشدة تعيين سر.\n"
+  text_pull_request_deployed_to: "نُشر %{pr_link} إلى %{deploy_target_link}"

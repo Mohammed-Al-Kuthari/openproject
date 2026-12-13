@@ -3,392 +3,392 @@ ar:
   activerecord:
     attributes:
       llm_capability_verdict:
-        capability: Capability
-        model_id: Model
-        state: State
+        capability: "القدرة"
+        model_id: "النموذج"
+        state: "الحالة"
       llm_connection:
-        api_format: API format
-        api_key: API key
-        base_url: Host URL
-        default_chat_model: Default chat model
-        default_embedding_model: Default embedding model
-        env_fingerprint: Applied environment configuration
-        env_provisioned_at: Applied from the environment
-        llm_features_enabled: Enable LLMs for this instance
+        api_format: "تنسيق API"
+        api_key: "مفتاح API"
+        base_url: "عنوان URL للمضيف"
+        default_chat_model: "نموذج المحادثة الافتراضي"
+        default_embedding_model: "نموذج التضمين الافتراضي"
+        env_fingerprint: "بصمة إعداد البيئة"
+        env_provisioned_at: "طُبّق من البيئة في"
+        llm_features_enabled: "تفعيل نماذج LLM لهذه المنصة"
       llm_feature_binding:
-        feature_key: Feature
-        model: Model
-        semantic_index: Semantic Index
+        feature_key: "الميزة"
+        model: "النموذج"
+        semantic_index: "الفهرس الدلالي"
       llm_model:
-        admin_context_window: Context window
-        capability_function_calling: Tool calling
-        capability_reasoning: Reasoning
-        capability_structured_output: Structured output
-        capability_vision: Vision
-        display_name: Display name
-        manual: Entered by hand
-        raw_metadata: Metadata
-        external: Model name
+        admin_context_window: "نافذة السياق"
+        capability_function_calling: "استدعاء الأدوات"
+        capability_reasoning: "الاستدلال"
+        capability_structured_output: "المخرجات المهيكلة"
+        capability_vision: "الرؤية"
+        display_name: "الاسم المعروض"
+        manual: "أُدخل يدويًا"
+        raw_metadata: "البيانات الوصفية"
+        external: "اسم النموذج"
       semantic_index:
-        context_token_length: Context length
-        description: Description
-        embedding_vector_dimensions: Dimensions
-        llm_feature_bindings: Feature configuration
-        model: Model
-        state: Status
-        title: Display name
+        context_token_length: "طول السياق"
+        description: "الوصف"
+        embedding_vector_dimensions: "الأبعاد"
+        llm_feature_bindings: "إعداد الميزة"
+        model: "النموذج"
+        state: "الحالة"
+        title: "الاسم المعروض"
     errors:
       messages:
-        semantic_search_unavailable: is currently unavailable.
+        semantic_search_unavailable: "غير متاح حاليًا."
       models:
         llm_connection:
           attributes:
             api_format:
-              not_supported: needs credentials that OpenProject cannot store, such as a separate secret key or region.
+              not_supported: "يحتاج بيانات اعتماد لا يستطيع OpenProject تخزينها، مثل مفتاح سري منفصل أو منطقة."
             api_key:
-              invalid_api_key: was rejected by the LLM server.
+              invalid_api_key: "رفضه خادم LLM."
             base:
-              singleton: Only one LLM connection can be active.
+              singleton: "يمكن أن يكون اتصال LLM واحد فقط نشطًا."
             base_url:
-              cannot_be_connected_to: could not be reached. Please ensure the LLM server is running and reachable from OpenProject.
-              models_endpoint_missing: has no model list at this address, so the API key could not be verified either. Please check the URL, in particular that it includes the API version segment (for example https://example.com/v1).
-              not_openai_compatible: did not return a valid model list. Please ensure the URL points at an OpenAI-API-compatible endpoint, including the API version segment (for example https://example.com/v1).
-              request_timed_out: did not respond in time. Please ensure the LLM server is reachable and not overloaded.
-              ssl_error: could not be reached over a secure connection. Please check the LLM server's TLS certificate, or use an http:// URL if the server does not offer TLS.
-              ssrf_filtered: resolves to a blocked address. If the LLM server runs on an internal network, allow its IP via the %{env_name} environment variable.
+              cannot_be_connected_to: "تعذر الوصول إليه. يرجى التأكد من أن خادم LLM يعمل ويمكن الوصول إليه من OpenProject."
+              models_endpoint_missing: "لا يعرض قائمة نماذج على هذا العنوان، لذا تعذر التحقق من مفتاح API أيضًا. يرجى التحقق من عنوان URL، ولا سيما تضمينه مقطع إصدار API (مثل https://example.com/v1)."
+              not_openai_compatible: "لم يُرجع قائمة نماذج صالحة. يرجى التأكد من أن عنوان URL يشير إلى نقطة نهاية متوافقة مع OpenAI API، متضمنًا مقطع إصدار API (مثل https://example.com/v1)."
+              request_timed_out: "لم يستجب في الوقت المناسب. يرجى التأكد من أن خادم LLM قابل للوصول وغير مثقل."
+              ssl_error: "تعذر الوصول إليه عبر اتصال آمن. يرجى التحقق من شهادة TLS لخادم LLM، أو استخدام عنوان http:// إذا كان الخادم لا يوفر TLS."
+              ssrf_filtered: "يحل إلى عنوان محظور. إذا كان خادم LLM يعمل على شبكة داخلية، فاسمح بعنوان IP الخاص به عبر متغير البيئة %{env_name}."
             custom_headers:
-              invalid: must map header names to plain text values.
+              invalid: "يجب أن يربط أسماء الترويسات بقيم نصية عادية."
             default_chat_model_id:
-              cannot_chat: is an embedding model, according to the LLM server, and cannot be used for chat.
-              not_available: is not offered by the configured LLM server.
+              cannot_chat: "نموذج تضمين، وفقًا لخادم LLM، ولا يمكن استخدامه للمحادثة."
+              not_available: "لا يقدمه خادم LLM المكوّن."
             default_embedding_model_id:
-              cannot_embed: is known not to create embeddings, according to the LLM server.
-              not_available: is not offered by the configured LLM server.
+              cannot_embed: "معروف أنه لا ينشئ تضمينات، وفقًا لخادم LLM."
+              not_available: "لا يقدمه خادم LLM المكوّن."
             llm_features_enabled:
-              requires_connection: cannot be turned on before a connection has been configured.
+              requires_connection: "لا يمكن تفعيله قبل تهيئة اتصال."
         llm_feature_binding:
           attributes:
             feature_key:
-              not_registered: does not belong to a known AI feature.
+              not_registered: "لا ينتمي إلى ميزة ذكاء اصطناعي معروفة."
             model_id:
-              not_available: is not offered by the configured LLM server.
+              not_available: "لا يقدمه خادم LLM المكوّن."
             semantic_index:
-              not_for_chat_feature: only applies to features that create embeddings.
+              not_for_chat_feature: "ينطبق فقط على الميزات التي تنشئ تضمينات."
         llm_model:
           attributes:
             base:
-              configured_from_env: The environment configures this model as a default, so it cannot be removed or renamed here.
-              discovered: Only models entered by hand can be removed. The LLM server manages the models it reports.
+              configured_from_env: "تكوّن البيئة هذا النموذج كافتراضي، لذا لا يمكن إزالته أو إعادة تسميته هنا."
+              discovered: "يمكن إزالة النماذج المدخلة يدويًا فقط. يدير خادم LLM النماذج التي يبلغ عنها."
             external_id:
-              conflicting_capabilities: has capability assertions stored under it that conflict with those of this model.
+              conflicting_capabilities: "لديه تأكيدات قدرات مخزنة تحته تتعارض مع قدرات هذا النموذج."
         semantic_index:
           attributes:
             base:
-              active: The semantic index is active. Activate another semantic index first.
-              locked_while_indexing: cannot be changed while it is being indexed.
+              active: "الفهرس الدلالي نشط. فعّل فهرسًا دلاليًا آخر أولًا."
+              locked_while_indexing: "لا يمكن تغييره أثناء فهرسته."
             model_id:
-              not_offered: is not an embedding model offered by the configured LLM server.
+              not_offered: "ليس نموذج تضمين يقدمه خادم LLM المكوّن."
   admin:
     semantic_indexes:
       activate:
-        body_html: Semantic search will use <b>%{title}</b> immediately.
-        body_switch_html: Semantic search switches from <b>%{current}</b> to <b>%{title}</b> immediately. %{current} stays ready and can be reactivated.
-        button: Activate
-        confirm: Activate
-        success: '"%{title}" is now the active semantic index.'
-        title: Activate "%{title}"?
-      active: Active
+        body_html: "سيستخدم البحث الدلالي <b>%{title}</b> فورًا."
+        body_switch_html: "سيتحول البحث الدلالي من <b>%{current}</b> إلى <b>%{title}</b> فورًا. يبقى %{current} جاهزًا ويمكن إعادة تفعيله."
+        button: "تفعيل"
+        confirm: "تفعيل"
+        success: "\"%{title}\" هو الآن الفهرس الدلالي النشط."
+        title: "تفعيل \"%{title}\"؟"
+      active: "نشط"
       box:
-        empty_description: Create a new semantic index to make work packages findable by meaning.
-        empty_title: No semantic index yet
-        new: Semantic index
-        title: Semantic indexes
+        empty_description: "أنشئ فهرسًا دلاليًا جديدًا لجعل حزم العمل قابلة للعثور عليها بالمعنى."
+        empty_title: "لا يوجد فهرس دلالي بعد"
+        new: "فهرس دلالي"
+        title: "الفهارس الدلالية"
       destroy:
-        description: The semantic index and its settings will be removed. This cannot be undone.
-        heading: Delete %{title}?
-        title: Delete semantic index
+        description: "سيُزال الفهرس الدلالي وإعداداته. لا يمكن التراجع عن هذا."
+        heading: "حذف %{title}؟"
+        title: "حذف الفهرس الدلالي"
       dialog:
-        edit_title: Edit "%{title}"
-        new_title: New semantic index
+        edit_title: "تعديل \"%{title}\""
+        new_title: "فهرس دلالي جديد"
       form:
-        context_token_length_caption: Maximum number of tokens embedded per work package.
-        embedding_vector_dimensions_caption: Must match the selected model.
-        immutable: Model, context length and dimensions can't be changed after creation. Create a new semantic index to use different parameters.
-        model_caption: Only models known to create embeddings are offered.
-        option_unqualified: "%{model} (no longer eligible)"
+        context_token_length_caption: "الحد الأقصى لعدد الرموز المضمنة لكل حزمة عمل."
+        embedding_vector_dimensions_caption: "يجب أن يطابق النموذج المحدد."
+        immutable: "لا يمكن تغيير النموذج وطول السياق والأبعاد بعد الإنشاء. أنشئ فهرسًا دلاليًا جديدًا لاستخدام معاملات مختلفة."
+        model_caption: "تُعرض فقط النماذج المعروف أنها تنشئ تضمينات."
+        option_unqualified: "%{model} (لم يعد مؤهلًا)"
       indexing:
         failed_requests:
-          zero: "%{count} requests failed."
-          one: 1 request failed.
-          two: "%{count} requests failed."
-          few: "%{count} requests failed."
-          many: "%{count} requests failed."
-          other: "%{count} requests failed."
+          zero: "فشلت %{count} طلبات."
+          one: "فشل طلب واحد."
+          two: "فشل طلبان."
+          few: "فشلت %{count} طلبات."
+          many: "فشلت %{count} طلبًا."
+          other: "فشلت %{count} طلب."
         not_ready:
-          model_missing: The model %{model} is no longer offered by the connection.
-          no_connection: No active LLM connection is configured.
-          pgvector_missing: The pgvector extension is not installed. Install it and run the migrations again to start indexing.
-        progress: "%{percentage}% done"
+          model_missing: "النموذج %{model} لم يعد يقدمه الاتصال."
+          no_connection: "لم يتم تهيئة اتصال LLM نشط."
+          pgvector_missing: "امتداد pgvector غير مثبت. ثبّته وشغّل الترحيلات مجددًا لبدء الفهرسة."
+        progress: "اكتمل %{percentage}%"
       menu:
-        delete: Delete
-        locked_while_active: Cannot be deleted while it is active.
-        locked_while_indexing: Cannot be deleted while indexing.
+        delete: "حذف"
+        locked_while_active: "لا يمكن حذفه وهو نشط."
+        locked_while_indexing: "لا يمكن حذفه أثناء الفهرسة."
       start_indexing:
         button:
-          failed: Retry indexing
-          not_indexed: Start indexing
-          ready: Re-index
-        not_indexable: This semantic index is already being indexed.
-        started: Indexing of "%{title}" has started.
+          failed: "إعادة محاولة الفهرسة"
+          not_indexed: "بدء الفهرسة"
+          ready: "إعادة الفهرسة"
+        not_indexable: "هذا الفهرس الدلالي قيد الفهرسة بالفعل."
+        started: "بدأت فهرسة \"%{title}\"."
       states:
-        failed: Failed
-        indexing: Indexing
-        not_indexed: Not indexed
-        ready: Ready
+        failed: "فشلت"
+        indexing: "الفهرسة جارية"
+        not_indexed: "غير مفهرس"
+        ready: "جاهز"
       stop_indexing:
-        button: Stop
-        not_indexing: This semantic index is not being indexed.
-        stopped: Indexing of "%{title}" was stopped.
+        button: "إيقاف"
+        not_indexing: "هذا الفهرس الدلالي ليس قيد الفهرسة."
+        stopped: "أُوقفت فهرسة \"%{title}\"."
     llm_connections:
-      header_description: Connect OpenProject to an LLM server and review the models it offers.
+      header_description: "اربط OpenProject بخادم LLM وراجع النماذج التي يقدمها."
       delete_api_key:
-        configured_from_env: This connection is configured through the environment and cannot be changed here.
-        description: OpenProject will stop sending an API key with its requests. Features will keep working only if the server requires no authentication. You can enter a new key at any time.
-        heading: Remove the stored API key?
-        menu_label: Remove API key
-        success: The API key has been removed.
-        title: Remove API key
-      disabled_notice: LLM features are switched off for this instance. Switch them on here first.
+        configured_from_env: "هذا الاتصال مكوّن عبر البيئة ولا يمكن تغييره هنا."
+        description: "سيتوقف OpenProject عن إرسال مفتاح API مع طلباته. ستستمر الميزات في العمل فقط إذا لم يتطلب الخادم مصادقة. يمكنك إدخال مفتاح جديد في أي وقت."
+        heading: "إزالة مفتاح API المخزن؟"
+        menu_label: "إزالة مفتاح API"
+        success: "أُزيل مفتاح API."
+        title: "إزالة مفتاح API"
+      disabled_notice: "ميزات LLM معطلة لهذه المنصة. فعّلها هنا أولًا."
       disconnect:
-        configured_from_env: This connection is configured through the environment and cannot be changed here.
-        description: OpenProject will stop using the LLM server. AI features will be unavailable until you connect again.
-        heading: Disconnect from the LLM server?
-        keeps_bindings: 'The model chosen for each feature is kept: %{features}.'
-        keeps_models: The model list, including any models you added manually, is kept.
-        keeps_settings: The endpoint and API format are kept. Only the stored API key is removed.
-        menu_label: Disconnect
-        success: OpenProject has disconnected from the LLM server.
-        title: Disconnect
+        configured_from_env: "هذا الاتصال مكوّن عبر البيئة ولا يمكن تغييره هنا."
+        description: "سيتوقف OpenProject عن استخدام خادم LLM. ستكون ميزات الذكاء الاصطناعي غير متاحة حتى تتصل مجددًا."
+        heading: "قطع الاتصال بخادم LLM؟"
+        keeps_bindings: "يُحتفظ بالنموذج المختار لكل ميزة: %{features}."
+        keeps_models: "يُحتفظ بقائمة النماذج، بما فيها أي نماذج أضفتها يدويًا."
+        keeps_settings: "يُحتفظ بنقطة النهاية وتنسيق API. يُزال فقط مفتاح API المخزن."
+        menu_label: "قطع الاتصال"
+        success: "قطع OpenProject الاتصال بخادم LLM."
+        title: "قطع الاتصال"
       form:
-        api_format_caption: Which API the server speaks. Choose OpenAI for most gateways and self-hosted servers.
-        api_key_caption: The key OpenProject authenticates with. Leave blank if the server requires no authentication.
-        api_key_caption_discarded: The key you entered was not saved and is not shown again. Enter it once more to save it, or leave blank to keep the stored key.
-        api_key_caption_env: The key comes from the environment.
-        api_key_remove: Remove key
-        base_url_caption: The base URL of the server, for example https://example.com/v1.
-        env_applied: Applied from the environment on %{time}. Changed variables take effect the next time the database is seeded.
-        env_changed: The environment variables have changed since they were applied on %{time}. The values below stay in use until the database is seeded again.
-        env_pending: Environment variables configure this connection but have not been applied yet. The next database seed replaces the values below and locks this page.
-        label_connecting: Contacting the LLM server…
-        llm_features_enabled_caption: When turned off, all LLM-backed AI features stop working. The connection settings are kept.
-        server_description: Connect OpenProject to a server that speaks the %{api_format} API, so AI features can use it. The host URL below decides which server that is.
-        server_group: Server
+        api_format_caption: "أي API يتحدثه الخادم. اختر OpenAI لمعظم البوابات والخوادم المستضافة ذاتيًا."
+        api_key_caption: "المفتاح الذي يصادق به OpenProject. اتركه فارغًا إذا لم يتطلب الخادم مصادقة."
+        api_key_caption_discarded: "المفتاح الذي أدخلته لم يُحفظ ولن يُعرض مجددًا. أدخله مرة أخرى لحفظه، أو اتركه فارغًا للإبقاء على المفتاح المخزن."
+        api_key_caption_env: "المفتاح يأتي من البيئة."
+        api_key_remove: "إزالة المفتاح"
+        base_url_caption: "عنوان URL الأساسي للخادم، مثل https://example.com/v1."
+        env_applied: "طبّق من البيئة في %{time}. تسري المتغيرات المغيّرة في المرة التالية التي يُبذر فيها قاعدة البيانات."
+        env_changed: "تغيّرت متغيرات البيئة منذ تطبيقها في %{time}. تبقى القيم أدناه مستخدمة حتى تُبذر قاعدة البيانات مجددًا."
+        env_pending: "تكوّن متغيرات البيئة هذا الاتصال لكنها لم تُطبق بعد. سيستبدل بذر قاعدة البيانات التالي القيم أدناه ويقفل هذه الصفحة."
+        label_connecting: "جارٍ الاتصال بخادم LLM…"
+        llm_features_enabled_caption: "عند التعطيل، تتوقف جميع ميزات الذكاء الاصطناعي المدعومة بـ LLM عن العمل. تُحفظ إعدادات الاتصال."
+        server_description: "اربط OpenProject بخادم يتحدث API بتنسيق %{api_format}، لتتمكن ميزات الذكاء الاصطناعي من استخدامه. يحدد عنوان URL للمضيف أدناه أي خادم يكون."
+        server_group: "الخادم"
       tabs:
-        connection: Connection
-        features: Feature configuration
-        models: Models
+        connection: "الاتصال"
+        features: "إعداد الميزات"
+        models: "النماذج"
       update:
-        disabled: Saved. LLM features are switched off for this instance.
-        no_models: Saved, but no models are stored yet. Either the server offers no model list, or the endpoint is missing its API version segment (for example /v1). Refresh the list on the Models tab.
-        success: Successfully connected to the LLM server.
+        disabled: "حُفظ. ميزات LLM معطلة لهذه المنصة."
+        no_models: "حُفظ، لكن لم تُخزن نماذج بعد. إما أن الخادم لا يقدم قائمة نماذج، أو أن نقطة النهاية تفتقد مقطع إصدار API (مثل /v1). حدّث القائمة في تبويب النماذج."
+        success: "تم الاتصال بخادم LLM بنجاح."
     llm_feature_bindings:
-      dangling: "%{model} is no longer offered by the LLM server. This feature will not run until another model is selected."
+      dangling: "%{model} لم يعد يقدمه خادم LLM. لن تعمل هذه الميزة حتى يُختار نموذج آخر."
       form:
-        model_caption_ruled_out: Models known to lack a capability this feature needs are not offered.
-      inherit_with_default: Use the default (%{model})
-      inherit_without_default: Use the default (none set)
-      option_unqualified: "%{model} (no longer eligible for this feature)"
+        model_caption_ruled_out: "لا تُعرض النماذج المعروف أنها تفتقد قدرة تحتاجها هذه الميزة."
+      inherit_with_default: "استخدام الافتراضي (%{model})"
+      inherit_without_default: "استخدام الافتراضي (لم يُعيّن)"
+      option_unqualified: "%{model} (لم يعد مؤهلًا لهذه الميزة)"
       update:
-        model_incapable: The model for %{feature} has been saved, but the server just reported that it does not support %{capability}. Pick a different model, or assert the capability on the model if you know better.
-        success: The model for %{feature} has been saved.
+        model_incapable: "حُفظ النموذج لميزة %{feature}، لكن الخادم أبلغ للتو أنه لا يدعم %{capability}. اختر نموذجًا مختلفًا، أو أكّد القدرة على النموذج إذا كنت تعرف أفضل."
+        success: "حُفظ النموذج لميزة %{feature}."
     llm_health_status:
       create:
-        success: 'The checks have run: %{passed} passed, %{warnings} warnings, %{failures} failed.'
+        success: "أجريت الفحوصات: نجح %{passed}، وتحذيرات %{warnings}، وفشل %{failures}."
       create_health_status_report:
-        success: The checks have run.
+        success: "أجريت الفحوصات."
       show:
-        blankslate_description: Run the checks to find out whether OpenProject can reach the LLM server, whether it accepts the API key, and whether every AI feature has a usable model.
-        blankslate_heading: This connection has not been checked yet
-        download: Download report
-        last_check: Last checked %{datetime}.
-        run_checks: Run checks
-        running: Running checks...
-        summary: "%{passed} passed, %{warnings} warnings, %{failures} failed."
-        title: Health status
+        blankslate_description: "شغّل الفحوصات لمعرفة ما إذا كان OpenProject يستطيع الوصول إلى خادم LLM، وما إذا كان يقبل مفتاح API، وما إذا كانت كل ميزة ذكاء اصطناعي لديها نموذج قابل للاستخدام."
+        blankslate_heading: "لم يُفحص هذا الاتصال بعد"
+        download: "تنزيل التقرير"
+        last_check: "آخر فحص %{datetime}."
+        run_checks: "تشغيل الفحوصات"
+        running: "جارٍ تشغيل الفحوصات..."
+        summary: "نجح %{passed}، وتحذيرات %{warnings}، وفشل %{failures}."
+        title: "الحالة الصحية"
     llm_models:
-      configured_from_env: The environment configures this model as a default, so it cannot be removed or renamed here.
+      configured_from_env: "تكوّن البيئة هذا النموذج كافتراضي، لذا لا يمكن إزالته أو إعادة تسميته هنا."
       create:
-        success: "%{model} has been added."
+        success: "أُضيف %{model}."
       defaults:
-        chat_caption: Embedding models are not offered.
-        description: Used by AI features that do not choose a model themselves.
-        embedding_caption: Only models known to create embeddings are offered. [Read more](docs_url) about model types.
-        embedding_none: No model is known to create embeddings. If you know one does, open it in the list below and set its type to Embedding model.
-        embedding_option_unqualified: "%{model} (not known to create embeddings)"
-        heading: Default models
-        success: The default models have been saved.
+        chat_caption: "لا تُعرض نماذج التضمين."
+        description: "تستخدمه ميزات الذكاء الاصطناعي التي لا تختار نموذجًا بنفسها."
+        embedding_caption: "تُعرض فقط النماذج المعروف أنها تنشئ تضمينات. [اقرأ المزيد](docs_url) عن أنواع النماذج."
+        embedding_none: "لا يُعرف نموذج ينشئ تضمينات. إذا كنت تعرف واحدًا، افتحه في القائمة أدناه وعيّن نوعه إلى نموذج تضمين."
+        embedding_option_unqualified: "%{model} (غير معروف أنه ينشئ تضمينات)"
+        heading: "النماذج الافتراضية"
+        success: "حُفظت النماذج الافتراضية."
       destroy:
-        description: The model will no longer be offered to AI features.
-        description_bound: This model is currently used by %{features}. Those features will stop working until another model is selected.
-        heading: Remove %{model}?
-        success: "%{model} has been removed."
-        title: Remove model
+        description: "لن يُعرض النموذج بعد الآن على ميزات الذكاء الاصطناعي."
+        description_bound: "هذا النموذج مستخدم حاليًا من %{features}. ستتوقف تلك الميزات عن العمل حتى يُختار نموذج آخر."
+        heading: "إزالة %{model}؟"
+        success: "أُزيل %{model}."
+        title: "إزالة النموذج"
       edit:
-        description: Edit how OpenProject uses this model.
+        description: "حرّر كيفية استخدام OpenProject لهذا النموذج."
       form:
-        context_window: Context window
-        context_window_caption: How many tokens this model accepts. Leave blank if you do not know.
-        context_window_known: Leave blank to use %{value}, %{source}.
-        display_name_caption: An optional friendly name shown instead of the model id.
-        external_id_caption: The model name exactly as the server expects it.
-        model_type: Model type
-        model_type_caption: Chat models answer requests. Embedding models turn text into vectors for search. [Read more](docs_url).
-        model_type_chat: Chat model
-        model_type_embedding: Embedding model
-        model_type_unspecified: Not specified
-        state_inherited: Inherit from server (%{state})
-        state_supported: Supported
-        state_unsupported: Not supported
+        context_window: "نافذة السياق"
+        context_window_caption: "كم عدد الرموز التي يقبلها هذا النموذج. اتركه فارغًا إذا كنت لا تعرف."
+        context_window_known: "اتركه فارغًا لاستخدام %{value}، %{source}."
+        display_name_caption: "اسم مألوف اختياري يُعرض بدلًا من معرّف النموذج."
+        external_id_caption: "اسم النموذج تمامًا كما يتوقعه الخادم."
+        model_type: "نوع النموذج"
+        model_type_caption: "نماذج المحادثة تجيب عن الطلبات. نماذج التضمين تحول النص إلى متجهات للبحث. [اقرأ المزيد](docs_url)."
+        model_type_chat: "نموذج محادثة"
+        model_type_embedding: "نموذج تضمين"
+        model_type_unspecified: "غير محدد"
+        state_inherited: "وراثة من الخادم (%{state})"
+        state_supported: "مدعوم"
+        state_unsupported: "غير مدعوم"
       index:
-        add_model: Model
-        blank_description: The server reported no models. Refresh the list once the server is reachable, or add one by hand.
-        blank_title: No models available
-        context_window: Context window
-        filter_label: Filter models
-        identifier: Model
-        kind: Type
-        refresh: Refresh models
-        source: Source
-        source_discovered: Server
-        source_discovered_description: Reported by the server
-        source_manual: Manual
-        source_manual_description: Added manually by an administrator
-        source_withdrawn: Withdrawn
-        source_withdrawn_description: No longer reported by the server
-        stale_warning: The connection settings changed after the model list was last refreshed, so the list may be out of date. Refresh the models to be sure.
+        add_model: "النموذج"
+        blank_description: "لم يبلغ الخادم عن نماذج. حدّث القائمة بمجرد أن يصبح الخادم قابلًا للوصول، أو أضف واحدًا يدويًا."
+        blank_title: "لا توجد نماذج متاحة"
+        context_window: "نافذة السياق"
+        filter_label: "تصفية النماذج"
+        identifier: "النموذج"
+        kind: "النوع"
+        refresh: "تحديث النماذج"
+        source: "المصدر"
+        source_discovered: "الخادم"
+        source_discovered_description: "أبلغ عنه الخادم"
+        source_manual: "يدوي"
+        source_manual_description: "أضافه مدير يدويًا"
+        source_withdrawn: "مسحوب"
+        source_withdrawn_description: "لم يعد يبلغ عنه الخادم"
+        stale_warning: "تغيّرت إعدادات الاتصال بعد آخر تحديث لقائمة النماذج، لذا قد تكون القائمة قديمة. حدّث النماذج للتأكد."
       new:
-        description: Name a model this server can use but does not advertise, and describe what it can do.
-        title: Add a model
+        description: "سمِّ نموذجًا يستطيع هذا الخادم استخدامه لكنه لا يعلن عنه، وصف ما يستطيع فعله."
+        title: "إضافة نموذج"
       refresh:
-        failure: The model list could not be refreshed. Please check that the LLM server is still reachable.
-        success: The model list has been refreshed.
+        failure: "تعذر تحديث قائمة النماذج. يرجى التحقق من أن خادم LLM لا يزال قابلًا للوصول."
+        success: "حُدّثت قائمة النماذج."
       update:
-        success: "%{model} has been updated."
+        success: "حُدّث %{model}."
   attributes:
-    semantic_similarity: Similarity
-  label_search_by_meaning: Search by meaning
+    semantic_similarity: "التشابه"
+  label_search_by_meaning: "البحث بالمعنى"
   llm:
     api_formats:
-      anthropic: Anthropic
-      azure: Azure OpenAI
-      bedrock: AWS Bedrock
-      deepseek: DeepSeek
-      gemini: Google Gemini
-      gpustack: GPUStack
-      mistral: Mistral
-      ollama: Ollama
-      openai: OpenAI
-      openrouter: OpenRouter
-      perplexity: Perplexity
-      vertexai: Google Vertex AI
-      xai: xAI
+      anthropic: "Anthropic"
+      azure: "Azure OpenAI"
+      bedrock: "AWS Bedrock"
+      deepseek: "DeepSeek"
+      gemini: "Google Gemini"
+      gpustack: "GPUStack"
+      mistral: "Mistral"
+      ollama: "Ollama"
+      openai: "OpenAI"
+      openrouter: "OpenRouter"
+      perplexity: "Perplexity"
+      vertexai: "Google Vertex AI"
+      xai: "xAI"
     capabilities:
       embeddings:
-        label: Embeddings
+        label: "التضمينات"
       function_calling:
-        label: Tool calling
+        label: "استدعاء الأدوات"
       reasoning:
-        label: Reasoning
+        label: "الاستدلال"
       structured_output:
-        label: Structured output
+        label: "المخرجات المهيكلة"
       vision:
-        label: Vision
+        label: "الرؤية"
     context_window_sources:
-      registry: the figure published for this model
-      server: reported by the server
+      registry: "الرقم المنشور لهذا النموذج"
+      server: "أبلغ عنه الخادم"
     features:
       description_assistant:
-        caption: Runs the text actions users apply to work package descriptions, such as proofreading, rewriting and structuring.
-        caption_with_link: Runs the [text actions](text_actions_url) users apply to work package descriptions, such as proofreading, rewriting and structuring.
-        label: Text assistant
+        caption: "يشغّل إجراءات النص التي يطبقها المستخدمون على أوصاف حزم العمل، مثل التدقيق والإعادة الصياغة والهيكلة."
+        caption_with_link: "يشغّل [إجراءات النص](text_actions_url) التي يطبقها المستخدمون على أوصاف حزم العمل، مثل التدقيق والإعادة الصياغة والهيكلة."
+        label: "مساعد النصوص"
       semantic_search:
-        caption: Indexes work packages so they can be found by meaning rather than by keyword.
-        label: Semantic search
+        caption: "يفهرس حزم العمل لتكون قابلة للعثور عليها بالمعنى بدلًا من الكلمة المفتاحية."
+        label: "البحث الدلالي"
     health_checks:
       configuration:
-        api_format_supported: Endpoint format is usable
-        base_url_present: Endpoint is configured
-        credentials_present: API key is stored
-        enabled: Connection is switched on
-        feature_flag: AI features are switched on
-        header: Configuration
+        api_format_supported: "تنسيق نقطة النهاية قابل للاستخدام"
+        base_url_present: "نقطة النهاية مكوّنة"
+        credentials_present: "مفتاح API مخزن"
+        enabled: "الاتصال مفعّل"
+        feature_flag: "ميزات الذكاء الاصطناعي مفعّلة"
+        header: "التهيئة"
       errors:
-        api_key_missing: No API key is stored. This is only correct if the LLM server requires no authentication.
-        catalogue_never_fetched: The model list has never been retrieved from the server.
-        catalogue_stale: The model list was last retrieved on %{fetched_at} and may no longer match what the server offers.
-        catalogue_stale_settings: The connection settings changed after the model list was last refreshed. Refresh the models on the Models tab.
-        chat_failed: The server refused a request for %{model} with status %{status}.
-        connection_disabled: The connection is configured but switched off, so no feature will use it.
-        connection_error: The server could not be reached. Please ensure it is running and reachable from OpenProject.
-        default_model_missing: "%{model} is no longer offered by the server."
-        default_model_unset: No default model has been chosen on the Models tab, so features fall back to their own selection.
-        empty_completion: "%{model} answered with an empty message."
-        feature_flag_off: The LLM connection feature is switched off, so the connection is not used yet.
-        features_incapable: "%{features} cannot run, because the chosen model does not provide: %{capabilities}."
-        features_model_missing: "%{features} point at a model the server no longer offers."
-        features_unbound: "%{features} have no model chosen yet."
-        invalid_api_key: The server rejected the stored API key.
-        model_not_served: The server has no route for %{model} (404). Check that the model is still offered to your account and that the host URL includes the API version segment.
-        models_endpoint_missing: The server has no model list at this address, so the API key could not be verified either. Check that the URL includes the API version segment (for example https://example.com/v1).
-        no_model_to_test: No model is available to test with. Add a model or choose a default first.
-        no_models: The server does not publish a model list. Either it does not offer one, or the endpoint is missing its API version segment. Models can be added manually; the inference check is what proves the endpoint is right.
-        no_models_endpoint: The server does not offer a model list, so the API key could not be verified. Run the inference check to verify it.
-        not_configured: No endpoint has been configured.
-        not_openai_compatible: The endpoint did not return a valid model list. Please ensure it points at an OpenAI-API-compatible endpoint, including the API version segment.
-        request_timed_out: The server did not respond in time.
-        semantic_index_model_missing: The active semantic index "%{title}" was built with %{model}, which the server no longer offers. Activate another semantic index to keep search by meaning working.
-        server_error: The server responded with status %{status}.
-        ssrf_filtered: The endpoint resolves to a blocked address.
-        unsupported_api_format: "%{api_format} needs credentials that OpenProject cannot store."
+        api_key_missing: "لا يوجد مفتاح API مخزن. هذا صحيح فقط إذا لم يتطلب خادم LLM مصادقة."
+        catalogue_never_fetched: "لم تُسترجع قائمة النماذج من الخادم قط."
+        catalogue_stale: "استُرجعت قائمة النماذج آخر مرة في %{fetched_at} وقد لا تطابق ما يقدمه الخادم بعد الآن."
+        catalogue_stale_settings: "تغيّرت إعدادات الاتصال بعد آخر تحديث لقائمة النماذج. حدّث النماذج في تبويب النماذج."
+        chat_failed: "رفض الخادم طلبًا لـ %{model} بالحالة %{status}."
+        connection_disabled: "الاتصال مكوّن لكنه معطّل، لذا لن تستخدمه أي ميزة."
+        connection_error: "تعذر الوصول إلى الخادم. يرجى التأكد من أنه يعمل ويمكن الوصول إليه من OpenProject."
+        default_model_missing: "%{model} لم يعد يقدمه الخادم."
+        default_model_unset: "لم يُختر نموذج افتراضي في تبويب النماذج، لذا ترجع الميزات إلى اختيارها الخاص."
+        empty_completion: "أجاب %{model} برسالة فارغة."
+        feature_flag_off: "ميزة اتصال LLM معطلة، لذا الاتصال غير مستخدم بعد."
+        features_incapable: "لا يمكن تشغيل %{features}، لأن النموذج المختار لا يوفر: %{capabilities}."
+        features_model_missing: "تشير %{features} إلى نموذج لم يعد الخادم يقدمه."
+        features_unbound: "لم يُختر نموذج لـ %{features} بعد."
+        invalid_api_key: "رفض الخادم مفتاح API المخزن."
+        model_not_served: "لا يملك الخادم مسارًا لـ %{model} (404). تحقق من أن النموذج لا يزال مقدمًا لحسابك وأن عنوان URL للمضيف يتضمن مقطع إصدار API."
+        models_endpoint_missing: "لا يملك الخادم قائمة نماذج على هذا العنوان، لذا تعذر التحقق من مفتاح API أيضًا. تحقق من أن عنوان URL يتضمن مقطع إصدار API (مثل https://example.com/v1)."
+        no_model_to_test: "لا يوجد نموذج متاح للاختبار به. أضف نموذجًا أو اختر افتراضيًا أولًا."
+        no_models: "الخادم لا ينشر قائمة نماذج. إما أنه لا يقدم واحدة، أو أن نقطة النهاية تفتقد مقطع إصدار API. يمكن إضافة النماذج يدويًا؛ فحص الاستدلال هو ما يثبت صحة نقطة النهاية."
+        no_models_endpoint: "الخادم لا يقدم قائمة نماذج، لذا تعذر التحقق من مفتاح API. شغّل فحص الاستدلال للتحقق منه."
+        not_configured: "لم تُكوّن نقطة نهاية."
+        not_openai_compatible: "لم تُرجع نقطة النهاية قائمة نماذج صالحة. يرجى التأكد من أنها تشير إلى نقطة نهاية متوافقة مع OpenAI API، متضمنة مقطع إصدار API."
+        request_timed_out: "لم يستجب الخادم في الوقت المناسب."
+        semantic_index_model_missing: "بُني الفهرس الدلالي النشط \"%{title}\" بـ %{model}، الذي لم يعد الخادم يقدمه. فعّل فهرسًا دلاليًا آخر لإبقاء البحث بالمعنى يعمل."
+        server_error: "استجاب الخادم بالحالة %{status}."
+        ssrf_filtered: "تحل نقطة النهاية إلى عنوان محظور."
+        unsupported_api_format: "%{api_format} يحتاج بيانات اعتماد لا يستطيع OpenProject تخزينها."
       features:
-        active_semantic_index_intact: The active semantic index still has its model
-        bindings_resolvable: Every feature has a usable model
-        header: AI features
+        active_semantic_index_intact: "الفهرس الدلالي النشط لا يزال يملك نموذجه"
+        bindings_resolvable: "كل ميزة لديها نموذج قابل للاستخدام"
+        header: "ميزات الذكاء الاصطناعي"
       inference:
-        chat_round_trip: The server answers a request
-        header: Inference
+        chat_round_trip: "الخادم يجيب عن طلب"
+        header: "الاستدلال"
       models:
-        catalogue_fresh: Model list is up to date
-        catalogue_present: Models are available
-        default_chat_model: Default chat model
-        default_embedding_model: Default embedding model
-        header: Models
+        catalogue_fresh: "قائمة النماذج محدثة"
+        catalogue_present: "النماذج متاحة"
+        default_chat_model: "نموذج المحادثة الافتراضي"
+        default_embedding_model: "نموذج التضمين الافتراضي"
+        header: "النماذج"
       server:
-        credentials_accepted: The server accepts the API key
-        header: Server
-        reachable: The server can be reached
+        credentials_accepted: "الخادم يقبل مفتاح API"
+        header: "الخادم"
+        reachable: "يمكن الوصول إلى الخادم"
     health_report_kinds:
-      full: Full check, including an inference request.
-      without_inference: Checked without an inference request, as the scheduled check does. Run the checks to include one.
+      full: "فحص كامل، متضمنًا طلب استدلال."
+      without_inference: "فُحص دون طلب استدلال، كما يفعل الفحص المجدول. شغّل الفحوصات لتضمين واحد."
     model_kinds:
-      chat: Chat
-      embedding: Embedding
+      chat: "محادثة"
+      embedding: "تضمين"
     pgvector:
-      admin_check: Database extension pgvector enabled (optional)
-      unavailable: Semantic search is unavailable because the pgvector extension is not set up in the database. Install pgvector for PostgreSQL and run the database migrations again. [Learn more](docs_url)
+      admin_check: "امتداد قاعدة البيانات pgvector مفعّل (اختياري)"
+      unavailable: "البحث الدلالي غير متاح لأن امتداد pgvector غير معد في قاعدة البيانات. ثبّت pgvector لـ PostgreSQL وشغّل ترحيلات قاعدة البيانات مجددًا. [اعرف المزيد](docs_url)"
     verdict_states:
-      supported: supported
-      unknown: not verified
-      unsupported: not supported
+      supported: "مدعوم"
+      unknown: "غير متحقق منه"
+      unsupported: "غير مدعوم"
   llm_connections:
     side_panel:
       health_status_component:
-        last_check: Last checked %{datetime}.
-        never_checked: This connection has not been checked yet.
-        open_report: Open full health report
-        run_checks: Run checks now
-        running: Running checks...
-        title: Health status
+        last_check: "آخر فحص %{datetime}."
+        never_checked: "لم يُفحص هذا الاتصال بعد."
+        open_report: "فتح تقرير الحالة الصحية الكامل"
+        run_checks: "تشغيل الفحوصات الآن"
+        running: "جارٍ تشغيل الفحوصات..."
+        title: "الحالة الصحية"
   menus:
     admin:
-      llm_connection: LLM settings
+      llm_connection: "إعدادات LLM"

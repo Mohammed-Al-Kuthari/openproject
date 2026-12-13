@@ -1,0 +1,3538 @@
+//-- copyright
+// OpenProject is an open source project management software.
+// Copyright (C) the OpenProject GmbH
+//
+// This program is free software; you can redistribute it and/or
+// modify it under the terms of the GNU General Public License version 3.
+//
+// See COPYRIGHT and LICENSE files for more details.
+//++
+
+// -------------------- RTL (Right-to-Left) Support --------------------
+// Applied when the server renders dir="rtl" on <html>
+// (Arabic, Farsi, Hebrew, Central Kurdish, Urdu locales).
+//
+// Grid and flex layouts mirror automatically with `direction: rtl`.
+// This file fixes what does NOT flip on its own:
+// physical borders, physical paddings/margins, floats, fixed
+// positioning, explicit text-align, directional icons, and
+// components whose JavaScript measures in LTR coordinates.
+
+[dir="rtl"]
+  // Preserve Arabic ligatures and avoid distorted spacing
+  font-feature-settings: "liga" 1, "calt" 1
+  letter-spacing: normal
+
+  // -------------------- Text alignment --------------------
+  // Explicit LTR alignments in the base styles need a flip.
+  // Everything inheriting `start` already follows the direction.
+  #content,
+  .op-breadcrumb,
+  .op-toast,
+  .form--label,
+  .generic-table--header,
+  .op-tab-row--link
+    text-align: right
+
+  // -------------------- Main menu --------------------
+  // The menu column moves to the right automatically (CSS grid),
+  // but its separator border and accent borders are physical.
+  .main-menu
+    border-right-style: none
+    border-left-style: solid
+    border-left-width: var(--main-menu-border-width)
+    border-left-color: var(--main-menu-border-color)
+
+  // Selected menu item: physical 5px left accent border
+  .main-menu--children li a.selected,
+  .main-menu--children li a.selected + a,
+  .main-menu--children li > a.selected,
+  #main-menu ul ul.main-menu--children > li > a.selected
+    border-left: 1px solid var(--main-menu-bg-selected-border) !important
+    border-right: 5px solid var(--main-menu-bg-selected-background) !important
+    padding-left: 0
+    padding-right: 8px
+
+  // Hovered main item: same physical accent, from the hover mixin
+  .main-menu--children li a:not(.Button):not(.TreeViewItemContent):hover,
+  .main-menu--children li a:not(.Button):not(.TreeViewItemContent):focus,
+  .main-menu--children li a:not(.Button):not(.TreeViewItemContent):active,
+  .main-menu--children li > a:not(.Button):hover,
+  .main-menu--children li > a:not(.Button):focus,
+  .main-menu--children li > a:not(.Button):active,
+  .main-menu--children li > a:hover,
+  .main-menu--children li > a:focus,
+  .main-menu--children li > a:active
+    border-width: 1px 5px 1px 1px
+    padding-left: 0
+    padding-right: 8px
+
+  // Section headers inside the menu use a physical left indent
+  .main-menu--segment-header
+    padding-left: 0
+    padding-right: var(--hierarchy-span-width)
+
+  // "Back to project" arrow floats left in LTR
+  .main-menu--children-menu-header
+    .main-menu--arrow-left-to-project:not(.Button)
+      float: right
+
+  // Menu resizer: fixed physical position at the menu's left edge in LTR
+  .main-menu--resizer
+    left: auto
+    right: calc(var(--main-menu-width) - 0.25rem)
+
+    .main-menu--navigation-toggler
+      margin-left: 0
+      margin-right: -0.75rem
+
+  // -------------------- Tree menu (pages hierarchy) --------------------
+  // Selectors match the base rules part-for-part: the #main-menu-qualified
+  // parts carry an ID and would otherwise beat these overrides.
+  #main-menu ul ul.main-menu--children ul.pages-hierarchy .tree-menu--item.-selected,
+  div.wiki ul.pages-hierarchy .tree-menu--item.-selected,
+  .pages-hierarchy .tree-menu--item.-selected
+    border-left: none
+    border-right: 5px solid var(--main-menu-bg-selected-background)
+
+  #main-menu ul ul.main-menu--children ul.pages-hierarchy .tree-menu--item.-selected .tree-menu--title,
+  div.wiki ul.pages-hierarchy .tree-menu--item.-selected .tree-menu--title,
+  .pages-hierarchy .tree-menu--item.-selected .tree-menu--title
+    padding-left: 0
+    padding-right: 7px
+
+  #main-menu ul ul.main-menu--children ul.pages-hierarchy .tree-menu--hierarchy-indicator-icon,
+  div.wiki ul.pages-hierarchy .tree-menu--hierarchy-indicator-icon,
+  .pages-hierarchy .tree-menu--hierarchy-indicator-icon
+    padding-right: 0
+    padding-left: 10px
+
+  #main-menu ul ul.main-menu--children ul.pages-hierarchy.-with-hierarchy .-with-hierarchy,
+  div.wiki ul.pages-hierarchy.-with-hierarchy .-with-hierarchy,
+  .pages-hierarchy.-with-hierarchy .-with-hierarchy
+    padding-left: 0
+    padding-right: 22px
+
+  .pages-hierarchy
+
+    // Collapsed hierarchy arrow points right in LTR; mirror it
+    .-hierarchy-collapsed
+      > .tree-menu--item > .tree-menu--hierarchy-span > .tree-menu--hierarchy-indicator > .tree-menu--hierarchy-indicator-icon
+        @extend .icon-arrow-left2 !optional
+
+  // -------------------- Breadcrumbs --------------------
+  .op-breadcrumb
+    direction: rtl
+
+  // -------------------- Forms --------------------
+  .form--field
+    .form--field-container
+      direction: rtl
+
+  // -------------------- Tables --------------------
+  .generic-table,
+  table.list
+    direction: rtl
+
+    td, th
+      text-align: right
+
+  // -------------------- Buttons: physical icon/text gap --------------------
+  .button--icon + .button--text,
+  .button--text + .button--icon,
+  .op-icon--wrapper + .button--text,
+  .button--text + .op-icon--wrapper
+    // Same gap as $button--text-icon-spacing (0.65em), mirrored
+    margin: 0 0.65em 0 0
+
+  // -------------------- Flash messages / toasts --------------------
+  .op-toast
+    direction: rtl
+
+    // Icon pseudo-element is pinned with a physical left offset
+    &.-success:not(.toast-icon)::before,
+    &.-error:not(.toast-icon)::before,
+    &.-warning:not(.toast-icon)::before,
+    &.-info:not(.toast-icon)::before,
+    &.toast-icon::before,
+    &.-loading::before
+      left: auto
+      right: 0.625rem
+
+    // Close button sits at the physical far corner
+    .op-toast--close
+      right: auto
+      left: 0.5rem
+
+    // Action buttons: physical top-right gap in LTR
+    & .button
+      margin: 0.625rem 0 0 0.625rem
+
+  // Truncation warning inside table rows offsets from the text-start side
+  tr.entry.truncation-warning td div.op-toast
+    margin-left: 0
+    margin-right: 24px
+
+  // -------------------- Markdown content (primer markdown-body) --------------------
+  // List indentation, quote bars, footnotes and heading anchors follow the
+  // text direction. Author-chosen alignment (img[align=...], span.float-*,
+  // span.align-*) keeps its physical meaning and is deliberately NOT flipped.
+  .markdown-body
+    ul, ol
+      padding-left: 0
+      padding-right: 2em
+
+    blockquote
+      border-left: none
+      border-right: .25em solid var(--borderColor-default, var(--color-border-default))
+
+    // Heading anchor link parks outside the heading's text-start edge
+    .anchor
+      float: right
+      padding-right: 0
+      padding-left: var(--base-size-4)
+      margin-left: 0
+      margin-right: -20px
+
+    summary h1, summary h2, summary h3, summary h4, summary h5, summary h6
+      .anchor
+        margin-left: 0
+        margin-right: -40px
+
+    .footnotes
+      ol
+        padding-left: 0
+        padding-right: var(--base-size-16)
+
+        ul
+          padding-left: 0
+          padding-right: var(--base-size-16)
+
+      li:target::before
+        left: calc(var(--base-size-8)*-1)
+        right: calc(var(--base-size-24)*-1)
+
+    // CSV preview: data aligns to text-start, row numbers to the far side
+    .csv-data
+      td, th
+        text-align: right
+
+      .blob-num
+        text-align: left
+
+  // OpenProject's own ng-select overrides with physical offsets
+  .wp-new-top-row .wp-new-top-row--type ng-select,
+  .wp-new-top-row .work-packages--type-selector
+    margin-left: 0
+    margin-right: 5px
+
+  .projects-autocomplete-with-search-icon
+    ng-select:not(.ng-select-multiple) input
+      margin-left: 0
+      margin-right: 18px
+
+    ng-select .ng-select-container:before
+      padding-left: 0
+      padding-right: 10px
+
+  // -------------------- spot-list --------------------
+  // Floating actions pin to the trailing edge; the fade gradient mirrors.
+  .spot-list--item-floating-actions
+    right: auto
+    left: 0
+    background: linear-gradient(-90deg, rgba(var(--body-background), 0) 0%, var(--body-background) 1rem)
+
+    > .spot-link:not(:first-child)
+      margin-left: 0
+      margin-right: 0.5rem
+
+  .spot-list--item-title
+    margin-right: 0
+    margin-left: auto
+
+    &:not(:first-child),
+    :not(:first-child)
+      margin-left: 0
+      margin-right: 0.5rem
+
+  .spot-list--item-remove
+    margin-left: 0
+    margin-right: 0.5rem
+
+  // Nested item indentation mirrors (base loops the same selectors).
+  $rtl-item-list: ""
+  @for $i from 0 through 10
+    $rtl-item-list: $rtl-item-list + " .spot-list--item"
+
+    #{$rtl-item-list} .spot-list--item-action
+      padding-left: 0
+      padding-right: #{$i + 1}rem
+
+  // -------------------- generic-table --------------------
+  // Default cell alignment follows direction. .-right marks numeric/
+  // edge-aligned columns; in RTL the aligned edge mirrors to the left
+  // (Arabic spreadsheet convention), so it becomes text-align: left below.
+  table.generic-table
+    thead th
+      text-align: right
+
+    tbody
+      th[scope=row],
+      td
+        text-align: right
+
+        &.-contains-avatar .wp-table--cell-container
+          padding-right: 0
+          padding-left: 35px
+
+        &.buttons
+          text-align: left
+
+  .generic-table--sort-header-outer
+    padding: 0 6px 0 12px
+
+  .generic-table--header--error-indicator,
+  .generic-table--sort-header--error-indicator
+    margin-left: 0
+    margin-right: var(--base-size-8)
+
+  .generic-table--header > op-icon,
+  .generic-table--sort-header > op-icon
+    padding-left: 0
+    padding-right: 15px
+
+  .generic-table--header #startDate,
+  .generic-table--sort-header #startDate
+    margin-left: 0
+    margin-right: 1.5rem
+
+  .generic-table--no-results-container
+    padding: 14px 36px 14px 14px
+
+    > i
+      margin: 1px -24px 0 0
+
+  .tablesorter-headerDesc .generic-table--sort-header span:after,
+  .tablesorter-headerAsc .generic-table--sort-header span:after
+    margin-left: 0
+    margin-right: 5px
+
+  // Workflow matrix (admin): mirrored turned headers
+  #workflow_matrix .workflow-table.generic-table
+    margin-left: 0
+    margin-right: 30px
+
+    td:first-child:not(:has(.workflow-table--turned-header)),
+    th:first-child
+      left: auto
+      right: -1rem
+
+    tbody span.workflow-table--turned-header
+      left: auto
+      right: 0
+      transform-origin: 100% 0
+      transform: rotate(-270deg) translateX(50%)
+
+  // Workflow sticky chrome mirrors
+  turbo-frame#workflow-table sub-header
+    left: auto
+    right: 0
+
+  #workflow_summary
+    td:first-child:not(:has(.workflow-table--turned-header)),
+    th:first-child
+      left: auto
+      right: 0
+
+  .workflow-table--pinned-save-bar .workflow-save-bar
+    left: 0
+    right: var(--main-menu-width)
+
+  // -------------------- Reporting group-by chevrons --------------------
+  // The selected-element "ribbon" is built from CSS triangles: a :before
+  // tail tab behind the inline-start edge and an :after arrowhead past the
+  // inline-end edge. Both mirror.
+  .group-by--selected-element
+    margin-left: 0
+    margin-right: 18px
+    padding-left: 0
+    padding-right: 14px
+
+    &:after,
+    &:before
+      border-width: 30px 14px 30px 0
+
+    &:after
+      left: auto
+      right: 100%
+      border-color: rgba(118, 118, 118, 0)
+      border-left-color: rgba(118, 118, 118, 0)
+      border-right-color: rgba(118, 118, 118, 1)
+
+    &:before
+      left: auto
+      right: -14px
+      border-color: rgba(118, 118, 118, 1)
+      border-left-color: rgba(118, 118, 118, 1)
+      border-right-color: rgba(118, 118, 118, 0)
+
+    &:hover:after
+      border-color: rgba(52, 147, 179, 0)
+      border-left-color: rgba(52, 147, 179, 0)
+      border-right-color: rgba(52, 147, 179, 1)
+
+    &:hover:before
+      border-color: rgba(52, 147, 179, 1)
+      border-left-color: rgba(52, 147, 179, 1)
+      border-right-color: rgba(52, 147, 179, 0)
+
+  .group-by--remove
+    padding: 0 5px 0 0
+
+  .group-by--caption:after
+    left: auto
+    right: 100%
+    border-color: rgba(75, 75, 75, 0)
+    border-left-color: rgba(75, 75, 75, 0)
+    border-right-color: #4B4B4B
+    border-width: 30px 14px 30px 0
+
+  @media only screen and (max-width: $breakpoint-sm)
+    .group-by--selected-element
+      padding-left: 0
+      padding-right: 7px
+
+      &:before,
+      &:after
+        border-width: 18px 14px 18px 0
+
+      &:first-of-type:before
+        left: auto
+        right: 0
+
+  // -------------------- Work packages split/full view --------------------
+  .router--work-packages-partitioned-split-view:not(.router--work-packages-partitioned-split-view-details):not(.router--work-packages-partitioned-split-view-new),
+  .router--work-packages-base.router--work-packages-partitioned-split-view-details #content:has(#content-bodyRight > *),
+  .router--work-packages-base.router--work-packages-partitioned-split-view-new #content:has(#content-bodyRight > *)
+    #content-bodyRight .toolbar-container,
+    #content-body .toolbar-container,
+    #content-header .toolbar-container
+      padding-right: 0
+      padding-left: 16px
+
+    #content-bodyRight .work-packages--filters-optional-container,
+    #content-body .work-packages--filters-optional-container,
+    #content-header .work-packages--filters-optional-container
+      margin-right: 0
+      margin-left: 16px
+
+  // Same paddings for the full view exist only at >= 543px in the base
+  @media screen and (min-width: 543px)
+    .router--work-packages-full-view:not(.router--work-packages-full-create)
+      #content-bodyRight .toolbar-container,
+      #content-body .toolbar-container,
+      #content-header .toolbar-container
+        padding-right: 0
+        padding-left: 16px
+
+      #content-bodyRight .work-packages--filters-optional-container,
+      #content-body .work-packages--filters-optional-container,
+      #content-header .work-packages--filters-optional-container
+        margin-right: 0
+        margin-left: 16px
+
+  body.router--work-packages-partitioned-split-view-details .work-packages-partitioned-page--content-right,
+  body.router--work-packages-partitioned-split-view-new .work-packages-partitioned-page--content-right
+    border-left: none
+    border-right: 2px solid var(--borderColor-default)
+
+  @media screen and (max-width: 1279px), print
+    .router--work-packages-base.router--work-packages-full-view .work-packages--show-view ul#toolbar-items li .wp-create-button .dropdown
+      left: auto !important
+      right: 0 !important
+
+  @media screen and (max-width: 543px)
+    .router--work-packages-partitioned-split-view
+      .toolbar-container,
+      .work-packages--filters-optional-container,
+      .op-breadcrumbs
+        margin-left: 0
+        margin-right: 15px
+
+      #wrapper .hidden-navigation .op-breadcrumbs
+        margin-left: 0
+        margin-right: 45px
+
+  // -------------------- Activity journals --------------------
+  .journal
+    clear: right
+
+    .profile-wrap
+      float: right
+      left: auto
+      right: 0
+
+    h4
+      padding-right: 0
+      padding-left: 5px
+
+      .history-id
+        float: left
+
+    .wiki
+      margin-left: 0
+      margin-right: 50px
+
+    .contextual a
+      float: right
+      margin-left: 0
+      margin-right: 5px
+
+  ul.journal-attributes
+    margin-left: 0
+    margin-right: 75px
+
+  // The vertical stem line of the activities tab runs on the other side
+  @media screen and (min-width: 1279px)
+    .work-packages-activities-tab-journals-index-component--stem-connection
+      margin-left: 0
+      margin-right: 19px
+      border-left: none
+      border-right: var(--borderWidth-thin, 1px) solid var(--borderColor-default)
+
+  .work-packages-activities-tab-journals-item-component-details--journal-details-container
+    margin-left: 0
+    margin-right: 19px
+
+  .work-packages-activities-tab-journals-item-component-details--journal-details-header-container
+    margin-left: 0
+    margin-right: -14px
+
+  .work-packages-activities-tab-journals-item-component-details--journal-detail-stem-line::before
+    left: auto
+    right: 0
+
+  @media screen and (max-width: 1279px)
+    [data-work-packages--activities-tab--index-sorting-value=desc] .work-packages-activities-tab-journals-item-component-details--journal-details-container[data-initial=true]
+      border-right: none !important
+
+  // Base rule is outside any @media, so this override stays outside too.
+  [data-work-packages--activities-tab--index-sorting-value=desc] #work-packages-activities-tab-journals-lazy-index-component-pages > :last-child > :last-child > :last-child .work-packages-activities-tab-journals-item-component-details--journal-details-container:has(.empty-line)
+    border-right: none !important
+
+
+  // Forum and revision stems use the same 19px offset pattern
+  .op-forum-post-stem,
+  .work-packages-activities-tab-revision-component--stem-line
+    margin-left: 0
+    margin-right: 19px
+
+  // -------------------- Lists --------------------
+  #content
+    ul, ol
+      padding-left: 0
+      padding-right: 40px
+
+  // -------------------- Input fields --------------------
+  input[type="text"],
+  input[type="email"],
+  input[type="password"],
+  input[type="search"],
+  input[type="number"],
+  input[type="url"],
+  textarea
+    direction: rtl
+
+  // -------------------- Checkboxes & radios --------------------
+  input[type="checkbox"],
+  input[type="radio"]
+    margin-left: 0.5rem
+    margin-right: 0
+
+  // -------------------- Gantt chart / timeline --------------------
+  // The timeline positions bars with absolute `left` values and its
+  // scrolling uses LTR scrollLeft semantics. Keep the timeline LTR
+  // inside the RTL UI so JS measurements stay valid.
+  .work-packages-tabletimeline--timeline-side,
+  .wp-table-timeline--outer,
+  .wp-table-timeline--container,
+  .wp-table-timeline--body
+    direction: ltr
+
+  // -------------------- Selected menu accent --------------------
+  // Base rules pin a 5px accent to border-left; mirror it.
+  // (my-account/admin side menus use .main-menu .main-menu-item a.selected)
+  .main-item-wrapper a:not(.Button):not(.TreeViewItemContent).selected,
+  .main-item-wrapper a:not(.Button):not(.TreeViewItemContent).selected + a,
+  .main-menu .main-menu-item a:not(.Button):not(.TreeViewItemContent).selected,
+  .main-menu .main-menu-item a:not(.Button):not(.TreeViewItemContent).selected + a
+    border-left: 1px solid var(--main-menu-bg-selected-border) !important
+    border-right: 5px solid var(--main-menu-bg-selected-background) !important
+    padding-left: var(--main-menu-x-spacing)
+    padding-right: 8px
+
+  // -------------------- Primer menu-item --------------------
+  // Selected accent is an absolutely positioned ::before pinned left.
+  .menu-item.selected:before,
+  .menu-item[aria-current]:not([aria-current=false]):before,
+  .menu-item[aria-selected=true]:before
+    left: auto
+    right: 0
+
+  .menu-item .octicon
+    margin-right: 0
+    margin-left: var(--control-medium-gap)
+
+  .menu-item .Counter
+    float: left
+    margin-left: 0
+    margin-right: var(--control-small-gap)
+
+  // -------------------- Latin-script input content --------------------
+  // Emails, URLs, logins read LTR inside RTL forms; keep right alignment.
+  input[type="email"],
+  input[type="url"],
+  input[name="login"],
+  input[name="username"]
+    direction: ltr
+    text-align: right
+
+  // -------------------- Primer ActionList --------------------
+  // Used by op-action-menu (work package context menus), drop-modal,
+  // backlogs filter panel and sortable lists. Primer ships LTR-physical
+  // offsets for headers, selection bars, sub-group indents and trailing
+  // actions; each needs a mirror.
+  .ActionListHeader
+    margin-left: 0
+    margin-right: var(--base-size-8)
+
+  .ActionListContent
+    text-align: right
+
+  .ActionListContent > :not(:last-child)
+    margin-right: 0
+    margin-left: var(--control-medium-gap)
+
+  // Sub-group indent follows the reading direction
+  :is(.ActionListContent[aria-expanded] + .ActionList--subGroup) .ActionListContent
+    padding-left: 0
+    padding-right: var(--base-size-24)
+
+  :is(.ActionListContent.ActionListContent--visual16[aria-expanded] + .ActionList--subGroup) .ActionListContent
+    padding-left: 0
+    padding-right: var(--base-size-32)
+
+  :is(.ActionListContent.ActionListContent--visual20[aria-expanded] + .ActionList--subGroup) .ActionListContent
+    padding-left: 0
+    padding-right: var(--base-size-36)
+
+  :is(.ActionListContent.ActionListContent--visual24[aria-expanded] + .ActionList--subGroup) .ActionListContent
+    padding-left: 0
+    padding-right: var(--base-size-40)
+
+  // Selection / active-item marker bar sits on the leading edge
+  .ActionListItem[aria-selected=true]:after
+    left: auto
+    right: calc(-1 * var(--base-size-4))
+
+  .ActionListItem.ActionListItem--navActive:not(.ActionListItem--danger):after
+    left: auto
+    right: calc(-1 * var(--base-size-8))
+
+  .ActionListContent.ActionListContent--hasActiveSubItem[aria-expanded=false]:after
+    left: auto
+    right: calc(-1 * var(--base-size-8))
+
+  // Trailing action attaches to the trailing edge (right in RTL),
+  // so the square corners move to the right side.
+  .ActionListItem-trailingAction
+    border-top-left-radius: var(--borderRadius-medium)
+    border-bottom-left-radius: var(--borderRadius-medium)
+    border-top-right-radius: 0
+    border-bottom-right-radius: 0
+
+  // -------------------- Primer FormControl input visuals --------------------
+  // Leading/trailing icon wraps inside text inputs (used e.g. by the
+  // work package export field picker).
+  .FormControl-input-wrap .FormControl-input-leadingVisualWrap
+    left: auto
+    right: var(--base-size-8)
+
+  .FormControl-input-wrap .FormControl-input-trailingVisualWrap
+    right: auto
+    left: var(--base-size-8)
+
+  :is(.FormControl-input-wrap .FormControl-input-trailingVisualWrap):has(.FormControl-input-trailingVisualLabel),
+  :is(.FormControl-input-wrap .FormControl-input-trailingVisualWrap):has(.FormControl-input-trailingVisualText)
+    padding-left: 0
+    padding-right: var(--base-size-8)
+
+  .FormControl-input-wrap .FormControl-input-trailingAction
+    right: auto
+    left: var(--base-size-4)
+
+  .FormControl-input-trailingAction--divider:is(.FormControl-input-wrap .FormControl-input-trailingAction):before
+    left: auto
+    right: calc(var(--base-size-4) * -1)
+
+  .FormControl-input-trailingAction + .FormControl-input-trailingVisualWrap
+    margin-right: 0
+    margin-left: var(--base-size-20)
+
+  .FormControl-input-wrap.FormControl-input-wrap--small
+    .FormControl-input-leadingVisualWrap
+      left: auto
+      right: calc(var(--control-medium-paddingInline-condensed) - var(--base-size-2))
+    .FormControl-input-trailingVisualWrap
+      right: auto
+      left: calc(var(--control-medium-paddingInline-condensed) - var(--base-size-2))
+
+  .FormControl-input-wrap.FormControl-input-wrap--large
+    .FormControl-input-leadingVisualWrap
+      left: auto
+      right: var(--control-medium-paddingInline-normal)
+    .FormControl-input-trailingVisualWrap
+      right: auto
+      left: var(--control-medium-paddingInline-normal)
+    .FormControl-input-trailingAction
+      right: auto
+      left: calc(var(--control-medium-paddingInline-condensed) - var(--base-size-2))
+
+  // -------------------- Legacy action menu --------------------
+  // Admin/jira import, work package type actions, custom field
+  // hierarchy item menus, and the work package context menus.
+  .action-menu
+    box-shadow: -1px 1px 4px rgba(0, 0, 0, 0.15)
+
+  .action-menu li
+    padding: 4px 10px 4px 13px
+
+  .action-menu li.has-no-icon
+    padding: 4px 35px 4px 10px
+
+  .action-menu li:hover ul
+    margin: -28px 190px 0 0
+
+  #work-package-context-menu.action-menu,
+  #column-context-menu.action-menu
+    left: auto
+    right: 0
+
+  [data-icon-action-menu]:before
+    padding: 0 0 0 10px
+
+  .action-menu .icon:before,
+  .icon-context:before,
+  .widget-box--arrow-links li:before
+    padding: 10px 0 0 10px
+
+  .icon-action-menu
+    padding: 0 0 0 10px
+
+  .icon-action-menu-post
+    padding: 0 0 0 10px
+    padding-left: 0
+    padding-right: 0.25rem
+
+  // Widget-box scoped icon-context spacing (dashboard widgets)
+  .widget-boxes .icon-context:before,
+  .widget-boxes .widget-box--arrow-links li:before,
+  .widget-box--arrow-links .widget-boxes li:before
+    padding-right: 0
+    padding-left: 5px
+
+  // -------------------- API docs page --------------------
+  .api-docs
+    #content-bodyRight,
+    #content-body,
+    #content-header
+      padding-left: 0
+      padding-right: 0
+
+      .toolbar-container
+        padding-right: 0
+        padding-left: 16px
+
+      .work-packages--filters-optional-container
+        margin-right: 0
+        margin-left: 16px
+
+    #content-body,
+    #content-header
+      padding-left: 0
+      padding-right: 0
+
+      .toolbar-container
+        padding-left: 16px
+        padding-right: 20px
+
+      .work-packages--filters-optional-container
+        margin-left: 16px
+        margin-right: 20px
+
+  // -------------------- Legacy reporting table --------------------
+  // Cost report result table mirrors with the reading direction.
+  #result-table .report
+    th.inner
+      text-align: left
+
+    td.penultimate
+      border-right-style: none
+      border-left-style: solid
+
+    thead .inner,
+    tfoot .inner
+      padding-right: 0
+      padding-left: 5px
+      text-align: left
+
+    .result
+      text-align: left
+
+    .left
+      padding-left: 0
+      padding-right: 5px
+      text-align: right !important
+
+    .right
+      padding-right: 0
+      padding-left: 5px
+      text-align: left !important
+
+  .detail-report td
+    text-align: right
+
+  // -------------------- Form groups (admin/settings forms) --------------------
+  .hfields .form-group
+    float: right
+    margin: 0 0 0 30px
+
+  .form-group .form-control
+    margin-right: 0
+    margin-left: 5px
+
+  .form-group.flattened dt,
+  .form-group.flattened .form-group-header
+    float: right
+
+  .form-group.required dt label::after,
+  .form-group.required .form-group-header label::after
+    padding-left: 0
+    padding-right: 5px
+
+  .form-group.successed .success::after,
+  .form-group.successed .success::before,
+  .form-group.successed .warning::after,
+  .form-group.successed .warning::before,
+  .form-group.successed .error::after,
+  .form-group.successed .error::before,
+  .form-group.warn .success::after,
+  .form-group.warn .success::before,
+  .form-group.warn .warning::after,
+  .form-group.warn .warning::before,
+  .form-group.warn .error::after,
+  .form-group.warn .error::before,
+  .form-group.errored .success::after,
+  .form-group.errored .success::before,
+  .form-group.errored .warning::after,
+  .form-group.errored .warning::before,
+  .form-group.errored .error::after,
+  .form-group.errored .error::before
+    left: auto
+    right: 10px
+
+  .form-group.successed .success::before,
+  .form-group.successed .warning::before,
+  .form-group.successed .error::before,
+  .form-group.warn .success::before,
+  .form-group.warn .warning::before,
+  .form-group.warn .error::before,
+  .form-group.errored .success::before,
+  .form-group.errored .warning::before,
+  .form-group.errored .error::before
+    margin-left: 0
+    margin-right: -1px
+
+  // -------------------- Firefox-specific rules --------------------
+  html.-browser-firefox .searchable-menu--results-container
+    padding-left: 0
+    padding-right: 10px
+
+  body.-browser-firefox .searchable-menu--search-container
+    padding-right: 0
+    padding-left: 14px
+
+  // Stacked preview cards peek out to the trailing side
+  .-browser-firefox .Box-card[data-preview][data-stack-depth]
+    box-shadow: -6px 6px 4px 0 rgba(37, 41, 46, 0.18), -6px 6px 0 0 var(--bgColor-default), -6px 6px 0 1px var(--borderColor-default), -12px 12px 4px 0 rgba(37, 41, 46, 0.18), -12px 12px 0 0 var(--bgColor-default), -12px 12px 0 1px var(--borderColor-default), -18px 18px 4px 0 rgba(37, 41, 46, 0.18), -18px 18px 0 0 var(--bgColor-default), -18px 18px 0 1px var(--borderColor-default)
+
+  .-browser-firefox .Box-card[data-preview][data-stack-depth="1"]
+    box-shadow: -6px 6px 4px 0 rgba(37, 41, 46, 0.18), -6px 6px 0 0 var(--bgColor-default), -6px 6px 0 1px var(--borderColor-default)
+
+  .-browser-firefox .Box-card[data-preview][data-stack-depth="2"]
+    box-shadow: -6px 6px 4px 0 rgba(37, 41, 46, 0.18), -6px 6px 0 0 var(--bgColor-default), -6px 6px 0 1px var(--borderColor-default), -12px 12px 4px 0 rgba(37, 41, 46, 0.18), -12px 12px 0 0 var(--bgColor-default), -12px 12px 0 1px var(--borderColor-default)
+
+  // -------------------- Tables --------------------
+  .-table-border-left
+    border-left: none
+    border-right: 1px solid var(--borderColor-default)
+
+  .-table-border-right
+    border-right: none
+    border-left: 1px solid var(--borderColor-default)
+
+  // Repository file view and blame
+  table.filecontent
+    th.filename
+      text-align: right
+    th.line-num
+      text-align: left
+      padding-right: 0
+      padding-left: 3px
+
+  table.annotate
+    td.revision
+      padding-left: 0
+      padding-right: 1em
+    td.author
+      border-right: none
+      border-left: 1px solid var(--borderColor-default)
+
+  // Sortable-list drag badge rests on the card's trailing corner
+  // when not anchored to the cursor (the anchored case uses a JS
+  // pixel coordinate and stays physical).
+  .op-sortable-lists-drag-preview-batch-badge
+    right: auto
+    left: 14px
+
+  // (title-container gap mirror moved into the batch-26 @media (max-width: 767px)
+  // block: the base margin-right:10px only exists in that media, so an unwrapped
+  // mirror wrongly added margin-left:10px at desktop widths under RTL)
+
+  .work-packages-split-view--tabletimeline-footer
+    margin-right: 0
+    margin-left: 5px
+
+  // Divider between the table and the (LTR-contained) timeline
+  .work-packages-tabletimeline--timeline-side
+    border-left: none
+    border-right: 3px solid var(--borderColor-default)
+
+  .toolbar-container.-editable .toolbar-items
+    margin-left: 0
+    margin-right: 1rem
+
+  // Baseline comparison cells
+  .op-table-baseline--container
+    padding-right: 0
+    padding-left: 6px
+
+  .op-table-baseline--container.startDate
+    padding-left: 0
+    padding-right: 1.5rem
+
+  :where(.work-package-table--container) table th:where([scope=row])
+    padding-right: 0
+    padding-left: 6px
+
+  // Hierarchy indent inside the work package table
+  .wp-table--hierarchy-span
+    text-align: left
+    padding-right: 0
+    padding-left: 8px
+    float: right
+
+  .wp-table--cell-td.subject
+    padding-left: 0
+    padding-right: 8px
+
+  .wp-table--relation-count
+    margin-right: 0
+    margin-left: 5px
+
+  // Drag-and-drop row indicator
+  .wp-table--row[data-drop-position=top] > td,
+  .wp-table--row[data-drop-position=top] > th[scope=row]
+    background-position: right top
+
+  .wp-table--row[data-drop-position=bottom] > td,
+  .wp-table--row[data-drop-position=bottom] > th[scope=row]
+    background-position: right bottom
+
+  .wp-table--cell-container.startDate
+    padding-left: 0
+    padding-right: 1.5rem
+
+  .wp-table--cell-container.startDate .display-field--scheduling-icon
+    left: auto
+    right: 4px
+
+  .wp-table--sum-container.split-time-field .-actual-value
+    text-align: left
+
+  .wp-table--configuration-modal label.option-label
+    float: right
+    margin-right: 0
+    margin-left: 20px
+
+  // Table/timeline split resizer pairs with its LTR reset
+  .work-packages--tabletimeline--timeline--resizer .work-packages--resizer
+    left: auto
+    right: initial
+
+  .work-packages--tabletimeline--timeline--resizer .work-packages--resizer:before
+    left: auto
+    right: initial
+
+  // Generic table numeric/utility alignment columns
+  table.generic-table thead th.-right
+    text-align: left
+
+  table.generic-table tbody th[scope=row].-right,
+  table.generic-table tbody td.-right
+    text-align: left
+
+  table.plugins td.configure
+    padding-right: 0
+    padding-left: 1em
+    text-align: left
+
+  // Legacy Redmine tooltips inside tables
+  table .tooltip span.tip
+    text-align: right
+
+  table div.tooltip:hover span.tip,
+  table div.tooltip.hover span.tip
+    left: auto
+    right: 24px
+
+  .op-ckeditor-element.ck-editor__editable_inline
+    padding-left: 0 !important
+    padding-right: 2px !important
+
+  .op-uc-table--cell
+    text-align: right
+
+  .op-uc-table--cell:not(:last-child):not([colspan])
+    border-right: none
+    border-left: 1px solid var(--borderColor-default)
+
+  .op-table--cell_heading,
+  .op-table--cell_soft-heading
+    text-align: right
+
+  tr div.expander
+    float: right
+
+  // -------------------- Boards full view --------------------
+  // Base rules live inside this breakpoint; overrides must share it.
+  @media only screen and (min-width: 680px)
+    .router--boards-full-view
+      #content-body .toolbar-container,
+      #content-header .toolbar-container
+        padding-left: 0
+        padding-right: 20px
+
+      #content-body .work-packages--filters-optional-container,
+      #content-header .work-packages--filters-optional-container
+        margin-left: 0
+        margin-right: 20px
+
+      .op-breadcrumbs
+        margin-left: 0
+        margin-right: 20px
+
+      #wrapper .hidden-navigation .op-breadcrumbs
+        margin-left: 0
+        margin-right: 46px
+
+  // -------------------- Documents page layout --------------------
+  @media screen and (min-width: 1011px)
+    .controller-documents:has(.op-document-view)
+      #content-body .toolbar-container,
+      #content-header .toolbar-container
+        padding-left: 0
+        padding-right: 20px
+
+      #content-body .work-packages--filters-optional-container,
+      #content-header .work-packages--filters-optional-container
+        margin-left: 0
+        margin-right: 20px
+
+  // -------------------- File storage sections --------------------
+  .op-file-section--actions > :not(:last-child)
+    margin-right: 0
+    margin-left: 0.5rem
+
+  .op-file-section--drop-box::after,
+  .op-file-section--drop-box_float,
+  .op-file-section--drop-box_float::before
+    left: auto
+    right: 0
+
+  .op-file-section--drop-box_float::after,
+  .op-file-section--drop-box_dragging-over:not(.op-file-section--drop-box_float)::after
+    left: auto
+    right: 0.5rem
+
+  .op-file-section--drop-box-text
+    text-align: right
+    margin: 0 0.75rem 0 0
+
+  // -------------------- Flatpickr date range picker --------------------
+  // Not mirrored: flatpickr.css pins `direction: ltr` on .flatpickr-calendar,
+  // so month order, week rows and range ends stay an LTR island. Its physical
+  // day-container paddings, startRange/endRange radii and the year input
+  // (position: relative; left: 0, a no-op to mirror) already match that
+  // order; flipping them by page direction rounds the wrong side.
+
+  // -------------------- Meeting agenda items --------------------
+  // Base rules live inside this breakpoint; overrides must share it.
+  .op-meeting-agenda-item
+    .custom-presenter-flex
+      margin-left: 0
+      margin-right: auto
+
+  @media screen and (max-width: 1011px)
+    .op-meeting-agenda-item
+      .custom-presenter-flex
+        margin-left: 0
+        margin-right: 0
+
+    .op-meeting-agenda-item--duration
+      margin-left: 0
+      margin-right: 8px
+
+  .op-meeting-presentation--footer-right
+    text-align: left
+
+  .op-meeting-agenda-item-form--presenter .ng-placeholder:before
+    margin-right: 0
+    margin-left: 10px
+
+  // -------------------- Work package cards --------------------
+  .op-work-package-card--priority-name
+    margin-left: 0
+    margin-right: var(--base-size-4)
+
+  .op-work-package-card_with-menu .op-work-package-card--actions
+    padding-right: 0
+    padding-left: 2.5rem
+
+  .op-work-package-card--menu
+    right: auto
+    left: 0
+
+  .op-work-package-card--drag_handle
+    padding-right: 0
+    padding-left: var(--stack-gap-condensed)
+
+  .op-work-package-card--metric
+    text-align: left
+
+  // -------------------- File link lists --------------------
+  .op-file-list--item-title
+    padding-right: 0
+    padding-left: 0.5rem
+
+  .op-file-list--item-text:not(:last-child)
+    margin-right: 0
+    margin-left: 0.5rem
+
+  .op-file-list--item-floating-text
+    padding-right: 0
+    padding-left: 0.25rem
+
+  .op-file-list--item-floating-text-icon
+    margin-right: 0
+    margin-left: 0.25rem
+
+  .op-file-list .op-file-list--item .op-file-list--item-floating-text
+    padding-right: 0
+    padding-left: 0.5rem
+
+  // -------------------- App header and logo --------------------
+  @media screen and (max-width: 543px)
+    .op-app-header .op-app-header--start
+      padding-left: 0
+      padding-right: 6px
+
+    .op-app-header .op-app-header--end
+      padding-right: 0
+      padding-left: 6px
+
+  .op-app-header--start
+    padding-left: 0
+    padding-right: 4px
+
+  .op-app-header--end
+    padding-right: 0
+    padding-left: 14px
+
+  @media screen and (max-width: 767px)
+    .op-app-header_search-open .op-app-header--center
+      padding-right: 0
+      padding-left: 6px
+
+  @media screen and (max-width: 379px)
+    .op-app-header_search-open .top-menu-search
+      padding-right: 0
+      padding-left: 1rem
+
+  .op-logo--link
+    background: no-repeat right center
+
+  .op-logo--icon
+    background-position: right center
+
+  @media screen and (max-width: 850px)
+    .op-logo--icon
+      margin: 11px 0.5rem 11px 0
+
+  // -------------------- Toasts and tiles --------------------
+  .op-toast
+    box-shadow: -0.0625rem 0.125rem 0.1875rem rgba(0, 0, 0, 0.2)
+
+  .op-toast .button,
+  .op-toast #content-wrapper .fc .fc-header-toolbar.fc-toolbar .fc-toolbar-chunk .fc-button-group .fc-button.fc-button-active
+    margin: 0.625rem 0 0 0.625rem
+
+  .op-toast.-left-margin
+    margin-left: 0
+    margin-right: 20px
+
+  .op-tile-block--tile
+    justify-items: right
+
+  .op-tile-block--title,
+  .op-tile-block--description
+    text-align: right
+
+  // -------------------- Filters and widget chrome --------------------
+  .op-filters-form .FormControl-horizontalGroup.advanced-filters--filter > .advanced-filters--filter-name
+    text-align: right
+
+  .op-filters-form .FormControl-horizontalGroup.advanced-filters--filter > .advanced-filters--remove-filter
+    margin-left: 0
+    margin-right: auto
+
+  .op-widget-box--header .help-text--entry
+    margin-left: 0
+    margin-right: 4px
+
+  .op-drag-preview
+    padding: 0 28px 0 10px
+
+  // -------------------- Files tab --------------------
+  .op-files-tab--storage-info-box .info-icon-box.octicon
+    margin-right: 0
+    margin-left: 0.5rem
+
+  .op-files-tab--storage-info-box-button:not(:last-child)
+    margin-right: 0
+    margin-left: 0.5rem
+
+  .op-files-tab--icon:not(:first-child)
+    margin-left: 0
+    margin-right: 0.5rem
+
+  .op-tab-content--header-icon.octicon
+    margin-right: 0
+    margin-left: 0.5rem
+
+  .op-tab-content--header-action
+    margin-left: 0
+    margin-right: 0.25rem
+
+  .op-file-picker .octicon
+    margin-right: 0
+    margin-left: 0.25rem
+
+  // -------------------- Pagination, principals, tabs --------------------
+  .op-pagination--label
+    text-align: left
+    margin-right: 0
+    margin-left: 5px
+
+  .op-pagination--range,
+  .op-pagination--info
+    margin: 0 5px 0 0
+
+  .op-principal--name
+    margin-left: 0
+    margin-right: 0.25rem
+
+  .op-principal-list--separator
+    margin-right: 0
+    margin-left: 0.5rem
+
+  .op-scrollable-tabs--actions
+    margin: 0 10px 0 0
+
+  .op-tab-row
+    text-align: right
+
+  .op-activity-list--item-details
+    padding-left: 0
+    padding-right: 2rem
+
+  .op-macro-list-button > .ck.ck-button
+    text-align: right
+
+  // -------------------- Sprint planning (backlogs) --------------------
+  @container backlogsListsContainer (min-width: 655px)
+    .op-sprint-planning-lists
+      padding-right: 0
+      padding-left: var(--stack-gap-normal)
+
+    .op-sprint-planning-lists:not(:last-child)
+      border-right: none
+      border-left: 1px solid var(--borderColor-default)
+
+  @container backlogsListsContainer (max-width: 654px)
+    .op-sprint-planning-container
+      padding-right: 0
+      padding-left: 5px
+
+  // -------------------- Team planner (OP layout around FullCalendar) --------------------
+  .op-team-planner .fc-header-toolbar
+    padding-left: 8.5rem
+    padding-right: 138px
+
+  @media screen and (max-width: 543px)
+    .op-team-planner .fc-header-toolbar
+      padding-left: 0
+      padding-right: 0
+
+  .op-team-planner_with_left_side_pane .fc-header-toolbar
+    margin-left: 0
+    margin-right: -136px
+
+  .op-team-planner--view-select-dropdown .button--text
+    text-align: right
+
+  .op-team-planner--add-existing-icon
+    margin-right: 0
+    margin-left: var(--base-size-4)
+
+  // -------------------- User content (CKEditor output) --------------------
+  .op-uc-blockquote
+    border-left: none
+    border-right: 3px solid #e0e0e0
+
+  .op-uc-link_permalink
+    margin-left: 0
+    margin-right: 0.5em
+
+  // (.op-uc-code-block--language stays physically right in both directions:
+  // the code block is now an intentional LTR island, see _code-block.sass;
+  // its earlier [dir=rtl] text-align mirror was removed in batch 35)
+
+
+  .op-uc-figure_align-end
+    float: left
+
+  .op-uc-figure_align-start
+    float: right
+
+  .op-uc-list--task-checkbox
+    margin-left: 0
+    margin-right: -1.5rem
+
+  .op-uc-toc
+    margin: 1rem 2rem 1rem 0rem
+    float: left
+    padding: 1.5rem 0rem 1.5rem 1.5rem
+
+  .op-uc-toc--list
+    padding-left: 0
+    padding-right: 1rem
+
+  .op-uc-toc--list-item-number,
+  .op-uc-toc--list-item-title
+    margin-right: 0
+    margin-left: 0.3rem
+
+  .op-consent-instructions .op-uc-link::after
+    margin-left: 0
+    margin-right: 0.25rem
+
+  // -------------------- Primer flash / banners --------------------
+  @media (max-width: 543.98px)
+    .Banner .Banner-actions
+      margin: var(--base-size-8) var(--base-size-8) 0 0
+
+  @container (max-width: 543.98px)
+    .op-primer-flash .Banner .Banner-actions
+      margin: var(--base-size-8) var(--base-size-8) 0 0
+
+  .op-enterprise-banner--image:after
+    background: linear-gradient( to right, rgba(255, 255, 255, 0) 0%, rgb(255, 255, 255) 100% )
+
+  body[data-color-mode=dark] .op-enterprise-banner--image_dark-variant:after
+    background: linear-gradient( to right, transparent 0%, var(--body-background) 100% )
+
+  .op-enterprise-banner--image
+    background-position: center left
+
+  .op-enterprise-banner--close-icon_hovering
+    right: auto
+    left: var(--base-size-24)
+
+  .op-enterprise-banner--dismiss
+    margin-left: 0
+    margin-right: var(--controlStack-medium-gap-condensed)
+
+  .op-new-features--teaser-image
+    background-position-x: left
+
+  .op-whats-new-menu::after
+    rotate: -45deg
+    right: auto
+    left: calc(var(--base-size-32) - var(--base-size-6) * 0.7071)
+    border-left: none
+    border-right: var(--borderWidth-thin) solid var(--borderColor-default)
+
+  .op-whats-new-menu--badge
+    right: auto
+    left: 8px
+
+  // -------------------- AI result pane --------------------
+  .op-ai-result-pane
+    right: auto
+    left: var(--base-size-8)
+
+  .op-ai-result-pane[popover]
+    left: auto
+    right: auto
+
+  .op-ai-result-pane--resize_bottom-right
+    right: auto
+    left: 3px
+    cursor: nesw-resize
+
+  .op-ai-result-pane--resize_bottom-left
+    left: auto
+    right: 3px
+    cursor: nwse-resize
+
+  // -------------------- Forums --------------------
+  .op-forum-post-branch
+    margin-left: 0
+    margin-right: 19px
+    border-left: none
+    border-right: var(--borderWidth-thin, 1px) solid var(--borderColor-default)
+
+  .op-forum-post-branch--stroke::before
+    left: auto
+    right: 0
+
+  .op-forum-thread-gap--ellipsis
+    margin-left: 0
+    margin-right: 18.5px
+    border-left: none
+    border-right: var(--borderWidth-thick, 2px) dashed var(--borderColor-default)
+
+  // -------------------- Border-box grids and lists --------------------
+  @media screen and (min-width: 767px)
+    .op-border-box-grid__header:not(:first-child),
+    .op-border-box-grid__row-item:not(:first-child)
+      padding-left: 0
+      padding-right: 6px
+
+    .op-border-box-grid__header:not(:last-child),
+    .op-border-box-grid__row-item:not(:last-child)
+      padding-right: 0
+      padding-left: 6px
+
+  .op-border-box-list-header_with-drag-handle
+    margin-left: 0
+    margin-right: calc(-1 * var(--stack-padding-normal))
+
+  .op-border-box-list-header--label,
+  .op-border-box-list-header--actions,
+  .op-border-box-list-header--menu
+    margin-left: 0
+    margin-right: var(--stack-gap-normal)
+
+  // -------------------- Menus and submenus --------------------
+  .op-menu--item-action .trailing-icon
+    margin-left: 0
+    margin-right: auto
+
+  .op-submenu--item-action
+    padding: 8px 32px 8px 12px
+
+  .op-submenu--item-action_with_icon
+    padding-left: 0
+    padding-right: 12px
+
+  .op-submenu--item-icon
+    margin-right: 0
+    margin-left: var(--main-menu-x-spacing)
+
+  // -------------------- Misc components --------------------
+  .op-admin-settings-form-wrapper
+    margin: 0 0 0 auto
+
+  .op-attribute-label > .op-attribute-help-text,
+  .form--label:has(.op-attribute-help-text) > .op-attribute-help-text
+    margin-left: 0
+    margin-right: var(--base-size-6)
+
+  .op-portfolios--progress
+    margin-left: 0
+    margin-right: auto
+
+  .op-work-package-split-view
+    border-left: none
+    border-right: 1px solid var(--borderColor-muted)
+
+  .op-fieldset--toggle
+    text-align: right
+
+  .op-highlighted-input,
+  .op-option-list--item
+    padding: 1rem 0.75rem 0.5rem 1rem
+
+  .op-option-list--input[type]
+    margin-right: 0
+    margin-left: 0.5rem
+
+  .op-select-footer--label
+    text-align: right
+
+  .op-timer-account-menu--timer-icon
+    margin-left: 0
+    margin-right: 0.5rem
+
+  .op-timer-account-menu--timer-icon .octicon
+    margin-right: 0
+    margin-left: var(--base-size-4)
+
+  .op-avatar_group
+    box-shadow: -4px 0px 0px -1px #cccccc
+
+  .op-project-select--body .FilterableTreeViewLayout > .Stack
+    padding-right: 0
+    padding-left: var(--base-size-16)
+
+  // Flash action button (legacy flash messages)
+  .flash-action:not(.Banner-actions)
+    float: left
+    margin-left: 0
+    margin-right: var(--stack-gap-spacious)
+
+  .flash-action.btn:not(.Banner-actions) .octicon
+    margin-right: 0
+    margin-left: var(--control-small-gap)
+
+  // -------------------- Core form system --------------------
+  .form-control,
+  .form-select
+    background-position: left 8px center
+
+  .form-checkbox
+    padding-left: 0
+    padding-right: 20px
+
+  .form-checkbox input[type=checkbox],
+  .form-checkbox input[type=radio]
+    float: right
+    margin: 5px -20px 0 0
+
+  .form-actions .btn
+    float: left
+
+  .form-actions .btn + .btn
+    margin-right: 0
+    margin-left: 5px
+
+  .form-select
+    background-position: left 4px center
+    padding-right: 12px
+    padding-left: var(--base-size-24)
+
+  .form--grouping-label,
+  .form--label,
+  .attributes-key-value--key
+    text-align: right
+
+  .form .form--close
+    right: auto
+    left: 0.75rem
+
+  .form--toolbar
+    text-align: left
+    float: left
+
+  .form--field.-trailing-label .form--label,
+  .form--field.-trailing-label .attributes-key-value--key
+    padding-left: 0
+    padding-right: 0.5rem
+
+  .form--label
+    padding: 0 0 0 1rem
+
+  // .attributes-key-value--key @extends .form--label, so the rule above would
+  // also beat its own later base padding (0.375rem 0, symmetric) in RTL.
+  // Restore that base value; it is direction-neutral.
+  .attributes-key-value--key
+    padding: 0.375rem 0
+
+  .form--label.-error::before,
+  .-error.attributes-key-value--key::before
+    padding-right: 0
+    padding-left: 0.325rem
+
+  .form--field-container .option-label .option-label--select
+    margin-left: 0
+    margin-right: 1rem
+
+  .form--field-container.-with-children-spacing > *:not(:last-child)
+    margin-right: 0
+    margin-left: 0.5rem
+
+  @media (min-width: 1012px)
+    .form--field-container.-horizontal > *:last-child
+      margin-right: 0
+      margin-left: auto
+
+  // Label-column offsets mirror to the right side
+  .form--field-container:nth-of-type(n+2),
+  .form--field.-no-label .form--field-container
+    margin-left: 0
+    margin-right: 16.6666666667%
+
+  .form.-wide-labels .form--field.-no-label .form--field-container,
+  .form--field.-wide-label.-no-label .form--field-container
+    margin-left: 0
+    margin-right: 33.3333333333%
+
+  .form--field-extra-actions,
+  .form--field-error,
+  .form--field-instructions,
+  .form--field.-indented
+    margin-left: 0
+    margin-right: 16.6666666667%
+
+  .form--field-instructions.-labeled-checkbox
+    margin-left: 0
+    margin-right: 25px
+
+  .form--date-picker-container:nth-last-of-type(n+2),
+  .form--file-container:nth-last-of-type(n+2),
+  .form--search-container:nth-last-of-type(n+2),
+  .form--range-field-container:nth-last-of-type(n+2),
+  .form--radio-button-container:nth-last-of-type(n+2),
+  .form--check-box-container:nth-last-of-type(n+2),
+  .form--select-container:nth-last-of-type(n+2),
+  .form--text-area-container:nth-last-of-type(n+2),
+  .form--text-field-container:nth-last-of-type(n+2)
+    padding-right: 0
+    padding-left: 1rem
+
+  .form--text-field.-number,
+  .-number.advanced-filters--text-field[type=text],
+  .-number.advanced-filters--date-field[type=text],
+  .form--text-field.-time,
+  .-time.advanced-filters--text-field[type=text],
+  .-time.advanced-filters--date-field[type=text]
+    text-align: left
+
+  .form--select,
+  .advanced-filters--select,
+  .toolbar-items select
+    padding: 3px 3px 3px 24px
+
+  .form--select[multiple],
+  [multiple].advanced-filters--select,
+  .toolbar-items select[multiple]
+    padding-right: 0
+    padding-left: 0.5rem
+
+  .form--selected-value--remover
+    right: auto
+    left: 0
+    border-left: none
+    border-right: 1px solid #ddd
+
+  .form--grouping .form--grouping-row + .form--grouping-row
+    margin-left: 0
+    margin-right: 16.6666666667%
+
+  .form--grouping-label
+    padding: 0 0 0.5rem 1rem
+
+  .form--label-with-check-box,
+  .form--label-with-radio-button
+    padding: 0 0 0 2rem
+
+  .form--label-with-check-box > .form--check-box-container,
+  .form--label-with-radio-button > .form--radio-button-container
+    float: right
+    padding-right: 0
+    padding-left: 0.5rem
+
+  .form--label-with-check-box.-required:after
+    padding: 0 0 0 0.325rem
+
+  .form--text-field-container + .form--field-affix,
+  .form--text-field-container + .advanced-filters--affix,
+  .form--text-field-container + .advanced-filters--tooltip-trigger[data-tooltip],
+  .form--text-area-container + .form--field-affix,
+  .form--text-area-container + .advanced-filters--affix,
+  .form--text-area-container + .advanced-filters--tooltip-trigger[data-tooltip],
+  .form--select-container + .form--field-affix,
+  .form--select-container + .advanced-filters--affix,
+  .form--select-container + .advanced-filters--tooltip-trigger[data-tooltip],
+  .form--check-box-container + .form--field-affix,
+  .form--check-box-container + .advanced-filters--affix,
+  .form--check-box-container + .advanced-filters--tooltip-trigger[data-tooltip],
+  .form--radio-button-container + .form--field-affix,
+  .form--radio-button-container + .advanced-filters--affix,
+  .form--radio-button-container + .advanced-filters--tooltip-trigger[data-tooltip],
+  .form--range-field-container + .form--field-affix,
+  .form--range-field-container + .advanced-filters--affix,
+  .form--range-field-container + .advanced-filters--tooltip-trigger[data-tooltip],
+  .form--search-container + .form--field-affix,
+  .form--search-container + .advanced-filters--affix,
+  .form--search-container + .advanced-filters--tooltip-trigger[data-tooltip],
+  .form--file-container + .form--field-affix,
+  .form--file-container + .advanced-filters--affix,
+  .form--file-container + .advanced-filters--tooltip-trigger[data-tooltip],
+  .form--date-picker-container + .form--field-affix,
+  .form--date-picker-container + .advanced-filters--affix,
+  .form--date-picker-container + .advanced-filters--tooltip-trigger[data-tooltip]
+    border-left: 1px solid var(--borderColor-default)
+    border-right: 0
+    margin-left: 0
+    margin-right: -1rem
+
+  .form--field-inline-buttons-container .form--field-inline-button:first-of-type
+    border-top-left-radius: 0
+    border-bottom-left-radius: 0
+    border-top-right-radius: var(--borderRadius-medium)
+    border-bottom-right-radius: var(--borderRadius-medium)
+
+  .form--field-inline-buttons-container .form--field-inline-button:last-of-type
+    border-top-right-radius: 0
+    border-bottom-right-radius: 0
+    border-top-left-radius: var(--borderRadius-medium)
+    border-bottom-left-radius: var(--borderRadius-medium)
+
+  .form--field-inline-action
+    padding: 0 0.2rem 0 0
+
+  .form-checkbox label em.highlight
+    left: auto
+    right: calc(var(--base-size-4) * -1)
+
+  .form--field-inline-buttons-container .form--field-inline-button
+    border-left-width: 1px
+    border-right-width: 0px
+
+  .form--field-inline-buttons-container .form--field-inline-button:first-of-type
+    border-left-width: 1px
+    border-right-width: 1px
+
+  .form.-wide-labels .form--field-extra-actions,
+  .form.-wide-labels .form--field-error,
+  .form.-wide-labels .form--field-instructions,
+  .form.-wide-labels .form--field.-indented,
+  .form--field.-wide-label .form--field-extra-actions,
+  .form--field.-wide-label .form--field-error,
+  .form--field.-wide-label .form--field-instructions,
+  .form--field.-wide-label .form--field.-indented
+    margin-left: 0
+    margin-right: 33.3333333333%
+
+  // -------------------- Dropdowns (default anchor only) --------------------
+  // Compass variants (-w, -e, -ne, -nw, -se, -sw) are physical call-site
+  // choices and stay physical, same precedent as spot-tooltip alignment.
+  .btn .dropdown-caret
+    margin-left: 0
+    margin-right: var(--base-size-4)
+
+  .dropdown-menu
+    left: auto
+    right: 0
+
+  .dropdown-item.btn-link,
+  .dropdown-signout
+    text-align: right
+
+  // -------------------- Subnav --------------------
+  .subnav-item
+    float: right
+
+  .subnav-item + .subnav-item
+    margin-left: 0
+    margin-right: -1px
+
+  .subnav-item:first-child
+    border-top-left-radius: 0
+    border-bottom-left-radius: 0
+    border-top-right-radius: 6px
+    border-bottom-right-radius: 6px
+
+  .subnav-item:last-child
+    border-top-right-radius: 0
+    border-bottom-right-radius: 0
+    border-top-left-radius: 6px
+    border-bottom-left-radius: 6px
+
+  .subnav-search
+    margin-left: 0
+    margin-right: 12px
+
+  .subnav-search-input
+    padding-left: 0
+    padding-right: var(--base-size-32)
+
+  .subnav-search-icon
+    left: auto
+    right: var(--base-size-8)
+
+  .subnav-search-context .btn
+    border-top-right-radius: 6px
+    border-bottom-right-radius: 6px
+    border-top-left-radius: 0
+    border-bottom-left-radius: 0
+
+  .subnav-search-context + .subnav-search
+    margin-left: 0
+    margin-right: -1px
+
+  .subnav-search-context + .subnav-search .subnav-search-input
+    border-top-left-radius: 6px
+    border-bottom-left-radius: 6px
+    border-top-right-radius: 0
+    border-bottom-right-radius: 0
+
+  .subnav-spacer-right
+    padding-right: 0
+    padding-left: 12px
+
+  // -------------------- Error explanation box --------------------
+  #errorExplanation:before,
+  #errorExplanation::before
+    left: auto
+    right: 0.625rem
+
+  #errorExplanation
+    box-shadow: -0.0625rem 0.125rem 0.1875rem rgba(0, 0, 0, 0.2)
+
+  #errorExplanation ul
+    margin: 0 30px 0 0
+
+  #errorExplanation .close-handler
+    right: auto
+    left: 0.6875rem
+
+  #errorExplanation.-inline
+    left: auto
+    right: 0
+
+  // -------------------- ToggleSwitch --------------------
+  // Toggle tracks mirror in RTL: the knob rests at the right and
+  // moves left when on.
+  .ToggleSwitch-track[aria-pressed=true] .ToggleSwitch-knob
+    transform: translateX(calc(-1*(100% - var(--toggleSwitch-knob-offset))))
+
+  .ToggleSwitch-track[aria-pressed=true] .ToggleSwitch-circleIcon
+    transform: translateX(-100%)
+
+  .ToggleSwitch-lineIcon
+    transform: translateX(100%)
+
+  .ToggleSwitch-status
+    text-align: left
+
+  .ToggleSwitch--statusAtEnd .ToggleSwitch-status
+    text-align: right
+
+  // -------------------- Tabnav --------------------
+  .tabnav-tab .octicon
+    margin-right: 0
+    margin-left: var(--control-small-gap)
+
+  .tabnav-tab .Counter
+    margin-left: 0
+    margin-right: var(--control-small-gap)
+
+  .tabnav-extra
+    margin-left: 0
+    margin-right: 10px
+
+  .tabnav-extra > .octicon
+    margin-right: 0
+    margin-left: var(--base-size-2)
+
+  .tabnav-btn
+    margin-left: 0
+    margin-right: var(--controlStack-medium-gap-condensed)
+
+  // -------------------- Flash messages --------------------
+  .flash:not(.Banner) .octicon
+    margin-right: 0
+    margin-left: var(--base-size-12)
+
+  .flash-close:not(.Banner-close)
+    float: left
+
+  // -------------------- Dashboard grid --------------------
+  .grid-block > .form--field:nth-last-of-type(n+2),
+  .form--row > .form--field:nth-last-of-type(n+2),
+  .form--grouping-row > .form--field:nth-last-of-type(n+2)
+    padding-right: 0
+    padding-left: 1rem
+
+  .grid--area .op-widget-box--header:has(.grid--area-drag-handle)
+    padding-left: 0
+    padding-right: 0
+
+  @media screen and (max-width: 543px)
+    .grid--area .op-widget-box--header:has(.grid--area-drag-handle)
+      padding-left: 0
+      padding-right: 1rem
+
+  .grid--resizer
+    left: 0
+    right: auto
+    cursor: nesw-resize
+
+  .grid--resizer i
+    padding: 0 0 3px 3px
+
+  .grid--widget-limited-text:before
+    left: auto
+    right: 0
+
+  .grid--widget-add .grid--widget-add-help-text
+    margin-left: 0
+    margin-right: 4px
+
+  .grid--widget-remove
+    float: left
+    margin-right: 0
+    margin-left: -10px
+
+  // Template pairs pr-0 with the checkbox label to remove its padding;
+  // after the RTL flip the padding sits on the left, so zero that side too.
+  .form--label-with-check-box.pr-0
+    padding-left: 0
+
+  // -------------------- Template physical-utility call sites --------------------
+  // The project ships no logical (ms-/me-/ps-/pe-/text-start) utilities, so
+  // physical utility classes used by app templates are mirrored here, scoped to
+  // their call-site context to leave intentional physical usage untouched.
+  // Utilities carry !important, so these overrides must as well.
+
+  // Work package CSV import: button_to spacing before the adjacent action.
+  .button_to.mr-2
+    margin-right: 0 !important
+    margin-left: var(--base-size-8, 8px) !important
+
+  // CSV import problem table: header alignment mirrors with the direction.
+  th.text-left
+    text-align: right !important
+
+  // Project phase chips: icon/label spacing before the following text.
+  span[data-test-selector^="project-phase-icon"].mr-1,
+  [class*="__hl_project_phase_definition_"].mr-1
+    margin-right: 0 !important
+    margin-left: var(--base-size-4, 4px) !important
+
+  // Meeting presentation footer: principal chips.
+  .op-principal_flex.ml-2
+    margin-left: 0 !important
+    margin-right: var(--base-size-8, 8px) !important
+
+  .op-principal_flex.mr-2
+    margin-right: 0 !important
+    margin-left: var(--base-size-8, 8px) !important
+
+  // SquashTM linked work packages: list indent mirrors to the right.
+  ul.pl-4,
+  ol.pl-4
+    padding-left: 0 !important
+    padding-right: var(--base-size-24, 24px) !important
+
+  // Resource management: allocated-time text after the progress bar.
+  .op-rm-allocated-time--bar + span.ml-2
+    margin-left: 0 !important
+    margin-right: var(--base-size-8, 8px) !important
+
+  // Resource management: show-allocations button label alignment.
+  .op-rm-show-allocations.text-left
+    text-align: right !important
+
+  // -------------------- Select arrows --------------------
+  // Native select: the base pins the arrow to the physical right with
+  // !important, which beats ordinary overrides; mirror with matching weight.
+  select:not(.FormControl-select)
+    background-position: left !important
+
+  // Primer select: the arrow icon mirrors itself via place-self: end, but the
+  // arrow-side paddings stay physical in the base.
+  .FormControl-select-wrap:after
+    padding-right: 0
+    padding-left: var(--base-size-4)
+
+  .FormControl-select-wrap .FormControl-select
+    padding-right: var(--control-medium-paddingInline-condensed)
+    padding-left: var(--base-size-20)
+
+  .FormControl-select-wrap[data-multiple] .FormControl-select
+    padding-right: var(--control-medium-paddingInline-condensed)
+    padding-left: var(--base-size-8)
+
+  // Work package type selector (full create form): base pins the display
+  // field padding with !important; mirror with matching weight.
+  .work-packages--type-selector:not(.wp-new-top-row--element) .inline-edit--display-field
+    padding-right: 0 !important
+    padding-left: 5px !important
+
+  // -------------------- Main menu hover accent --------------------
+  // The hover mixin pins a 5px accent to border-left with 8px padding (item
+  // default: 1px border + 12px x-spacing; 5+8 = 1+12 keeps content fixed).
+  .main-item-wrapper a:not(.Button):not(.TreeViewItemContent):hover,
+  .main-item-wrapper a:not(.Button):not(.TreeViewItemContent):focus,
+  .main-item-wrapper a:not(.Button):not(.TreeViewItemContent):active,
+  .main-menu .main-menu-item a:not(.Button):not(.TreeViewItemContent):hover,
+  .main-menu .main-menu-item a:not(.Button):not(.TreeViewItemContent):focus,
+  .main-menu .main-menu-item a:not(.Button):not(.TreeViewItemContent):active
+    border-width: 1px 5px 1px 1px
+    padding-left: var(--main-menu-x-spacing)
+    padding-right: 8px
+
+  // Item with a following toggler: base zeroes the right radii (item merges
+  // into the toggler on its right); in RTL the toggler sits left, merge left.
+  .main-item-wrapper a:not(.Button):not(.TreeViewItemContent):hover:has(+ .toggler),
+  .main-item-wrapper a:not(.Button):not(.TreeViewItemContent):focus:has(+ .toggler),
+  .main-item-wrapper a:not(.Button):not(.TreeViewItemContent):active:has(+ .toggler),
+  .main-menu .main-menu-item a:not(.Button):not(.TreeViewItemContent):hover:has(+ .toggler),
+  .main-menu .main-menu-item a:not(.Button):not(.TreeViewItemContent):focus:has(+ .toggler),
+  .main-menu .main-menu-item a:not(.Button):not(.TreeViewItemContent):active:has(+ .toggler)
+    border-top-left-radius: 0
+    border-bottom-left-radius: 0
+    border-top-right-radius: var(--borderRadius-medium)
+    border-bottom-right-radius: var(--borderRadius-medium)
+
+  // Adjacent toggler on item hover: base zeroes the left radii; mirror.
+  .main-item-wrapper a:not(.Button):not(.TreeViewItemContent):hover ~ .toggler,
+  .main-item-wrapper a:not(.Button):not(.TreeViewItemContent):focus ~ .toggler,
+  .main-item-wrapper a:not(.Button):not(.TreeViewItemContent):active ~ .toggler,
+  .main-menu .main-menu-item a:not(.Button):not(.TreeViewItemContent):hover ~ .toggler,
+  .main-menu .main-menu-item a:not(.Button):not(.TreeViewItemContent):focus ~ .toggler,
+  .main-menu .main-menu-item a:not(.Button):not(.TreeViewItemContent):active ~ .toggler
+    border-top-right-radius: 0
+    border-bottom-right-radius: 0
+    border-top-left-radius: var(--borderRadius-medium)
+    border-bottom-left-radius: var(--borderRadius-medium)
+
+  // -------------------- Radio-label segmented control --------------------
+  // Floated pill group: float, radio-inset padding, border-collapse margins
+  // and first/last radii all mirror.
+  .radio-label
+    float: right
+    padding: 6px calc(var(--base-size-16) + 12px + var(--base-size-8)) 6px var(--base-size-16)
+    margin-left: 0
+    margin-right: -1px
+
+  .radio-label:first-of-type
+    margin-right: 0
+    border-top-left-radius: 0
+    border-bottom-left-radius: 0
+    border-top-right-radius: 6px
+    border-bottom-right-radius: 6px
+
+  .radio-label:last-of-type
+    border-top-right-radius: 0
+    border-bottom-right-radius: 0
+    border-top-left-radius: 6px
+    border-bottom-left-radius: 6px
+
+  .radio-label .octicon
+    margin-left: 0
+    margin-right: var(--base-size-4)
+
+  // -------------------- Progress bar --------------------
+  .progress-bar
+    margin: 3px 0 -2px 6px
+
+  .progress-bar .inner-progress
+    float: right
+
+  // -------------------- Repository tree expander --------------------
+  // Plus/minus glyphs are direction-agnostic; only the icon gap mirrors.
+  tr.dir a.dir-expander i:before
+    margin-left: 0
+    margin-right: 5px
+
+  // -------------------- Advanced tooltip list indent --------------------
+  .advanced-tooltip-content ul
+    padding-left: 0
+    padding-right: 1.2em
+
+  // -------------------- Split-view chrome padding --------------------
+  // Base zeroes the right-side padding in partitioned split view; mirror to
+  // the left and restore the 16px defaults (#content-bodyRight defaults to 0).
+  .router--work-packages-partitioned-split-view:not(.router--work-packages-partitioned-split-view-details):not(.router--work-packages-partitioned-split-view-new) #content-body,
+  .router--work-packages-partitioned-split-view:not(.router--work-packages-partitioned-split-view-details):not(.router--work-packages-partitioned-split-view-new) #content-header
+    padding-left: 0
+    padding-right: 16px
+
+  .router--work-packages-partitioned-split-view:not(.router--work-packages-partitioned-split-view-details):not(.router--work-packages-partitioned-split-view-new) #content-bodyRight
+    padding-left: 0
+
+  .router--work-packages-partitioned-split-view:not(.router--work-packages-partitioned-split-view-details):not(.router--work-packages-partitioned-split-view-new) #content-bodyRight .toolbar-container,
+  .router--work-packages-partitioned-split-view:not(.router--work-packages-partitioned-split-view-details):not(.router--work-packages-partitioned-split-view-new) #content-body .toolbar-container,
+  .router--work-packages-partitioned-split-view:not(.router--work-packages-partitioned-split-view-details):not(.router--work-packages-partitioned-split-view-new) #content-header .toolbar-container
+    padding-right: 0
+    padding-left: 16px
+
+  // -------------------- Inline-label seam --------------------
+  // Segmented label+input: base removes the seam border on the touching side.
+  .inline-label > .form-label:first-child
+    border-right: 1px solid var(--borderColor-default)
+    border-left: 0
+
+  .inline-label > .form-label:last-child
+    border-left: 1px solid var(--borderColor-default)
+    border-right: 0
+
+  // -------------------- TreeView end toggle radii --------------------
+  // Toggle sits at the row's end; base rounds the corners facing the row.
+  .TreeViewRootUlStyles .TreeViewItemToggleEnd
+    border-top-left-radius: 0
+    border-bottom-left-radius: 0
+    border-top-right-radius: var(--borderRadius-medium)
+    border-bottom-right-radius: var(--borderRadius-medium)
+
+  // -------------------- Explicit direction utility --------------------
+  // .-rtl forces direction on demand; rtlcss would flip its alignment.
+  .-rtl
+    text-align: right
+
+  // -------------------- Base list indentation --------------------
+  ul,
+  ol
+    margin-left: 0
+    margin-right: 2rem
+
+  // -------------------- Primer buttons (.btn used in costs/budgets) --------------------
+  .btn .octicon
+    margin-right: 0
+    margin-left: var(--base-size-4)
+
+  .btn .Counter
+    margin-left: 0
+    margin-right: 2px
+
+  // -------------------- Primer menu-item internals --------------------
+  :is(.menu-item.selected, .menu-item[aria-selected=true], .menu-item[aria-current]:not([aria-current=false])):before
+    left: auto
+    right: 0
+
+  .menu-item .menu-warning
+    float: left
+
+  .menu-item .avatar
+    float: right
+    margin-right: 0
+    margin-left: var(--control-small-gap)
+
+  // -------------------- Pagination --------------------
+  // Previous/next chevrons are clip-path polygons; swap shapes and gaps.
+  .pagination .previous_page::before
+    margin-right: 0
+    margin-left: var(--base-size-4)
+    clip-path: polygon(6.2px 3.2px, 7.3px 3.2px, 11.5px 7.5px, 11.5px 8.5px, 7.3px 12.8px, 6.2px 11.7px, 9.9px 8px, 6.2px 4.3px, 6.2px 3.2px)
+
+  .pagination .next_page::after
+    margin-left: 0
+    margin-right: var(--base-size-4)
+    clip-path: polygon(9.8px 12.8px, 8.7px 12.8px, 4.5px 8.5px, 4.5px 7.5px, 8.7px 3.2px, 9.8px 4.3px, 6.1px 8px, 9.8px 11.7px, 9.8px 12.8px)
+
+  .Page
+    margin-right: 0
+    margin-left: var(--base-size-4)
+
+  .Page:last-child
+    margin-left: 0
+
+  // -------------------- Input-group seams --------------------
+  // First/last controls keep one rounded side; mirror which side (both .btn
+  // and .form-control use border-radius: 6px).
+  .input-group .form-control:first-child,
+  .input-group-button:first-child .btn
+    border-top-left-radius: 0
+    border-bottom-left-radius: 0
+    border-top-right-radius: 6px
+    border-bottom-right-radius: 6px
+
+  .input-group .form-control:last-child,
+  .input-group-button:last-child .btn
+    border-top-right-radius: 0
+    border-bottom-right-radius: 0
+    border-top-left-radius: 6px
+    border-bottom-left-radius: 6px
+
+  .input-group-button:first-child .btn
+    margin-right: 0
+    margin-left: -1px
+
+  .input-group-button:last-child .btn
+    margin-left: 0
+    margin-right: -1px
+
+  // -------------------- Admin filter items --------------------
+  .filter-item .count
+    float: left
+
+  .filter-item .bar
+    right: auto
+    left: 0
+
+  // -------------------- Main menu resizer (menu sits right in RTL) --------------------
+  .main-menu--resizer:hover
+    border-right: 0
+    border-left: 0.125rem solid var(--main-menu-border-color)
+
+  .main-menu--resizer .main-menu--navigation-toggler:not(.open)
+    left: auto
+    right: 1rem
+
+  // -------------------- Legacy dropdown menu items --------------------
+  .dropdown .dropdown-menu LI > A,
+  .dropdown .dropdown-menu .menu-item,
+  .drop-down .menu-drop-down-container LI > A,
+  .drop-down .menu-drop-down-container .menu-item
+    background-position: 100%
+    text-align: right
+    padding: 4px 10px 4px 13px
+
+  .dropdown .dropdown-menu LI > A .icon-hierarchy,
+  .dropdown .dropdown-menu .menu-item .icon-hierarchy,
+  .drop-down .menu-drop-down-container LI > A .icon-hierarchy,
+  .drop-down .menu-drop-down-container .menu-item .icon-hierarchy
+    padding-right: 0
+    padding-left: 5px
+
+  .dropdown .dropdown-menu LI > A .no-icon,
+  .dropdown .dropdown-menu .menu-item .no-icon,
+  .drop-down .menu-drop-down-container LI > A .no-icon,
+  .drop-down .menu-drop-down-container .menu-item .no-icon
+    margin-left: 0
+    margin-right: 19.09px
+
+  // -------------------- Toolbar item gaps --------------------
+  // (toolbar-item and title-container gap mirrors moved into the batch-26
+  // @media (max-width: 767px) block; the base gaps only exist there)
+
+  .toolbar-items .toolbar-item.-icon-only .button--icon
+    right: 0
+    left: 1px
+
+  // -------------------- Wiki / journals / search / repository --------------------
+  blockquote.icon:before
+    right: auto
+    left: 15px
+
+  .comments-icons
+    text-align: left
+
+  .comments-icons i
+    padding: 5px 5px 0 0
+
+  #search-results
+    margin-left: 0
+    margin-right: 2em
+
+  #search-results dd
+    padding-left: 0
+    padding-right: 30px
+
+  div#search-results-counts
+    float: left
+
+  div#search-results-counts li
+    float: right
+    margin-left: 0
+    margin-right: 1em
+
+  #changes-legend
+    float: left
+
+  #changes-legend li
+    float: right
+    margin-right: 0
+    margin-left: 1em
+
+  div.changeset-changes ul > ul
+    margin-left: 0
+    margin-right: 18px
+
+  // -------------------- Widgets --------------------
+  .widget-boxes .widget-box .widget-box--enumeration
+    margin-left: 0
+    margin-right: 1.5rem
+
+  .widget-box--blocks--upsell-image
+    background-position: center left
+
+  .widget-box--blocks--upsell-image:after
+    background: linear-gradient(to right, rgba(255, 255, 255, 0) 0%, rgb(255, 255, 255) 100%)
+
+  // -------------------- WP info panel --------------------
+  .wp-info-wrapper attribute-help-text .help-text--entry
+    margin: 0 -14px 0 10px
+
+  .wp-info-wrapper wp-status-button
+    margin-right: 0
+    margin-left: 1rem
+
+  // -------------------- Spot link / text field gaps --------------------
+  .spot-link .octicon:first-child:not(:last-child)
+    margin-right: 0
+    margin-left: 0.25rem
+
+  .spot-link .octicon:last-child:not(:first-child)
+    margin-left: 0
+    margin-right: 0.25rem
+
+  .spot-text-field--input:not(:first-child)
+    margin-left: 0
+    margin-right: 0.5rem
+
+  .spot-text-field--input:not(:last-child)
+    margin-right: 0
+    margin-left: 0.5rem
+
+  // -------------------- Hidden-navigation chrome offsets --------------------
+  #wrapper .hidden-navigation .PageHeader-contextBar,
+  #wrapper .hidden-navigation .op-breadcrumbs,
+  #wrapper .hidden-navigation .wp-show--header-container--breadcrumb,
+  #wrapper .hidden-navigation .PageHeader.PageHeader--noBreadcrumb .PageHeader-titleBar
+    margin-left: 0
+    margin-right: 30px
+
+  // -------------------- Advanced tooltip (fixed, caret mirrors) --------------------
+  .advanced-tooltip-content
+    margin-left: 0
+    margin-right: 14px
+
+  .advanced-tooltip-content:before
+    left: auto
+    right: -16px
+    border-color: transparent transparent transparent #a7cbe1
+
+  .advanced-tooltip-content:after
+    left: auto
+    right: -14px
+    border-color: transparent transparent transparent #e3f5ff
+
+  // -------------------- Backlogs plugin --------------------
+  .controller-backlogs\/backlog.action-show #content-body,
+  .controller-backlogs\/backlog.action-details #content-body,
+  .controller-backlogs\/backlog.action-show #content:has(#content-bodyRight > *) #content-body,
+  .controller-backlogs\/backlog.action-details #content:has(#content-bodyRight > *) #content-body
+    padding-left: 0
+    padding-right: 16px
+
+  // -------------------- AvatarStack (used in resource mgmt + documents) --------------------
+  .AvatarStack-body .avatar
+    margin-right: 0
+    margin-left: -11px
+
+  :is(.AvatarStack-body:hover:not([data-disable-expand]), .AvatarStack-body:focus-within:not([data-disable-expand])) .avatar
+    margin-right: 0
+    margin-left: var(--base-size-4)
+
+  // -------------------- Primer TimelineItem (project timeline graph) --------------------
+  .TimelineItem
+    margin-left: 0
+    margin-right: var(--stack-gap-normal)
+
+  .TimelineItem:before
+    left: auto
+    right: 0
+
+  .TimelineItem-badge
+    margin-right: calc(1px + var(--control-medium-size) / -2)
+    margin-left: var(--controlStack-medium-gap-condensed)
+
+  .TimelineItem-avatar
+    left: auto
+    right: -72px
+
+  .TimelineItem-break
+    margin-left: 0
+    margin-right: -56px
+
+  // -------------------- PageHeader leading action --------------------
+  .PageHeader-leadingAction
+    margin-right: 0
+    margin-left: var(--base-size-4)
+
+  // -------------------- Generic icon pseudo padding --------------------
+  .icon:before
+    padding: 10px 10px 0 5px
+
+  // -------------------- Hierarchy header + breadcrumb gaps --------------------
+  .hierarchy-header--outer-span > .dropdown-indicator
+    text-align: left
+
+  display-field .hierarchy-items > span,
+  .inline-edit--display-field.hierarchy-items > span,
+  .path > span
+    margin-right: 0
+    margin-left: 0.25rem
+
+  // -------------------- Blockquote bars --------------------
+  // The quote bar moves to the right; text indents follow it.
+  blockquote
+    margin-left: 0
+    margin-right: 2.4em
+    padding-left: 0
+    padding-right: 1.2em
+    border-left: 0
+    border-right: 3px solid #e0e0e0
+
+  .op-uc-blockquote
+    border-left: 0
+    border-right: 3px solid #e0e0e0
+
+  // -------------------- Primer Banner --------------------
+  .Banner .Banner-close
+    margin-left: 0
+    margin-right: var(--controlStack-medium-gap-condensed)
+
+  // -------------------- Primer SegmentedControl --------------------
+  // The separator between items mirrors with its -1px inset overlap.
+  .SegmentedControl-item:not(:first-child):before
+    border-left: 0
+    border-right: var(--borderWidth-thin) solid var(--borderColor-default)
+    inset: 0 -1px 0 0
+
+  // -------------------- Primer UnderlineNav --------------------
+  .UnderlineNav .Counter
+    margin-left: 0
+    margin-right: var(--control-medium-gap)
+
+  .UnderlineNav-octicon
+    margin-right: 0
+    margin-left: var(--control-medium-gap)
+
+  .op-document-view .UnderlineNav
+    padding-left: 0
+    padding-right: var(--base-size-16, 1rem)
+
+  .op-document-view:not(.document-page-layout_desktop-device) .UnderlineNav
+    margin-left: 0
+    margin-right: var(--base-size-16, 1rem)
+    padding-left: 0
+    padding-right: 0
+
+
+  // -------------------- TreeView (main menu tree) --------------------
+  .TreeViewRootUlStyles .TreeViewItemLevelLine
+    border-right: 0
+    border-left: var(--borderWidth-thin) solid
+
+  :is(.TreeViewRootUlStyles .TreeViewItem > .TreeViewItemContainer:has(.TreeViewItemContent[aria-current=true])):after
+    left: auto
+    right: calc(-1 * var(--base-size-8))
+
+  .TreeViewRootUlStyles .TreeViewItemContent,
+  :is(.TreeViewRootUlStyles .TreeViewItemContent) .TreeViewItemCheckbox
+    text-align: right
+
+  // -------------------- Radio input next to its label --------------------
+  .radio-input
+    float: right
+    margin: 10px var(--base-size-16) 0 calc(var(--base-size-32) * -1)
+
+  // -------------------- Breadcrumb separator --------------------
+  // The separator is a 15deg-skewed bar; mirror border side and rotation.
+  .breadcrumb-item:after
+    border-right: 0
+    border-left: .1em solid var(--borderColor-neutral-emphasis)
+    transform: rotate(-15deg) translateY(.0625em)
+
+  // -------------------- Unread Box row accent --------------------
+  .Box-row.Box-row--unread,
+  .Box-row.unread
+    box-shadow: inset -2px 0 0 var(--borderColor-accent-emphasis)
+
+  // -------------------- Primer Button internals --------------------
+  .Button-content > :not(:last-child)
+    margin-right: 0
+    margin-left: var(--control-medium-gap)
+
+  :is(.Button--small .Button-content) > :not(:last-child)
+    margin-right: 0
+    margin-left: var(--control-small-gap)
+
+  :is(.Button--large .Button-content) > :not(:last-child)
+    margin-right: 0
+    margin-left: var(--control-large-gap)
+
+  .Button-trailingAction
+    margin-right: 0
+    margin-left: calc(var(--base-size-4) * -1)
+
+  // -------------------- Primer Progress items --------------------
+  .Progress-item + .Progress-item
+    margin-left: 0
+    margin-right: var(--base-size-2)
+
+  // -------------------- Searchable menu (filters) --------------------
+  .searchable-menu--search-ul
+    left: auto !important
+    right: 0 !important
+
+  .searchable-menu input[type=text].searchable-menu--search-input
+    box-shadow: -1px 1px 4px rgba(0, 0, 0, 0.15)
+    padding: 0px 10px 0px 30px
+
+  .searchable-menu--search-icon
+    right: auto
+    left: 10px
+
+  // -------------------- Toolbar title / main menu bits --------------------
+  .title-container ul
+    float: right
+
+  .main-item--badge
+    margin-left: 0
+    margin-right: 5px
+
+  .__hl_dot::before
+    margin-right: 0
+    margin-left: 4px
+
+  // -------------------- Content helpers --------------------
+  .no-icon
+    margin-left: 0
+    margin-right: 15px
+
+  .indent
+    padding-left: 0
+    padding-right: 10px
+
+  li.change
+    padding: 1px 20px 1px 0
+
+  tr.entry.file td.filename a
+    margin-left: 0
+    margin-right: 24px
+
+  .avatar-link
+    float: right
+
+  .note .spinner
+    margin-right: 0
+    margin-left: 3px
+
+  .color--milestone-icon,
+  .color--phase-icon
+    margin-right: 0
+    margin-left: 5px
+
+  // -------------------- Legacy icon paddings --------------------
+  [data-icon]:before,
+  #errorExplanation:before
+    padding: 10px 10px 0 5px
+
+  #errorExplanation:before
+    float: right
+
+  [data-icon2]:before,
+  .icon2:before
+    padding: 0 7px 0 20px
+
+  [data-icon3]:before,
+  .icon3:before
+    padding: 0 0 0 0.5rem
+
+  [data-icon4]:before
+    padding: 0 3px 0 8px
+
+  [data-icon5]:before,
+  .icon5:before,
+  .icon6:before
+    padding: 0 9px 0 7px
+
+  [data-icon-sub-menu]:before
+    float: left
+
+  // -------------------- Legacy drop-down container --------------------
+  .drop-down .menu-drop-down-container
+    right: auto
+    left: 0
+
+  // -------------------- Webkit autofill button --------------------
+  .input-hide-webkit-autofill::-webkit-contacts-auto-fill-button
+    right: auto
+    left: 0
+
+  // -------------------- Split-view content padding --------------------
+  #content:has(#content-bodyRight > *) #content-body,
+  #content:has(#content-bodyRight > *) #content-header
+    padding-right: 0
+    padding-left: 1rem
+
+  .router--work-packages-base.router--work-packages-partitioned-split-view-details #content:has(#content-bodyRight > *) #content-body,
+  .router--work-packages-base.router--work-packages-partitioned-split-view-details #content:has(#content-bodyRight > *) #content-header,
+  .router--work-packages-base.router--work-packages-partitioned-split-view-new #content:has(#content-bodyRight > *) #content-body,
+  .router--work-packages-base.router--work-packages-partitioned-split-view-new #content:has(#content-bodyRight > *) #content-header
+    padding-right: 16px
+    padding-left: 0
+
+  .router--work-packages-base.router--work-packages-partitioned-split-view-details #content:has(#content-bodyRight > *) #content-bodyRight,
+  .router--work-packages-base.router--work-packages-partitioned-split-view-new #content:has(#content-bodyRight > *) #content-bodyRight
+    padding-left: 0
+
+// -------------------- Batch 21: chrome + component physical mirrors --------------------
+// Values verified against compiled public/assets/frontend/styles.css (orig) and the
+// rtlcss flipped output; each rule sets the flipped (mirrored) value and restores the base side.
+[dir=rtl]
+  // Main menu edge: border + drop shadow move to the content-facing side
+  .main-menu
+    border-left-style: solid
+    border-left-width: var(--main-menu-border-width)
+    border-left-color: var(--main-menu-border-color)
+    border-right: none
+    box-shadow: -1px 1px 4px rgba(0, 0, 0, 0.15)
+
+  @media screen and (max-width: 1011px)
+    .main-menu
+      box-shadow: -1px 1px 4px rgba(0, 0, 0, 0.15)
+
+  // Breadcrumb offset base sits in this media query; the earlier unwrapped override
+  // missed the at-context. Values unchanged (margin-left: 0; margin-right: 30px).
+  @media only screen and (max-width: 1011px)
+    #wrapper .hidden-navigation #content:has(#content-bodyRight > *) .op-wp-breadcrumb
+      margin-left: 0
+      margin-right: 30px
+
+  // Primer buttons
+  .btn-octicon
+    margin-right: 5px
+    margin-left: 0
+
+  .btn-with-count
+    float: right
+    border-top-left-radius: 0
+    border-bottom-left-radius: 0
+    border-top-right-radius: 6px
+    border-bottom-right-radius: 6px
+
+  .social-count
+    float: right
+    border-left: 1px solid var(--button-default-borderColor-rest, var(--color-btn-border))
+    border-right: 0
+    border-top-right-radius: 0
+    border-bottom-right-radius: 0
+    border-top-left-radius: 6px
+    border-bottom-left-radius: 6px
+
+  // Primer dropdown item: inline-start is the spacious side
+  .dropdown-item
+    padding: var(--control-small-paddingBlock) var(--control-medium-paddingInline-spacious) var(--control-small-paddingBlock) var(--control-medium-paddingInline-condensed)
+
+  // Legacy icon dropdown (30px icon gutter + 8px icon position)
+  .dropdown.has-icons LI > A
+    padding-right: 30px
+    padding-left: 13px
+    background-position: calc(100% - 8px) center
+
+  // ActionBar (Primer): items and dividers float the other way
+  .ActionBar-item
+    float: right
+
+  .ActionBar-divider
+    float: right
+    border-right: var(--borderWidth-thin) solid var(--borderColor-muted)
+    border-left: 0
+
+  // Primer Truncate: gap between truncated segments
+  :is(.Truncate > .Truncate-text) + .Truncate-text
+    margin-right: var(--control-small-gap)
+    margin-left: 0
+
+  // Horizontal form fields
+  .hfields .btn
+    margin: 28px -20px 0 25px
+    float: right
+
+  // Menu sub-icons
+  .icon-sub-menu
+    float: left
+
+  // Info toast icon position
+  #errorExplanation.info::before
+    right: 0.625rem
+    left: auto
+
+  // Work package details pane
+  .work-packages--details .op-tab-row
+    padding-right: 20px
+    padding-left: 0
+
+  .work-packages--details-content.-create-mode,
+  .work-packages--details-header
+    padding: 0 20px 10px 5px
+
+  .work-package-details-tab
+    padding: 0 20px 10px 8px
+
+  .work-packages-full-view--split-left
+    border-left: 1px solid var(--borderColor-default)
+    border-right: 0
+
+  .work-packages-full-view--split-left .work-packages--panel-inner
+    padding: 0px 0 20px 5px
+
+  .work-packages-full-view--split-right .work-packages--panel-inner
+    padding: 5px 15px 10px 0
+
+  .work-packages-full-view--split-right .tabcontent
+    padding-left: 8px
+    padding-right: 0
+
+  // Relations
+  .relation-row--id-cell
+    padding-right: 5px !important
+    padding-left: 0 !important
+
+  .relation-row--type-label
+    margin-left: 5px
+    margin-right: 0
+
+  .relations-header--icon:before
+    padding: 0 0 0 2px
+
+  .wp-relations-controls-section
+    text-align: left
+
+  .wp-relations-create-button .-create-button-full-width
+    padding-left: 25px
+    padding-right: 0
+
+  .wp-relations-status-field
+    margin-right: 2px
+    margin-left: 0
+
+  .wp-relations-create--form .wp-relations-input-section
+    margin-left: 10px
+    margin-right: 0
+
+  .wp--details--switch-fullscreen-wrapper
+    text-align: left
+
+  // Inline edit
+  .display-field--scheduling-icon
+    margin-left: 0.25rem
+    margin-right: 0
+
+  .inline-edit--display-field .custom-option
+    padding-left: 5px
+    padding-right: 0
+
+  .inline-edit--display-field.split-time-field .-actual-value
+    text-align: left
+
+  .inline-edit--container.-no-label:not(.-active) .inline-edit--display-field
+    padding: 5px 5px 5px 0
+
+  .textarea-wrapper.inline-label .inplace-edit--controls
+    left: 33px
+    right: auto
+
+  .inplace-edit--controls
+    float: left
+
+  i.icon-left
+    padding: 0 0 0 5px
+
+  i.icon-right
+    padding: 0 4px 0 0
+
+  // Activity stream comment gutter
+  .work-package-comment--icon
+    border-right: 1px solid var(--borderColor-default)
+    border-left: 0
+
+  .user-comment.wiki ul
+    padding-right: 18px
+    padding-left: 0
+
+  .comments-number
+    left: 0
+    right: auto
+
+  .action-icon::before
+    padding: 0 0.3em 0 0
+
+  .tab-content--padding-right
+    padding-left: 25px
+    padding-right: 0
+
+  // Headings with avatars
+  h1 .op-principal,
+  h2 .op-principal,
+  h3 .op-principal,
+  h4 .op-principal
+    margin-left: 5px
+    margin-right: 0
+
+  // Tooltip trigger affordance
+  [data-tooltip]
+    padding-left: 5px
+    padding-right: 0
+
+  [data-tooltip].-multiline:after
+    text-align: right
+
+  // ng-select avatar spacing
+  .ng-option .op-avatar,
+  .ng-optgroup .op-avatar
+    margin-left: 8px
+    margin-right: 0
+
+  // Custom actions admin
+  .custom-actions
+    margin-left: -10px
+    margin-right: 0
+
+  section.hide-section hide-section-link
+    margin-right: 10px
+    margin-left: 0
+
+  // Top menu search sits at the far side
+  .top-menu-search--wrapper
+    float: right
+
+  // Contextual action links float
+  .contextual
+    float: left
+    padding-right: 10px
+    padding-left: 0
+
+  span.contextual-info
+    padding-right: 0.25rem
+    padding-left: 0
+
+  div.box-actions
+    float: left
+
+  // Menu blocks icon spacing
+  .menu-blocks--container .menu-block--icon:before
+    padding-right: 10px
+    padding-left: 0
+
+  // (The batch-30 CKEditor code-block language-label mirror was removed in
+  // batch 34: its base rule _ckeditor.sass targets .op-ckeditor--code-block*,
+  // classes absent from the vendored CKEditor build - dead-in-op. The live
+  // widget label .op-uc-code-block--language is already mirrored below at the
+  // op-* component section and was runtime-validated under Arabic UI.)
+
+  .ckeditor-type-balloon
+    margin-right: 25px
+    margin-left: 0
+
+  // Login page auth provider icons
+  .login-auth-providers .auth-provider-icon
+    margin-left: var(--base-size-8)
+    margin-right: 0
+
+  // Avatar edit badge
+  .avatars--edit-badge
+    left: 0
+    right: auto
+
+  // Mobile OTP QR centering offset
+  .mobile-otp-qr-form .qr-code-element
+    margin-left: 50px
+    margin-right: 0
+
+  // Team planner assignee remove button
+  .tp-assignee--remove
+    padding-right: 0.5rem
+    padding-left: 0
+
+  // Report drill-down arrows
+  td .drill_down,
+  th .drill_down
+    float: left
+
+  // Filters
+  .advanced-filters--filter-value2
+    margin-right: 0.5rem
+    margin-left: 0
+
+  .advanced-filters--remove-filter
+    text-align: left
+
+  .simple-filters--container .simple-filters--close,
+  .advanced-filters--container .advanced-filters--close
+    left: var(--stack-padding-condensed)
+    right: auto
+
+  // Spot components
+  .spot-text-field--clear-button:not(:last-child)
+    margin-left: 0.5rem
+    margin-right: 0
+
+  .spot-modal--subheader
+    padding-right: 1rem
+    padding-left: 0
+
+  .spot-form-field--help-text
+    padding-right: 0.25rem
+    padding-left: 0
+
+  .spot-form-field--actions > *
+    margin-left: 0.5rem
+    margin-right: 0
+
+  .spot-selector-field--input
+    padding-left: 0.5rem
+    padding-right: 0
+
+  .spot-selector-field--input_reversed
+    margin-right: auto
+    margin-left: 0
+    padding-right: 0.5rem
+    padding-left: 0
+
+  // Spot switch knob travel mirrors
+  .spot-switch--fake::before
+    right: 1px
+    left: auto
+
+  .spot-switch--input:checked + .spot-switch--fake::before
+    right: calc(100% - 1rem - 1px)
+    left: auto
+
+  // Document module loading skeleton gutter (matches BlockNote gutter)
+  .document-loading-skeleton
+    padding-right: 48px
+    padding-left: 0
+
+  // Collapsed-menu expand button
+  #menu-toggle--expand-button
+    right: 11px
+    left: auto
+
+  // Type configuration variant comparison
+  // (selector fixed in batch 29: the base class is
+  // .type-variant-comparison--label_indented; the earlier .label_indented
+  // form matched nothing and left the base padding-left:16px unmirrored)
+  .type-variant-comparison--scroll .type-variant-comparison--label_indented
+    padding-right: 16px
+    padding-left: 0
+
+  // FormControl advanced radio nesting indent
+  .FormControl-advanced-radio-nested
+    padding-right: calc(var(--base-size-12) + var(--base-size-16) + var(--base-size-8))
+    padding-left: var(--base-size-12)
+
+  // FormControl file field menu button
+  .FormControl-file-field-wrap .FormControl-file-field-menu
+    left: var(--base-size-8)
+    right: auto
+
+  // Upsell banner link
+  .upsell-actions .openproject--static-link
+    margin-right: 1rem
+    margin-left: 0
+
+  // News author avatar
+  .news-author-avatar .op-avatar
+    margin-left: 10px
+    margin-right: 0
+
+  // Icon control overlap
+  .icon-control
+    margin-right: -1px
+    margin-left: 0
+
+  // Watchers list avatars
+  .work-package--watchers op-principal
+    margin-left: 5px
+    margin-right: 0
+
+  // Attributes key/value replacement label
+  .attributes-key-value--key > wp-replacement-label
+    padding-left: 0.5rem
+    padding-right: 0
+
+  // Attributes group toggleable header
+  .attributes-group.-toggleable .attributes-group--header-container
+    padding-right: 5px
+    padding-left: 0
+
+  // Versions list: status icon gutter
+  tr.version td.name
+    padding-right: 26px
+    padding-left: 0
+
+  tr.version td.name.icon-link:before
+    margin-right: -23px
+    margin-left: 0
+    padding-left: 5px
+    padding-right: 0
+
+  // Costs admin separator
+  .costs.costTypes .separator
+    margin-right: -0.2em
+    margin-left: 0
+
+  // Global loading spinner centering (no transform on base rule)
+  #global-loading-indicator
+    right: 50%
+    left: auto
+
+  // Corner resizer triangle + cursor
+  .resizer
+    border-right: 20px solid transparent
+    border-left: 0
+    cursor: nesw-resize
+
+  // Document page layout: grid areas flow RTL, side panel lands left
+  .document-page-layout--right
+    border-right: 1px solid var(--borderColor-default)
+    border-left: none
+
+  @media screen and (max-width: 1011px)
+    .document-page-layout--right
+      border-right: none
+
+  // Document view full-bleed: base zeroes the left padding; mirror to the right
+  @media screen and (min-width: 1011px)
+    .controller-documents:has(.op-document-view) #content-body,
+    .controller-documents:has(.op-document-view) #content-header
+      padding-right: 0
+      padding-left: 16px
+
+  .controller-documents:has(.op-document-view) #content-body:has(.op-document-view:not(.document-page-layout_desktop-device))
+    padding-right: 0
+    padding-left: 16px
+
+  // Document view drops the breadcrumb offset; drop the mirrored offset
+  #wrapper .hidden-navigation .document-page-layout_desktop-device .PageHeader-contextBar
+    margin-right: 0
+    margin-left: 0
+
+  // FullCalendar nav buttons: OP pins chevron glyph content per button
+  // (@extend .icon-arrow-left1/right3 in vendor/_full_calendar.sass), which
+  // defeats FullCalendar's own RTL icon-class swap. Under RTL, "previous"
+  // moves toward the right (time flows right-to-left), so swap glyph content.
+  #content-wrapper .fc .fc-header-toolbar.fc-toolbar .fc-toolbar-chunk
+    .fc-prev-button .fc-icon:before
+      content: "\f115"
+
+    .fc-next-button .fc-icon:before
+      content: "\f10f"
+
+  // FullCalendar toolbar spacing (vendor/_full_calendar.sass):
+  // gaps between groups and before the today button are physical; mirror them.
+  #content-wrapper .fc .fc-header-toolbar.fc-toolbar .fc-toolbar-chunk
+    .fc-button-group:not(:first-child)
+      margin-left: 0
+      margin-right: 8px
+
+    .fc-today-button
+      margin-left: 0
+      margin-right: 0.5rem
+
+    // OP zeroes margin-right on grouped buttons; harmless in LTR (FC collapses
+    // borders via margin-left:-1px) but it overrides FC's own RTL collapse
+    // (margin-right:-1px on :not(:first-child)). Restore it under RTL.
+    .fc-button-group .fc-button:not(:first-child)
+      margin-right: -1px
+
+      &.fc-button-active
+        margin-right: -1px !important
+
+  // My time management views (app/components/my/time_management): the FC grid
+  // mirrors natively under RTL (first day renders rightmost), so zeroed frame
+  // borders, card icon corner, timer gap, duration padding and axis cushion
+  // must move to the mirrored side. Selectors match their bases part-for-part.
+  .my-time-management-calendar-view .fc-scrollgrid,
+  .my-time-management-stack-view .fc-scrollgrid
+    th:first-child, td:first-child
+      border-left: 1px solid var(--fc-border-color)
+      border-right: 0
+
+    th:last-child, td:last-child
+      border-right: 1px solid var(--fc-border-color)
+      border-left: 0
+
+  .my-time-management-calendar-view .op-fc-wrapper
+    .calendar-time-entry-event,
+    .calendar-allocation-event
+      .te-entry-card--timer
+        margin-right: 0
+        margin-left: 4px
+
+      .te-entry-card--duration
+        padding-right: 0
+        padding-left: var(--base-size-20)
+
+      .te-entry-card--icon
+        right: auto
+        left: 8px
+
+      &.fc-timegrid-event-short,
+      &.fc-daygrid-block-event
+        .te-entry-card--duration
+          padding-left: 0
+
+        .te-entry-card--icon
+          margin-left: 0
+          margin-right: auto
+
+  .my-time-management-stack-view
+    .te-entry-card--timer
+      margin-right: 0
+      margin-left: 4px
+
+    .te-entry-card--duration
+      padding-right: 0
+      padding-left: var(--base-size-20)
+
+    .te-entry-card--icon
+      right: auto
+      left: 8px
+
+    .fc-timegrid-event-short
+      .te-entry-card--duration
+        padding-left: 0
+
+      .te-entry-card--icon
+        margin-left: 0
+        margin-right: auto
+
+    .fc-timegrid-slot-label-cushion
+      padding-right: 0
+      padding-left: 8px
+
+  // FullCalendar h-event hover resizer: FC flips the end handle to the left
+  // edge under RTL, where OP's physical margin-right:14px becomes a no-op and
+  // the handle loses its inset. Mirror the margin side. (justify-content
+  // flips correctly via direction; grips stay interior-facing.)
+  #content-wrapper .fc .fc-event:hover .fc-event-resizer-end
+    margin-right: 0
+    margin-left: 14px
+
+  // -------------------- Batch 26: pagination chevron clip-paths --------------------
+  // Base pins the chevron direction physically via clip-path polygons (same class
+  // of defect as the FullCalendar chevrons in batch 22): previous = left-pointing
+  // polygon, next = right-pointing. Under RTL the page flow reverses, so swap the
+  // polygons and mirror the icon/text gap margins. Same @supports context as base.
+  @supports (clip-path: polygon(50% 0, 100% 50%, 50% 100%))
+    .pagination .previous_page::before
+      margin-right: 0
+      margin-left: var(--base-size-4)
+      clip-path: polygon(6.2px 3.2px, 7.3px 3.2px, 11.5px 7.5px, 11.5px 8.5px, 7.3px 12.8px, 6.2px 11.7px, 9.9px 8px, 6.2px 4.3px, 6.2px 3.2px)
+
+    .pagination .next_page::after
+      margin-left: 0
+      margin-right: var(--base-size-4)
+      clip-path: polygon(9.8px 12.8px, 8.7px 12.8px, 4.5px 8.5px, 4.5px 7.5px, 8.7px 3.2px, 9.8px 4.3px, 6.1px 8px, 9.8px 11.7px, 9.8px 12.8px)
+
+  // -------------------- Batch 26: toolbar gaps (mobile) --------------------
+  // Base @media (max-width: 767px): gap after the title sits on margin-right and
+  // the inter-item gap on margin-left. Mirror both inside the same media context.
+  @media screen and (max-width: 767px)
+    .toolbar-container .title-container:not(editable-toolbar-title)
+      margin-right: 0
+      margin-left: 10px
+
+    .toolbar-container .toolbar-items .toolbar-item
+      margin: 0 10px 0 0
+
+  // -------------------- Batch 26: dropdown menu item padding --------------------
+  // Base asymmetric horizontal padding 4px 13px 4px 10px -> mirror.
+  .dropdown .dropdown-menu LI > A,
+  .dropdown .dropdown-menu .menu-item,
+  .drop-down .menu-drop-down-container LI > A,
+  .drop-down .menu-drop-down-container .menu-item
+    padding: 4px 10px 4px 13px
+
+  // -------------------- Batch 26: WP router flush-side mirrors --------------------
+  // Base (extended-content--right mixin): WP list/full views drop the RIGHT content
+  // padding so the table/scrollable area reaches the viewport edge (scrollbar at the
+  // edge). Under RTL the flush side is the left, so zero the left padding and
+  // restore the right one. Split-view-details/new states were already mirrored in
+  // the "Split-view content padding" section; #content-bodyRight has padding:0 in
+  // the base, so its zeroing rows are neutral.
+  .router--work-packages-partitioned-split-view:not(.router--work-packages-partitioned-split-view-details):not(.router--work-packages-partitioned-split-view-new)
+    #content-body,
+    #content-header
+      padding-right: 16px
+      padding-left: 0
+
+  // Same zeroing for the full view exists only at >= 543px in the base
+  @media screen and (min-width: 543px)
+    .router--work-packages-full-view:not(.router--work-packages-full-create)
+      #content-body,
+      #content-header
+        padding-right: 16px
+        padding-left: 0
+
+  // The API docs page flushes BOTH edges (extended-content--right AND
+  // extended-content--left): body/header padding stays 0 on both sides
+  // (neutral), while the toolbar inset (16px right / 20px left) and the
+  // filters margin (16px right / 20px left) swap sides under RTL.
+  .api-docs
+    // body/header: both insets swap (16px right / 20px left in the base).
+    // bodyRight only carries the 16px right inset in the base (the --left
+    // mixin does not touch it), so its mirror is 0 right / 16px left.
+    #content-body .toolbar-container,
+    #content-header .toolbar-container
+      padding-right: 20px
+      padding-left: 16px
+
+    #content-bodyRight .toolbar-container
+      padding-right: 0
+      padding-left: 16px
+
+    #content-body .work-packages--filters-optional-container,
+    #content-header .work-packages--filters-optional-container
+      margin-right: 20px
+      margin-left: 16px
+
+    #content-bodyRight .work-packages--filters-optional-container
+      margin-right: 0
+      margin-left: 16px
+
+  // -------------------- Batch 26: hidden-navigation breadcrumb --------------------
+  // Base @media (max-width: 1011px): margin-left:30px clears the menu expand
+  // button, which sits at left:11px in LTR. Batch 21 moved the button to
+  // right:11px under RTL, so the clearance margin must move to the right too.
+  @media only screen and (max-width: 1011px)
+    #wrapper .hidden-navigation #content:has(#content-bodyRight > *) .op-wp-breadcrumb
+      margin-left: 0
+      margin-right: 30px
+
+  // -------------------- Batch 27: list indents + form layout --------------------
+  // List indent: the base puts the global 2rem indent on margin-left, and
+  // .op-uc-list (user-content lists) is the one family that intentionally
+  // keeps it - the base even exempts it from a zeroing reset via
+  // .Box > ul:not(.op-uc-list). Mirror the indent ONLY there: a bare
+  // [dir=rtl] ul/ol mirror would out-specificity the ~174 component rules
+  // that zero list margins via single classes and break their layouts.
+  // (OP's authored .-rtl ul/ol utility uses the same right-side pattern.)
+  .op-uc-list,
+  .op-uc-list ul,
+  .op-uc-list ol
+    margin-left: 0
+    margin-right: 2rem
+
+  // Chrome's UA sheet gives dd margin-inline-start:40px, which lands on
+  // margin-right under RTL; the base margin-left:0 does not cancel it there.
+  dd
+    margin-right: 0
+
+  // .btn .octicon gap was mirrored earlier; the only-child zero must zero the
+  // same (mirrored) side.
+  .btn .octicon:only-child
+    margin-left: 0
+
+  // Form error/instruction indent: the desktop label-column indent
+  // (margin-left: 16.67% / 33.33%) was mirrored to margin-right in an earlier
+  // batch. The full-width/vertical/grouping variants and the mobile reset
+  // zero the left margin only, so under RTL they must zero the right one.
+  .form--field.-full-width .form--field-extra-actions,
+  .form--field.-full-width .form--field-error,
+  .form--field.-full-width .form--field-instructions,
+  .form--field.-full-width .form--field.-indented,
+  .form.-vertical .form--field-extra-actions,
+  .form.-vertical .form--field-error,
+  .form.-vertical .form--field-instructions,
+  .form.-vertical .form--field.-indented,
+  .form--field.-vertical .form--field-instructions,
+  .form--grouping .form--grouping-row .form--field-instructions
+    margin-right: 0%
+
+  @media screen and (max-width: 543px)
+    .form--label,
+    .attributes-key-value--key,
+    .form--field-container,
+    .form--field-instructions
+      margin-right: 0
+
+    form .form--field-instructions
+      margin-right: 0
+
+    form.-wide-labels .form--field .form--label,
+    form .form--field.-wide-label .form--label,
+    form .form--label,
+    form .attributes-key-value--key,
+    form .form--field-container,
+    form .form--select-container
+      margin-right: 0
+
+  // Inline label gap after the label text mirrors to the left.
+  .inline-label > .form-label.-transparent
+    margin-right: 0
+    margin-left: 5px
+
+  // Joined inline-button group: base removes the LEFT border for seams and
+  // puts the outer radius on first(left)/last(right). Flex order flips under
+  // RTL, so seams move to the right border and the radii swap ends.
+  .form--field-inline-buttons-container .form--field-inline-button
+    border-left-width: 1px
+    border-right-width: 0px
+
+  .form--field-inline-buttons-container .form--field-inline-button:first-of-type
+    border-right-width: 1px
+    border-top-left-radius: 0
+    border-bottom-left-radius: 0
+    border-top-right-radius: var(--borderRadius-medium)
+    border-bottom-right-radius: var(--borderRadius-medium)
+
+  .form--field-inline-buttons-container .form--field-inline-button:last-of-type
+    border-top-right-radius: 0
+    border-bottom-right-radius: 0
+    border-top-left-radius: var(--borderRadius-medium)
+    border-bottom-left-radius: var(--borderRadius-medium)
+
+  // -------------------- Batch 28: breadcrumbs + relations button --------------------
+  // Breadcrumb separator: base is a vertical bar leaning forward (rotate 15deg)
+  // with a .5em/.15em asymmetric gap. Under RTL the flow reverses: lean the bar
+  // the other way and mirror the gap. The bar itself is a zero-width element
+  // drawn by border-right, which needs no side swap.
+  .breadcrumb-item:after
+    margin: 0 .5em 0 .15em
+    transform: rotate(-15deg) translateY(.0625em)
+
+  // Baseline old-field principal name: the base !important zero targets the
+  // .op-principal--name margin-left, which an earlier batch mirrored to
+  // margin-right - zero the mirrored side too.
+  .op-table-baseline--old-field .op-principal--name
+    margin-right: 0 !important
+
+  // Negative pull aligning the relations create button mirrors to the right.
+  wp-query-group .wp-relations-create-button
+    margin-left: 0
+    margin-right: -6px
+
+  // Spot breadcrumb inter-crumb gaps (not-first-child margin-left) mirror.
+  .spot-breadcrumbs--crumb-action-item:not(:first-child),
+  .spot-breadcrumbs--crumb-divider,
+  .spot-breadcrumbs--crumb:not(:first-child)
+    margin-left: 0
+    margin-right: 0.25rem
+
+  // -------------------- Batch 29: menu tree + navigation residues --------------------
+  // Selected tree-menu item: the 7px title inset mirrors to the right.
+  #main-menu ul ul.main-menu--children ul.pages-hierarchy .tree-menu--item.-selected .tree-menu--title,
+  div.wiki ul.pages-hierarchy .tree-menu--item.-selected .tree-menu--title,
+  .pages-hierarchy .tree-menu--item.-selected .tree-menu--title
+    padding-left: 0
+    padding-right: 7px
+
+  // Toggler anchors: the base zeroes padding-left; the mirrored anchor
+  // padding sits on the right (8px), so the toggler must zero the right.
+  .main-menu ul:not(.TreeViewRootUlStyles) li a:not(.Button).toggler
+    padding-right: 0
+
+  // Hidden-navigation mobile breadcrumb reset: the 30px clearance it resets
+  // moved to margin-right in batch 26, so the reset must zero the right too.
+  @media only screen and (max-width: 543px)
+    #wrapper .hidden-navigation .wp-show--header-container--breadcrumb,
+    #wrapper .hidden-navigation .PageHeader.PageHeader--noBreadcrumb .PageHeader-titleBar
+      margin-right: 0
+
+  // Project-select dropdown body: asymmetric margin (16px except right:0)
+  // mirrors the zeroed side.
+  .op-project-select--body
+    margin-right: var(--base-size-16)
+    margin-left: 0
+
+  // -------------------- Batch 30: split panels + activities list --------------------
+  // Full-view split-left panel: the 5px breathing room sits on the panel's
+  // right in LTR; the panel flips to the right side under RTL, so the gap
+  // moves to the left.
+  .work-packages-full-view--split-left .work-packages--panel-inner
+    padding: 0px 0px 20px 5px
+
+  // Activities message list: base zeroes padding-left, but the UA sheet's
+  // padding-inline-start lands on padding-right under RTL - zero that side.
+  .work-packages-full-view--split-right .work-package-details-activities-activity-contents ul.work-package-details-activities-messages
+    padding-right: 0
+
+  // -------------------- Batch 31: Primer chrome, icons, segmented groups --------------------
+  // Primer Overlay title: the text inset follows the reading edge
+  :is(.Overlay-header .Overlay-headerContentWrap) .Overlay-titleWrap
+    padding: calc(var(--stack-gap-condensed) * .75) var(--stack-gap-condensed) calc(var(--stack-gap-condensed) * .75) 0
+
+  // Truncate sibling gap follows the reading direction
+  :is(.Truncate > .Truncate-text) + .Truncate-text
+    margin-left: 0
+    margin-right: var(--control-small-gap)
+
+  // ActionBar more-menu floats to the mirrored side
+  .ActionBar-more-menu
+    float: right
+
+  // Dropdown-menu icon: the 8px gap after the icon follows the reading edge
+  [data-icon-dropdown-menu]:before,
+  .icon-dropdown-menu:before
+    padding: 0 0 0 8px
+
+  // Joined input+button: the seam side mirrors
+  .input-group .form-control + .btn
+    margin-right: 0
+
+  // Segmented radio-label group: the outer radii swap ends under RTL
+  .radio-label:first-of-type
+    border-top-left-radius: 0
+    border-bottom-left-radius: 0
+    border-top-right-radius: 6px
+    border-bottom-right-radius: 6px
+  .radio-label:last-of-type
+    border-top-right-radius: 0
+    border-bottom-right-radius: 0
+    border-top-left-radius: 6px
+    border-bottom-left-radius: 6px
+
+  // Avatars inside headings and spaced principal lists: gap side mirrors
+  h1 .op-principal, h2 .op-principal, h3 .op-principal, h4 .op-principal,
+  .-spaced.avatar-medium, .-spaced.avatar-mini
+    margin-right: 0
+    margin-left: 5px
+  .op-principal--name_standalone
+    margin-right: 0
+
+  // Plain-text label and multiline tooltip copy follow RTL alignment
+  label.no-css
+    text-align: right
+  [data-tooltip].-multiline:after
+    text-align: right
+
+  // Boards full view flushes the content edge; the flush side mirrors
+  @media only screen and (min-width: 680px)
+    .router--boards-full-view #content-body,
+    .router--boards-full-view #content-header
+      padding-right: 0
+      padding-left: 16px
+
+  // Compact embedded tables: flush first-column edges mirror (restores match
+  // each element's base: sort-header 6px, display-field 2px, subject cell 8px)
+  .work-packages-embedded-view--container .wp-table--table-header:first-child .generic-table--sort-header-outer
+    padding-right: 0
+    padding-left: 6px
+  .work-packages-embedded-view--container .wp-table--cell-td:first-child .inline-edit--display-field
+    padding-right: 0
+    padding-left: 2px
+  .work-packages-embedded-view--container .wp-inline-create--add-link i:before
+    padding-right: 0
+  .work-packages-embedded-view--container.-compact-tables.-hierarchy-disabled .wp-table--cell-td.subject
+    padding-right: 0
+    padding-left: 8px
+
+  // -------------------- Batch 32: attribute groups, hierarchy gaps, scheduling icon --------------------
+  // Attribute group header: the 1rem inset and the toggle 5px follow the reading edge
+  .attributes-group--header-container
+    padding: 0 0 0.4rem 1rem
+  .attributes-group.-toggleable .attributes-group--header-container
+    padding-left: 0
+    padding-right: 5px
+  .attributes-group--header-toggle
+    padding: 0 1rem 0 0
+
+  // New top-row display field: the !important flush zero moves to the
+  // mirrored side; the reading edge restores the 2px table-row base
+  .wp-new-top-row .inline-edit--display-field
+    padding-right: 0 !important
+    padding-left: 2px !important
+
+  // Multi-value custom option: separator gap after the first option mirrors
+  .inline-edit--display-field .custom-option:not(.-multiple-lines):not(:only-child):first-of-type
+    padding-right: 0
+    padding-left: 5px
+
+  // Hierarchy breadcrumb spans: the gap after each span follows the reading
+  // direction, and the trailing span zeroes the mirrored side
+  display-field .hierarchy-items > span, .inline-edit--display-field.hierarchy-items > span, .path > span
+    margin-right: 0
+    margin-left: 0.25rem
+  display-field .hierarchy-items > span:last-child, .inline-edit--display-field.hierarchy-items > span:last-child, .path > span:last-child
+    margin-left: 0
+
+  // Start-date scheduling icon: the icon and its text clearance move to the
+  // mirrored side (cell, baseline variant, and column header)
+  .wp-table--cell-container.startDate .display-field--scheduling-icon
+    left: auto
+    right: 4px
+  .wp-table--cell-container.startDate,
+  .op-table-baseline--container.startDate
+    padding-left: 0
+    padding-right: 1.5rem
+  .generic-table--header #startDate, .generic-table--sort-header #startDate
+    margin-left: 0
+    margin-right: 1.5rem
+
+  // Activity action icons: the 0.3em lead-in gap follows the reading edge
+  .work-package-details-activities-activity-contents .action-icon::before
+    padding: 0 0.3em 0 0
+
+  // -------------------- Batch 33: Primer centered-layout flush --------------------
+  // Measured (primer-layout-probe.html): the Layout grid IS direction-aware -
+  // under dir=rtl grid-column:1 moves the sidebar to the physical right.
+  // The centered container must flush toward the sidebar side, so the
+  // margin-left:0/margin-right:auto asymmetry mirrors.
+  :is(.Layout-main .Layout-main-centered-md, .Layout-main .Layout-main-centered-lg, .Layout-main .Layout-main-centered-xl) > :is(.container-lg, .container-md, .container-xl)
+    margin-left: auto
+    margin-right: 0
+
+  // -------------------- Visual round follow-ups (Dec 1) --------------------
+
+  // Squeezed table cells clipped the leading glyphs of principal names
+  // without an ellipsis: in this context the principal renders display:inline,
+  // which disables the name span's own overflow ellipsis. Give the principal
+  // a real flex box so the name becomes a blockified flex item whose own
+  // text-overflow engages.
+  .wp-table--cell-container .op-principal.inline-edit--display-field
+    display: flex
+    max-width: 100%
+
+  // "Back to project" octicon: the arrow box already mirrors (float: right
+  // above), but the arrow-left glyph itself still points the LTR way. Flip it.
+  .main-menu--arrow-left-to-project svg
+    transform: scaleX(-1)
+
+  // -------------------- Quality review follow-ups (Dec 3) --------------------
+
+  // Submenu "go forward" toggler: the octicon is arrow-right, which points
+  // backwards in RTL (forward = left). The back arrow is mirrored above.
+  .main-menu-toggler svg
+    transform: scaleX(-1)
+
+  // Menu item icons carry the physical Primer utility mr-3 (margin-right),
+  // which glues the icon to the label in RTL. Move the gap to the other side.
+  .main-menu a svg.mr-3,
+  .main-menu a .octicon.mr-3,
+  .op-menu--item-action > svg.mr-3
+    margin-right: 0 !important
+    margin-left: var(--base-size-16, 16px)
+
+  // Comma separated numeric option lists must stay in LTR order ("20, 100").
+  #settings_per_page_options
+    direction: ltr
+    text-align: right
+
+  // Journal author name: an LTR name inside an RTL ellipsis box was clipped
+  // at its beginning ("nProject Admin"). Let the name set its own direction
+  // so the ellipsis lands at its end.
+  .work-packages-activities-tab-journals-item-component-details--user-name
+    unicode-bidi: plaintext

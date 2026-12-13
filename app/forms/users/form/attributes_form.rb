@@ -94,7 +94,7 @@ module Users
       end
 
       def section_title(section)
-        section.name
+        section.localized_name
       end
 
       def render_built_in(group, key)

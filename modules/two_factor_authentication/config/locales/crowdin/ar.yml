@@ -3,210 +3,192 @@ ar:
   activerecord:
     attributes:
       two_factor_authentication/device:
-        channel: Channel
-        default: Use as default
+        channel: "القناة"
+        default: "استخدام كافتراضي"
         identifier: المعرّف
       two_factor_authentication/device/sms:
-        phone_number: Phone number
+        phone_number: "رقم الهاتف"
       two_factor_authentication/device/webauthn:
-        webauthn_external: WebAuthn ID
-        webauthn_public_key: WebAuthn public key
+        webauthn_external: "معرّف WebAuthn"
+        webauthn_public_key: "المفتاح العام WebAuthn"
     errors:
       models:
         two_factor_authentication/device:
-          default_already_exists: is already set for another OTP device.
+          default_already_exists: "معيّن بالفعل لجهاز OTP آخر."
         two_factor_authentication/device/sms:
           attributes:
             phone_number:
-              error_phone_number_format: must be of format +XX XXXXXXXXX
+              error_phone_number_format: "يجب أن يكون بالتنسيق +XX XXXXXXXXX"
     models:
       two_factor_authentication/backup_code:
-        zero: Backup codes
-        one: Backup code
-        two: Backup codes
-        few: Backup codes
-        many: Backup codes
-        other: Backup codes
+        zero: "رموز النسخ الاحتياطي"
+        one: "رمز نسخ احتياطي"
+        two: "رمزا نسخ احتياطي"
+        few: "رموز النسخ الاحتياطي"
+        many: "رمز نسخ احتياطي"
+        other: "رمز نسخ احتياطي"
       two_factor_authentication/device:
-        zero: 2FA devices
-        one: 2FA device
-        two: 2FA devices
-        few: 2FA devices
-        many: 2FA devices
-        other: 2FA devices
+        zero: "أجهزة المصادقة الثنائية"
+        one: "جهاز مصادقة ثنائية"
+        two: "جهازا مصادقة ثنائية"
+        few: "أجهزة المصادقة الثنائية"
+        many: "جهاز مصادقة ثنائية"
+        other: "جهاز مصادقة ثنائية"
       two_factor_authentication/device/sms:
-        zero: Mobile phones
-        one: Mobile phone
-        two: Mobile phones
-        few: Mobile phones
-        many: Mobile phones
-        other: Mobile phones
+        zero: "الهواتف المحمولة"
+        one: "هاتف محمول"
+        two: "هاتفان محمولان"
+        few: "الهواتف المحمولة"
+        many: "هاتف محمول"
+        other: "هاتف محمول"
       two_factor_authentication/device/totp:
-        zero: Authenticator applications
-        one: Authenticator application
-        two: Authenticator applications
-        few: Authenticator applications
-        many: Authenticator applications
-        other: Authenticator applications
+        zero: "تطبيقات المصادقة"
+        one: "تطبيق مصادقة"
+        two: "تطبيقا مصادقة"
+        few: "تطبيقات المصادقة"
+        many: "تطبيق مصادقة"
+        other: "تطبيق مصادقة"
       two_factor_authentication/device/webauthn:
-        zero: WebAuthn
-        one: WebAuthn
-        two: WebAuthn
-        few: WebAuthn
-        many: WebAuthn
-        other: WebAuthn
-  button_continue: Continue
-  button_make_active: Activate
-  button_make_default: Mark as default
-  button_otp_by_sms: SMS
-  button_otp_by_voice: Voice call
-  button_resend_otp_form: Resend
-  field_otp: One-time password
+        zero: "WebAuthn"
+        one: "WebAuthn"
+        two: "WebAuthn"
+        few: "WebAuthn"
+        many: "WebAuthn"
+        other: "WebAuthn"
+  button_continue: "متابعة"
+  button_make_active: "تفعيل"
+  button_make_default: "تعيين كافتراضي"
+  button_otp_by_sms: "رسالة نصية"
+  button_otp_by_voice: "مكالمة صوتية"
+  button_resend_otp_form: "إعادة الإرسال"
+  field_otp: "كلمة المرور لمرة واحدة"
   label_confirmed: تم التأكيد
-  label_otp_channel: Delivery channel
-  notice_account_has_no_phone: No cell phone number is associated with your account.
-  notice_account_otp_expired: The one-time password you entered expired.
-  notice_account_otp_invalid: Invalid one-time password.
-  notice_account_otp_send_failed: Your one-time password could not be sent.
-  notice_developer_strategy_otp: 'Developer strategy generated the following one-time password: %{token} (Channel: %{channel})'
-  notice_phone_number_format: 'Please enter the number in the following format: +XX XXXXXXXX.'
+  label_otp_channel: "قناة التسليم"
+  notice_account_has_no_phone: "لا يوجد رقم هاتف محمول مرتبط بحسابك."
+  notice_account_otp_expired: "انتهت صلاحية كلمة المرور لمرة واحدة التي أدخلتها."
+  notice_account_otp_invalid: "كلمة المرور لمرة واحدة غير صالحة."
+  notice_account_otp_send_failed: "تعذر إرسال كلمة المرور لمرة واحدة."
+  notice_developer_strategy_otp: "ولّدت استراتيجية المطور كلمة المرور لمرة واحدة التالية: %{token} (القناة: %{channel})"
+  notice_phone_number_format: "يرجى إدخال الرقم بالتنسيق التالي: +XX XXXXXXXX."
   plugin_openproject_two_factor_authentication:
-    description: This OpenProject plugin authenticates your users using two-factor authentication by means of one-time password through the TOTP standard (Google Authenticator) or sent to the user's cell phone via SMS or voice call.
-    name: OpenProject Two-factor authentication
-  text_otp_not_receive: Other verification methods
-  text_send_otp_again: 'Resend one-time password by:'
+    description: "يصادق ملحق OpenProject هذا مستخدميك باستخدام المصادقة الثنائية بواسطة كلمة مرور لمرة واحدة عبر معيار TOTP (Google Authenticator) أو مرسلة إلى هاتف المستخدم المحمول عبر رسالة نصية أو مكالمة صوتية."
+    name: "OpenProject Two-factor authentication"
+  text_otp_not_receive: "طرق تحقق أخرى"
+  text_send_otp_again: "إعادة إرسال كلمة المرور لمرة واحدة عبر:"
   two_factor_authentication:
     admin:
-      all_devices_deleted: All 2FA devices of this user have been deleted
-      button_delete_all_devices: Delete registered 2FA devices
-      button_register_mobile_phone_for_user: Register mobile phone
-      delete_all_are_you_sure: Are you sure you want to delete all 2FA devices for this user?
-      no_devices_for_user: No 2FA device has been registered for this user.
-      only_sms_allowed: Only SMS delivery can be set up for other users.
-      self_edit_forbidden: You may not edit your own 2FA devices on this path. Go to My Account > Two factor authentication instead.
-      self_edit_path_html: To add or modify your own 2FA devices, please go to the [Two-factor authentication on your account page](self_edit_link)
-      text_2fa_disabled: The user did not set up a 2FA device through their 'My account page'
-      text_2fa_enabled: Upon every login, this user will be requested to enter a OTP token from their default 2FA device.
+      all_devices_deleted: "حُذفت جميع أجهزة المصادقة الثنائية لهذا المستخدم"
+      button_delete_all_devices: "حذف أجهزة المصادقة الثنائية المسجلة"
+      button_register_mobile_phone_for_user: "تسجيل هاتف محمول"
+      delete_all_are_you_sure: "هل تريد حذف جميع أجهزة المصادقة الثنائية لهذا المستخدم؟"
+      no_devices_for_user: "لم يُسجل أي جهاز مصادقة ثنائية لهذا المستخدم."
+      only_sms_allowed: "يمكن إعداد التسليم عبر الرسائل النصية فقط للمستخدمين الآخرين."
+      self_edit_forbidden: "لا يجوز لك تعديل أجهزة المصادقة الثنائية الخاصة بك في هذا المسار. انتقل إلى حسابي > المصادقة الثنائية بدلًا من ذلك."
+      self_edit_path_html: "لإضافة أو تعديل أجهزة المصادقة الثنائية الخاصة بك، يرجى الانتقال إلى [المصادقة الثنائية في صفحة حسابك](self_edit_link)"
+      text_2fa_disabled: "لم يُعدّ المستخدم جهاز مصادقة ثنائية عبر 'صفحة حسابي'"
+      text_2fa_enabled: "عند كل تسجيل دخول، سيُطلب من هذا المستخدم إدخال رمز OTP من جهاز المصادقة الثنائية الافتراضي."
     backup_codes:
       generate:
-        keep_safe_as_password: Important! Treat these codes as passwords.
-        keep_safe_warning: Either save them in your password manager, or print this page and put in a safe place.
-        regenerate_warning: 'Warning: If you have created backup codes before, they will be invalidated and will no longer work.'
-        title: Generate backup codes
-      overview_description: |
-        If you are unable to access your two factor devices, you can use a backup code to regain access to your account.
-        Use the following button to generate a new set of backup codes.
-      plural: Backup codes
-      singular: Backup code
-    channel_unavailable: The delivery channel %{channel} is unavailable.
+        keep_safe_as_password: "مهم! عامل هذه الرموز ككلمات مرور."
+        keep_safe_warning: "إما أن تحفظها في مدير كلمات المرور، أو اطبع هذه الصفحة وضعها في مكان آمن."
+        regenerate_warning: "تحذير: إذا أنشأت رموز نسخ احتياطي من قبل، فستُلغى ولن تعمل بعد الآن."
+        title: "توليد رموز النسخ الاحتياطي"
+      overview_description: "إذا تعذر عليك الوصول إلى أجهزة المصادقة الثنائية، يمكنك استخدام رمز نسخ احتياطي لاستعادة الوصول إلى حسابك.\nاستخدم الزر التالي لتوليد مجموعة جديدة من رموز النسخ الاحتياطي.\n"
+      plural: "رموز النسخ الاحتياطي"
+      singular: "رمز النسخ الاحتياطي"
+    channel_unavailable: "قناة التسليم %{channel} غير متاحة."
     devices:
-      2fa_from_input_html: Please enter the code from your <strong>%{device_name}</strong> to verify your identity.
-      2fa_from_webauthn_html: Please provide the WebAuthn device <strong>%{device_name}</strong>. If it is USB based make sure to plug it in and touch it. Then click the sign in button.
-      add_new: Add new 2FA device
-      button_complete_registration: Complete 2FA registration
-      cannot_delete_default: Cannot delete default device
-      confirm_default: Confirm changing default device
-      confirm_device: Confirm device
-      confirm_now: Not confirmed, click here to activate
-      confirm_send_failed: Confirmation of your 2FA device failed.
-      deletion_are_you_sure: Are you sure you want to delete this 2FA device?
-      failed_to_delete: Failed to delete 2FA device.
-      is_default_cannot_delete: The device is marked as default and cannot be deleted due to an active security policy. Mark another device as default before deleting.
-      make_default_are_you_sure: Are you sure you want to make this 2FA device your default?
-      make_default_failed: Failed to update the default 2FA device.
-      not_existing: No 2FA device has been registered for your account.
-      register: Register device
-      registration_complete: 2FA device registration complete!
-      registration_failed_token_invalid: 2FA device registration failed, the token was invalid.
-      registration_failed_update: 2FA device registration failed, the token was valid but the device could not be updated.
+      2fa_from_input_html: "يرجى إدخال الرمز من <strong>%{device_name}</strong> للتحقق من هويتك."
+      2fa_from_webauthn_html: "يرجى تقديم جهاز WebAuthn <strong>%{device_name}</strong>. إذا كان يعمل عبر USB فتأكد من توصيله ولمسه. ثم اضغط زر تسجيل الدخول."
+      add_new: "إضافة جهاز مصادقة ثنائية جديد"
+      button_complete_registration: "إكمال تسجيل المصادقة الثنائية"
+      cannot_delete_default: "لا يمكن حذف الجهاز الافتراضي"
+      confirm_default: "تأكيد تغيير الجهاز الافتراضي"
+      confirm_device: "تأكيد الجهاز"
+      confirm_now: "غير مؤكد، اضغط هنا للتفعيل"
+      confirm_send_failed: "فشل تأكيد جهاز المصادقة الثنائية."
+      deletion_are_you_sure: "هل تريد حذف جهاز المصادقة الثنائية هذا؟"
+      failed_to_delete: "فشل حذف جهاز المصادقة الثنائية."
+      is_default_cannot_delete: "الجهاز معيّن كافتراضي ولا يمكن حذفه بسبب سياسة أمان نشطة. عيّن جهازًا آخر كافتراضي قبل الحذف."
+      make_default_are_you_sure: "هل تريد جعل جهاز المصادقة الثنائية هذا افتراضيًا؟"
+      make_default_failed: "فشل تحديث جهاز المصادقة الثنائية الافتراضي."
+      not_existing: "لم يُسجل أي جهاز مصادقة ثنائية لحسابك."
+      register: "تسجيل الجهاز"
+      registration_complete: "اكتمل تسجيل جهاز المصادقة الثنائية!"
+      registration_failed_token_invalid: "فشل تسجيل جهاز المصادقة الثنائية، الرمز غير صالح."
+      registration_failed_update: "فشل تسجيل جهاز المصادقة الثنائية، الرمز صالح لكن تعذر تحديث الجهاز."
       sms:
-        description: 'Receive 2FA code via a text message on your phone each time you log in.
-
-          '
-        redacted_identifier: Mobile device (%{redacted_number})
-        request_2fa_identifier: "%{redacted_identifier}, we sent you an authentication code via %{delivery_channel}"
-        title: Mobile device
-      text_confirm_to_change_default_html: Please confirm changing your default device to <strong>%{new_identifier}</strong> by entering a one-time password from your current default device.
-      text_confirm_to_complete_html: Please complete the registration of your device <strong>%{identifier}</strong> by entering a one-time password from your default device.
-      text_identifier: You can give the device a custom identifier using this field.
+        description: "استلم رمز المصادقة الثنائية عبر رسالة نصية على هاتفك في كل مرة تسجل فيها الدخول.\n"
+        redacted_identifier: "جهاز محمول (%{redacted_number})"
+        request_2fa_identifier: "%{redacted_identifier}، أرسلنا إليك رمز مصادقة عبر %{delivery_channel}"
+        title: "جهاز محمول"
+      text_confirm_to_change_default_html: "يرجى تأكيد تغيير جهازك الافتراضي إلى <strong>%{new_identifier}</strong> بإدخال كلمة مرور لمرة واحدة من جهازك الافتراضي الحالي."
+      text_confirm_to_complete_html: "يرجى إكمال تسجيل جهازك <strong>%{identifier}</strong> بإدخال كلمة مرور لمرة واحدة من جهازك الافتراضي."
+      text_identifier: "يمكنك منح الجهاز معرّفًا مخصصًا باستخدام هذا الحقل."
       totp:
-        account: Account name / Issuer
-        description: 'Use a one-time code generated by an authenticator like Authy or Google Authenticator.
-
-          '
-        provisioning_uri: Provisioning URI
-        question_cannot_scan: 'Unable to scan the code using your application?
-
-          '
+        account: "اسم الحساب / الجهة المصدرة"
+        description: "استخدم رمزًا لمرة واحدة يولده تطبيق مصادقة مثل Authy أو Google Authenticator.\n"
+        provisioning_uri: "URI التوفير"
+        question_cannot_scan: "غير قادر على مسح الرمز باستخدام تطبيقك؟\n"
         secret_key: المفتاح السري
-        setup: |
-          For setting up two-factor authentication with Google Authenticator, download the application from the Apple App store or Google Play Store.
-          After opening the app, you can scan the following QR code to register the device.
-        text_cannot_scan: 'If you can''t scan the code, you can enter the entry manually using the following details:
-
-          '
-        time_based: Time based
-        title: App-based authenticator
+        setup: "لإعداد المصادقة الثنائية مع Google Authenticator، نزّل التطبيق من Apple App Store أو Google Play Store.\nبعد فتح التطبيق، يمكنك مسح رمز QR التالي لتسجيل الجهاز.\n"
+        text_cannot_scan: "إذا تعذر عليك مسح الرمز، يمكنك إدخال القيمة يدويًا باستخدام التفاصيل التالية:\n"
+        time_based: "قائم على الوقت"
+        title: "مصادقة قائمة على التطبيق"
       webauthn:
-        description: Register a FIDO2 device (like YubiKey) or the secure enclave of your mobile device.
-        further_steps: After you have chosen a name, you can click the Continue button. Your browser will prompt you to present your WebAuthn device. When you have done so, you are done registering the device.
-        title: WebAuthn
-    error_2fa_disabled: 2FA delivery has been disabled.
-    error_invalid_backup_code: Invalid 2FA backup code
-    error_is_enforced_not_active: 'Configuration error: Two-factor authentication has been enforced, but no active strategies exist.'
-    error_no_device: No registered 2FA device found for this user, despite being required for this instance.
-    error_no_matching_strategy: No matching 2FA strategy available for this user. Please contact your administrator.
+        description: "سجّل جهاز FIDO2 (مثل YubiKey) أو المنطقة الآمنة في جهازك المحمول."
+        further_steps: "بعد اختيار اسم، يمكنك الضغط على زر متابعة. سيطلب منك متصفحك تقديم جهاز WebAuthn. عندما تفعل ذلك، تكون قد أنهيت تسجيل الجهاز."
+        title: "WebAuthn"
+    error_2fa_disabled: "عُطّل تسليم المصادقة الثنائية."
+    error_invalid_backup_code: "رمز النسخ الاحتياطي للمصادقة الثنائية غير صالح"
+    error_is_enforced_not_active: "خطأ في الإعداد: فُرضت المصادقة الثنائية، لكن لا توجد استراتيجيات نشطة."
+    error_no_device: "لم يُعثر على جهاز مصادقة ثنائية مسجل لهذا المستخدم، رغم أنه مطلوب لهذه المنصة."
+    error_no_matching_strategy: "لا توجد استراتيجية مصادقة ثنائية مطابقة متاحة لهذا المستخدم. يرجى التواصل مع أحد المديرين."
     forced_registration:
-      required_to_add_device: The administrator has enforced two-factor authentication for this instance. To sign in, please add a two factor authentication method.
-    label_2fa_disabled: Two-factor authentication not active
-    label_2fa_enabled: Two-factor authentication is active
-    label_default_device: Default 2FA device
-    label_device: 2FA device
-    label_device_type: Device type
-    label_devices: 2FA devices
-    label_two_factor_authentication: Two-factor authentication
+      required_to_add_device: "فرض المدير المصادقة الثنائية لهذه المنصة. لتسجيل الدخول، يرجى إضافة طريقة مصادقة ثنائية."
+    label_2fa_disabled: "المصادقة الثنائية غير نشطة"
+    label_2fa_enabled: "المصادقة الثنائية نشطة"
+    label_default_device: "جهاز المصادقة الثنائية الافتراضي"
+    label_device: "جهاز المصادقة الثنائية"
+    label_device_type: "نوع الجهاز"
+    label_devices: "أجهزة المصادقة الثنائية"
+    label_two_factor_authentication: "المصادقة الثنائية"
     login:
-      enter_backup_code_text: Please enter a valid backup code from your list of codes in case you can no longer access your registered 2FA devices.
-      enter_backup_code_title: Enter backup code
-      other_device: Use another device or backup code
+      enter_backup_code_text: "يرجى إدخال رمز نسخ احتياطي صالح من قائمة رموزك في حال لم تعد قادرًا على الوصول إلى أجهزة المصادقة الثنائية المسجلة."
+      enter_backup_code_title: "إدخال رمز النسخ الاحتياطي"
+      other_device: "استخدام جهاز آخر أو رمز نسخ احتياطي"
     message_bird:
-      sms_delivery_failed: MessageBird SMS delivery failed.
-      voice_delivery_failed: MessageBird voice call failed.
-    mobile_transmit_notification: A one-time password has been sent to your cell phone.
-    no_valid_phone_number: No valid phone number exists.
-    notice_not_writable: 2FA Settings were provided through environment variables and cannot be overwritten.
+      sms_delivery_failed: "فشل تسليم رسالة MessageBird النصية."
+      voice_delivery_failed: "فشلت مكالمة MessageBird الصوتية."
+    mobile_transmit_notification: "أُرسلت كلمة مرور لمرة واحدة إلى هاتفك المحمول."
+    no_valid_phone_number: "لا يوجد رقم هاتف صالح."
+    notice_not_writable: "وُفرت إعدادات المصادقة الثنائية عبر متغيرات البيئة ولا يمكن الكتابة فوقها."
     remember:
-      active_session_notice: 'Your account has an active remember cookie valid until %{expires_on}. This cookie allows you to log in without a second factor to your account until that time.
-
-        '
-      clear_cookie: Remove all remembered 2FA sessions.
-      cookie_removed: All remembered 2FA sessions have been removed.
-      dont_ask_again: Create cookie to remember 2FA authentication on this client for %{days} days.
-      label: Remember
-      other_active_session_notice: Your account has an active remember cookie on another session.
+      active_session_notice: "حسابك لديه ملف تعريف ارتباط تذكّر نشط صالح حتى %{expires_on}. يتيح لك ملف تعريف الارتباط هذا تسجيل الدخول إلى حسابك دون عامل ثانٍ حتى ذلك الوقت.\n"
+      clear_cookie: "إزالة جميع جلسات المصادقة الثنائية المتذكرة."
+      cookie_removed: "أُزيلت جميع جلسات المصادقة الثنائية المتذكرة."
+      dont_ask_again: "إنشاء ملف تعريف ارتباط لتذكر المصادقة الثنائية على هذا العميل لمدة %{days} يومًا."
+      label: "تذكّر"
+      other_active_session_notice: "حسابك لديه ملف تعريف ارتباط تذكّر نشط على جلسة أخرى."
     settings:
-      current_configuration: Current configuration
-      failed_to_save_settings: 'Failed to update 2FA settings: %{message}'
-      label_active_strategies: Active 2FA strategies
-      label_enforced: Enforce 2FA
-      label_remember: Remember 2FA login
-      text_configuration: 'Note: These values represent the current application-wide configuration. You cannot disable settings enforced by the configuration or change the current active strategies, since they require a server restart.
-
-        '
-      text_configuration_guide: For more information, check the configuration guide.
-      text_enforced: Enable this setting to force all users to register a 2FA device on their next login. Can only be disabled when not enforced by configuration.
-      text_remember: |
-        Set this to greater than zero to allow users to remember their 2FA authentication for the given number of days.
-        They will not be requested to re-enter it during that period. Can only be set when not enforced by configuration.
-      title: 2FA settings
+      current_configuration: "الإعداد الحالي"
+      failed_to_save_settings: "فشل تحديث إعدادات المصادقة الثنائية: %{message}"
+      label_active_strategies: "استراتيجيات المصادقة الثنائية النشطة"
+      label_enforced: "فرض المصادقة الثنائية"
+      label_remember: "تذكّر تسجيل دخول المصادقة الثنائية"
+      text_configuration: "ملاحظة: تمثل هذه القيم الإعداد الحالي على مستوى التطبيق. لا يمكنك تعطيل الإعدادات المفروضة بالتهيئة أو تغيير الاستراتيجيات النشطة الحالية، لأنها تتطلب إعادة تشغيل الخادم.\n"
+      text_configuration_guide: "لمزيد من المعلومات، راجع دليل التهيئة."
+      text_enforced: "فعّل هذا الإعداد لإجبار جميع المستخدمين على تسجيل جهاز مصادقة ثنائية عند تسجيل دخولهم التالي. يمكن تعطيله فقط عندما لا يكون مفروضًا بالتهيئة."
+      text_remember: "عيّن هذا إلى أكبر من صفر للسماح للمستخدمين بتذكر مصادقتهم الثنائية للعدد المعطى من الأيام.\nلن يُطلب منهم إعادة إدخالها خلال تلك الفترة. يمكن تعيينه فقط عندما لا يكون مفروضًا بالتهيئة.\n"
+      title: "إعدادات المصادقة الثنائية"
     sns:
-      delivery_failed: 'SNS delivery failed:'
+      delivery_failed: "فشل تسليم SNS:"
     strategies:
-      resdt: SMS Rest API
-      sns: Amazon SNS
-      totp: Authenticator application
-      webauthn: WebAuthn
-    text_2fa_disabled: To enable two-factor authentication, use the button below to register a new 2FA device. If you already have a device, you need to make it a default.
-    text_2fa_enabled: Upon every login, you will be requested to enter a OTP token from your default 2FA device.
-    text_otp_delivery_message_sms: Your %{app_title} one-time password is %{token}
-    text_otp_delivery_message_voice: 'Your %{app_title} one-time password is: %{pause} %{token}. %{pause} I repeat: %{pause} %{token}'
+      resdt: "SMS Rest API"
+      sns: "Amazon SNS"
+      totp: "تطبيق المصادقة"
+      webauthn: "WebAuthn"
+    text_2fa_disabled: "لتفعيل المصادقة الثنائية، استخدم الزر أدناه لتسجيل جهاز مصادقة ثنائية جديد. إذا كان لديك جهاز بالفعل، فعليك جعله افتراضيًا."
+    text_2fa_enabled: "عند كل تسجيل دخول، سيُطلب منك إدخال رمز OTP من جهاز المصادقة الثنائية الافتراضي."
+    text_otp_delivery_message_sms: "كلمة المرور لمرة واحدة لـ %{app_title} هي %{token}"
+    text_otp_delivery_message_voice: "كلمة المرور لمرة واحدة لـ %{app_title} هي: %{pause} %{token}. %{pause} أكرر: %{pause} %{token}"

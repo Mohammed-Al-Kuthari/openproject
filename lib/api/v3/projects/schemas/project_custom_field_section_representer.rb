@@ -45,7 +45,11 @@ module API
             "ProjectFormCustomFieldSection"
           end
 
-          delegate :id, :name, to: :represented
+          delegate :id, to: :represented
+
+          def name
+            represented.localized_name
+          end
 
           def attributes
             represented.custom_fields_in_order.map do |cf|

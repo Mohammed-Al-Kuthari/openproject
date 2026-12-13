@@ -24,39 +24,39 @@ ar:
   activerecord:
     attributes:
       cost_entry:
-        entity: Logged for
-        entity_gid: Logged for
-        entity_id: Logged for
-        logged_by: '"تم تسجيل الدخول بواسطة "'
-        overridden_costs: تكاليف متجاوزة
-        spent: أنفق
+        entity: "مسجَّل لـ"
+        entity_gid: "مسجَّل لـ"
+        entity_id: "مسجَّل لـ"
+        logged_by: "سُجّل بواسطة"
+        overridden_costs: تكاليف معدَّلة يدويًا
+        spent: "المُنفَق"
         spent_on: التاريخ
-        work_package: مجموعة العمل
+        work_package: "حزمة العمل"
       cost_type:
-        default: Cost type by default
-        for_all_projects: For all projects
-        rates: Rates
+        default: "نوع التكلفة الافتراضي"
+        for_all_projects: "لجميع المشاريع"
+        rates: "الأسعار"
         unit: اسم الوحدة
-        unit_plural: اسم الوحدة متعددة الأقطاب
+        unit_plural: "اسم الوحدة بصيغة الجمع"
       rate:
-        rate: المعدل
+        rate: "السعر"
       time_entry:
         activity: النشاط
         comments: تعليق
-        end_time: Finish time
-        entity: Logged for
-        entity_gid: Logged for
-        entity_id: Logged for
+        end_time: "وقت الانتهاء"
+        entity: "مسجَّل لـ"
+        entity_gid: "مسجَّل لـ"
+        entity_id: "مسجَّل لـ"
         hours: الساعات
         project: مشروع
         spent_on: التاريخ
-        start_time: Start time
+        start_time: "وقت البدء"
         subject: الموضوع
         time: الوقت
         user: المستخدم
-        work_package: مجموعة العمل
+        work_package: "حزمة العمل"
       user:
-        default_rates: المعدلات المفترضة
+        default_rates: "الأسعار الافتراضية"
       work_package:
         costs_by_type: الوحدات المستهلكة
         labor_costs: تكاليف العمل
@@ -66,301 +66,299 @@ ar:
         spent_units: الوحدات المستهلكة
     errors:
       messages:
-        cost_type_in_use_cannot_disable: cannot be disabled because costs have already been logged for it in this project.
+        cost_type_in_use_cannot_disable: "لا يمكن تعطيله لأن تكاليف سُجلت له بالفعل في هذا المشروع."
       models:
         cost_types_project:
           attributes:
             project_ids:
-              blank: Please select a project.
+              blank: "يرجى اختيار مشروع."
         rate:
           attributes:
             principal:
-              invalid: must be a user or a placeholder user.
+              invalid: "يجب أن يكون مستخدمًا أو مستخدمًا مؤقتًا."
         time_entry:
           attributes:
             base:
-              cannot_edit_time_entry: You don't have permissions to edit this time entry.
-              cannot_log_for_this_work_package: You don't have permissions to log time for this work package.
+              cannot_edit_time_entry: "ليست لديك صلاحيات لتعديل قيد الوقت هذا."
+              cannot_log_for_this_work_package: "ليست لديك صلاحيات لتسجيل الوقت لحزمة العمل هذه."
             entity:
-              blank: Logged for can't be blank.
+              blank: "لا يمكن أن يكون 'مسجَّل لـ' فارغًا."
               format: "%{message}"
             hours:
-              exceeds_user_working_hours: The logged hours cannot exceed the limit of %{limit} hours available on the user's working day.
+              exceeds_user_working_hours: "لا يمكن أن تتجاوز الساعات المسجلة الحد البالغ %{limit} ساعات المتاح في يوم عمل المستخدم."
               format: "%{message}"
-              max_hours_per_day_exceeded: The logged hours cannot exceed the limit of %{limit} hours for a single day defined by the administrator.
-              max_hours_per_entry_exceeded: The logged hours cannot exceed the limit of %{limit} hours for a single time entry defined by the administrator.
+              max_hours_per_day_exceeded: "لا يمكن أن تتجاوز الساعات المسجلة الحد البالغ %{limit} ساعات ليوم واحد المحدد من المدير."
+              max_hours_per_entry_exceeded: "لا يمكن أن تتجاوز الساعات المسجلة الحد البالغ %{limit} ساعات لقيد وقت واحد المحدد من المدير."
             spent_on:
               format: "%{message}"
-              in_past_month: You can't plan time into a past month. Time entries can only be added, changed or deleted from %{date} onwards.
-              not_a_working_day: The selected day is a non-working day for this user.
+              in_past_month: "لا يمكنك تخطيط وقت في شهر ماضٍ. يمكن إضافة أو تغيير أو حذف قيود الوقت اعتبارًا من %{date} فصاعدًا."
+              not_a_working_day: "اليوم المحدد يوم غير عمل لهذا المستخدم."
             start_time:
               format: "%{message}"
-              invalid_time: Invalid time. The time must be between 00:00 and 23:59.
+              invalid_time: "وقت غير صالح. يجب أن يكون الوقت بين 00:00 و 23:59."
             user_id:
               format: "%{message}"
-              no_access_to_entity: The selected user doesn't have access to this work package.
-          duplicate_ongoing: Another timer is already running. Only one timer can be active at the same time.
+              no_access_to_entity: "المستخدم المحدد ليس لديه وصول إلى حزمة العمل هذه."
+          duplicate_ongoing: "مؤقت آخر يعمل بالفعل. يمكن أن يكون مؤقت واحد فقط نشطًا في الوقت نفسه."
         work_package:
-          is_not_a_valid_target_for_cost_entries: 'مجموعة العمل #%{id} ليست هدفًا صالحًا لإعادة تعيين إدخالات التكلفة.'
-          nullify_is_not_valid_for_cost_entries: لا يمكن تعيين إدخالات التكلفة للمشروع.
+          is_not_a_valid_target_for_cost_entries: "حزمة العمل #%{id} ليست هدفًا صالحًا لإعادة إسناد قيود التكلفة."
+          nullify_is_not_valid_for_cost_entries: "لا يمكن إسناد قيود التكلفة إلى مشروع."
     models:
       cost_entry:
-        zero: Cost entries
-        one: قيد التكلفة
-        two: Cost entries
-        few: Cost entries
-        many: Cost entries
-        other: Cost entries
+        zero: "قيود التكلفة"
+        one: "قيد تكلفة"
+        two: "قيدا تكلفة"
+        few: "قيود التكلفة"
+        many: "قيد تكلفة"
+        other: "قيد تكلفة"
       cost_rate:
-        zero: Cost rates
-        one: Cost rate
-        two: Cost rates
-        few: Cost rates
-        many: Cost rates
-        other: Cost rates
+        zero: "أسعار التكلفة"
+        one: "سعر تكلفة"
+        two: "سعرا تكلفة"
+        few: "أسعار التكلفة"
+        many: "سعر تكلفة"
+        other: "سعر تكلفة"
       cost_type:
-        zero: أنواع التكلفة
-        one: أنواع التكلفة
-        two: أنواع التكلفة
-        few: أنواع التكلفة
-        many: أنواع التكلفة
-        other: أنواع التكلفة
+        zero: "أنواع التكلفة"
+        one: "نوع تكلفة"
+        two: "نوعا تكلفة"
+        few: "أنواع التكلفة"
+        many: "نوع تكلفة"
+        other: "نوع تكلفة"
       default_hourly_rate:
-        zero: Default hourly rates
-        one: Default hourly rate
-        two: Default hourly rates
-        few: Default hourly rates
-        many: Default hourly rates
-        other: Default hourly rates
+        zero: "الأسعار بالساعة الافتراضية"
+        one: "سعر بالساعة افتراضي"
+        two: "سعرا بالساعة"
+        few: "الأسعار بالساعة الافتراضية"
+        many: "سعر بالساعة افتراضي"
+        other: "سعر بالساعة افتراضي"
       hourly_rate:
-        zero: Hourly rates
-        one: Hourly rate
-        two: Hourly rates
-        few: Hourly rates
-        many: Hourly rates
-        other: Hourly rates
+        zero: "الأسعار بالساعة"
+        one: "سعر بالساعة"
+        two: "سعرا بالساعة"
+        few: "الأسعار بالساعة"
+        many: "سعر بالساعة"
+        other: "سعر بالساعة"
       rate:
-        zero: Rates
-        one: Rate
-        two: Rates
-        few: Rates
-        many: Rates
-        other: Rates
+        zero: "الأسعار"
+        one: "سعر"
+        two: "سعران"
+        few: "الأسعار"
+        many: "سعر"
+        other: "سعر"
       time_entry:
-        zero: Time entries
-        one: Time entry
-        two: Time entries
-        few: Time entries
-        many: Time entries
-        other: Time entries
+        zero: "قيود الوقت"
+        one: "قيد وقت"
+        two: "قيدا وقت"
+        few: "قيود الوقت"
+        many: "قيد وقت"
+        other: "قيد وقت"
       time_entry_activity:
-        zero: Time tracking activities
-        one: Time tracking activity
-        two: Time tracking activities
-        few: Time tracking activities
-        many: Time tracking activities
-        other: Time tracking activities
+        zero: "أنشطة تتبع الوقت"
+        one: "نشاط تتبع وقت"
+        two: "نشاطا تتبع وقت"
+        few: "أنشطة تتبع الوقت"
+        many: "نشاط تتبع وقت"
+        other: "نشاط تتبع وقت"
       time_entry_custom_field:
-        zero: Time entry custom fields
-        one: Time entry custom field
-        two: Time entry custom fields
-        few: Time entry custom fields
-        many: Time entry custom fields
-        other: Time entry custom fields
+        zero: "الحقول المخصصة لقيد الوقت"
+        one: "حقل مخصص لقيد الوقت"
+        two: "حقلان مخصصان لقيد الوقت"
+        few: "الحقول المخصصة لقيد الوقت"
+        many: "حقل مخصص لقيد الوقت"
+        other: "حقل مخصص لقيد الوقت"
   api_v3:
     errors:
       validation:
-        start_time_different_date: Date part of startTime (%{start_time}) must be the same as the spentOn (%{spent_on}) date.
+        start_time_different_date: "يجب أن يتطابق جزء التاريخ من startTime (%{start_time}) مع تاريخ spentOn (%{spent_on})."
   attributes:
     comment: التعليق
-    cost_type: أنواع التكلفة
+    cost_type: "نوع التكلفة"
     costs: التكاليف
-    current_rate: المعدل الحالي
+    current_rate: "السعر الحالي"
     fixed_date: تاريخ ثابت
     hours: الساعات
     units: الوحدات
     valid_from: صالح من
   button_add_activity: النشاط
-  button_add_rate: أضِف المعدل
-  button_add_time_entry: وقت السجل
-  button_log_costs: سجل تكاليف الوحدة
-  button_log_time: Log
-  button_update_limits: Update limits
-  button_update_start_finish_times: Update start and finish times
-  caption_booked_on_project: حُجِِز على المشروع
+  button_add_rate: "إضافة سعر"
+  button_add_time_entry: "تسجيل الوقت"
+  button_log_costs: تسجيل تكاليف الوحدة
+  button_log_time: "تسجيل الوقت"
+  button_update_limits: "تحديث الحدود"
+  button_update_start_finish_times: "تحديث وقتي البدء والانتهاء"
+  caption_booked_on_project: "مسجَّلة على المشروع"
   caption_default: الافتراضي
-  caption_default_rate_history_for: تاريخ المعدل الافتراضي ل %{user}
-  caption_locked_on: مؤمّن عليه
-  caption_log_time_dialog: وقت السجل
+  caption_default_rate_history_for: "سجل السعر الافتراضي لـ %{user}"
+  caption_locked_on: "مقفل في"
+  caption_log_time_dialog: "تسجيل الوقت"
   caption_materials: الوحدات
-  caption_rate_history: تاريخ السعر
-  caption_rate_history_for: تاريخ السعر ل %{user}
-  caption_rate_history_for_project: تاريخ السعر ل %{user} في مشروع %{project}
-  caption_save_rate: معدل التوفير
-  caption_set_rate: ضبط المعدل الحالي
-  caption_show_locked: إظهار الأنواع المغلقة
+  caption_rate_history: سجل الأسعار
+  caption_rate_history_for: "سجل الأسعار لـ %{user}"
+  caption_rate_history_for_project: "سجل الأسعار لـ %{user} في مشروع %{project}"
+  caption_save_rate: "حفظ السعر"
+  caption_set_rate: "ضبط السعر الحالي"
+  caption_show_locked: "إظهار الأنواع المقفلة"
   cost_types:
     admin:
       columns:
-        active_projects: Active projects
+        active_projects: "المشاريع النشطة"
       cost_type_projects:
         for_all_projects_blank_slate:
-          description: Uncheck "For all projects" on the details tab to limit this cost type to specific projects.
-          heading: This cost type is enabled in all projects
+          description: "ألغِ تحديد \"لجميع المشاريع\" في تبويب التفاصيل لحصر نوع التكلفة هذا في مشاريع محددة."
+          heading: "نوع التكلفة هذا مفعّل في جميع المشاريع"
         no_projects:
-          description: Add projects so this cost type can be used in them.
-          heading: No projects assigned
+          description: "أضف مشاريع حتى يمكن استخدام نوع التكلفة هذا فيها."
+          heading: "لا توجد مشاريع معينة"
       rates:
-        title: Rate history
+        title: "سجل الأسعار"
     errors:
-      no_cost_types_available: No cost types are available in this project. Please contact an administrator.
+      no_cost_types_available: "لا توجد أنواع تكلفة متاحة في هذا المشروع. يرجى التواصل مع أحد المديرين."
     settings:
       cost_types:
-        for_all_projects_hint: This cost type is enabled in all projects.
-        heading: Cost types
-        hint: Select which cost types are displayed in your project when members log their costs.
-        in_use_hint: This cost type cannot be disabled because costs have already been logged for it in this project.
-        none_active: No cost types are currently active in this project.
-      time_and_costs: Time and costs
+        for_all_projects_hint: "نوع التكلفة هذا مفعّل في جميع المشاريع."
+        heading: "أنواع التكلفة"
+        hint: "اختر أنواع التكلفة التي تُعرض في مشروعك عندما يسجل الأعضاء تكاليفهم."
+        in_use_hint: "لا يمكن تعطيل نوع التكلفة هذا لأن تكاليف سُجلت له بالفعل في هذا المشروع."
+        none_active: "لا توجد أنواع تكلفة نشطة حاليًا في هذا المشروع."
+      time_and_costs: "الوقت والتكاليف"
       time_entry_activities:
-        heading: Time tracking
-        hint: Select which time tracking activities are displayed in your project when members log their time.
+        heading: "تتبع الوقت"
+        hint: "اختر أنشطة تتبع الوقت التي تُعرض في مشروعك عندما يسجل الأعضاء وقتهم."
   costs:
     widgets:
       actual_costs:
         blankslate:
-          action: Log time
-          description: Get an overview of your costs and logged time to monitor progress of your project. Make sure that work packages are associated with the correct budget.
-          heading: Start tracking your time and costs
-        title: Actual costs by month
-        view_details: View actual costs details
-  description_costs_settings: تحديد التنسيق المطلوب لتكاليف جميع المشروعات.
-  description_date_for_new_rate: تاريخ المعدل الجديد
-  description_time_entry_restrictions: Define limits for when a user logs time. This applies to all projects.
-  description_time_settings: Time entries can have specific start and finish times, which can be made optional or mandatory.
+          action: "تسجيل الوقت"
+          description: "احصل على نظرة عامة على تكاليفك ووقتك المسجل لمراقبة تقدم مشروعك. تأكد من ربط حزم العمل بالميزانية الصحيحة."
+          heading: "ابدأ بتتبع وقتك وتكاليفك"
+        title: "التكاليف الفعلية حسب الشهر"
+        view_details: "عرض تفاصيل التكاليف الفعلية"
+  description_costs_settings: "تحديد التنسيق المطلوب لتكاليف جميع المشاريع."
+  description_date_for_new_rate: "تاريخ السعر الجديد"
+  description_time_entry_restrictions: "عرّف حدودًا على وقت تسجيل المستخدمين للوقت. ينطبق هذا على جميع المشاريع."
+  description_time_settings: "يمكن أن تكون لقيود الوقت أوقات بدء وانتهاء محددة، ويمكن جعلها اختيارية أو إلزامية."
   ee:
     features:
-      time_entry_time_restrictions: Time entry restrictions
+      time_entry_time_restrictions: "قيود قيد الوقت"
     upsell:
       time_entry_time_restrictions:
-        description: Improve your time tracking by allowing or enforcing precise start and finish times and by introducing limits on when and how much time can be logged by a project member.
+        description: "حسّن تتبع وقتك بالسماح بأوقات بدء وانتهاء دقيقة أو فرضها وبإدخال حدود على متى ومقدار الوقت الذي يمكن لعضو المشروع تسجيله."
   group_by_others: ليس في أي مجموعة
-  label_available_cost_types_projects: Available cost types projects
+  label_available_cost_types_projects: "مشاريع أنواع التكلفة المتاحة"
   label_between: بين
-  label_cost: Cost
-  label_cost_filter_add: أضِف عامل تصفية لإدخال التكلفة
+  label_cost: "التكلفة"
+  label_cost_filter_add: "إضافة عامل تصفية لقيود التكلفة"
   label_cost_plural: التكاليف
   label_cost_type_plural: أنواع التكلفة
   label_cost_type_specific: 'نوع التكلفة #%{id}:%{name}'
   label_costlog: تكاليف الوحدة المسجلة
   label_costs: التكاليف
-  label_costs_per_page: التكاليف للصفحة
-  label_current: Current
-  label_current_default_rate: المعدل الافتراضي الحالي
+  label_costs_per_page: التكاليف لكل صفحة
+  label_current: "الحالي"
+  label_current_default_rate: "السعر الافتراضي الحالي"
   label_date_on: على
-  label_defaults_and_limits: Defaults and limits
+  label_defaults_and_limits: "الافتراضيات والحدود"
   label_deleted_cost_types: أنواع التكلفة المحذوفة
   label_display_cost_entries: عرض تكاليف الوحدة
   label_display_time_entries: عرض الساعات المبلّغ عنها
   label_display_types: أنواع العرض
   label_edit: تعديل
   label_generic_user: المستخدم العام
-  label_greater_or_equal: "=<"
-  label_group_by: مجموعة بحسب
+  label_greater_or_equal: "أكبر من أو يساوي"
+  label_group_by: "تجميع حسب"
   label_group_by_add: أضِف حقل التجميع
-  label_include_deleted: يتضمن المحذوف
-  label_kind: النّوع
-  label_less_or_equal: "=>"
+  label_include_deleted: "تضمين المحذوف"
+  label_kind: النوع
+  label_less_or_equal: "أصغر من أو يساوي"
   label_list: القائمة
-  label_log_costs: سجل تكاليف الوحدة
-  label_new_time_entry_activity: New time entry activity
+  label_log_costs: تسجيل تكاليف الوحدة
+  label_new_time_entry_activity: "نشاط قيد وقت جديد"
   label_no: لا
-  label_no_default_rate: No default rate set
-  label_no_project_rate: No rate set for this project
+  label_no_default_rate: "لم يُعيّن سعر افتراضي"
+  label_no_project_rate: "لم يُعيّن سعر لهذا المشروع"
   label_option_plural: الخيارات
   label_overall_costs: التكاليف الإجمالية
   label_rate_plural: الأسعار
   label_show: إظهار
-  label_specific_day: Day %{day}
-  label_specific_month: Month %{month}
-  label_start_and_finished: Start and finish times
+  label_specific_day: "اليوم %{day}"
+  label_specific_month: "الشهر %{month}"
+  label_start_and_finished: "وقتا البدء والانتهاء"
   label_status_finished: مكتمل
   label_time: الوقت
-  label_time_entry_activity_form_description: Changes to this time entry activity will be reflected in all projects where it is enabled.
-  label_time_entry_custom_field_plural: Time entry custom fields
-  label_time_entry_restrictions: Limits
+  label_time_entry_activity_form_description: "ستنعكس التغييرات على نشاط قيد الوقت هذا في جميع المشاريع التي يكون مفعّلًا فيها."
+  label_time_entry_custom_field_plural: "الحقول المخصصة لقيد الوقت"
+  label_time_entry_restrictions: "الحدود"
   label_today_capitalized: اليوم
   label_units: وحدات التكلفة
   label_until: حتى
-  label_using_current_default_rate: Using current default rate
+  label_using_current_default_rate: "استخدام السعر الافتراضي الحالي"
   label_valid_from: صالح من
-  label_work_package_filter_add: أضِف عامل تصفية لمجموعة العمل
+  label_work_package_filter_add: "إضافة عامل تصفية لحزم العمل"
   label_yes: نعم
   notice_cost_logged_successfully: تمّ تسجيل تكلفة الوحدة بنجاح.
-  notice_different_time_zones: This user has a different time zone (%{tz}). Time will be logged using their time zone.
-  notice_something_wrong: حصل خطأ ما. من فضلك حاول مرة أخرى.
-  notice_successful_lock: أغلِقت بنجاح.
+  notice_different_time_zones: "هذا المستخدم لديه منطقة زمنية مختلفة (%{tz}). سيُسجل الوقت باستخدام منطقته الزمنية."
+  notice_something_wrong: حدث خطأ ما. يرجى المحاولة مرة أخرى.
+  notice_successful_lock: قُفل بنجاح.
   notice_successful_restore: استعادة ناجحة.
-  notice_time_entry_delete_failed: 'Failed to delete time entry. Errors: %{errors}'
-  notice_time_entry_update_failed: 'Failed to update time entry. Errors: %{errors}'
-  permission_edit_cost_entries: تحرير تكاليف الوحدة المحجوزة
-  permission_edit_hourly_rates: تحرير الأجور الساعيّة
-  permission_edit_own_cost_entries: تحرير تكاليف الوحدة المحجوزة الخاصة
-  permission_edit_own_hourly_rate: تعديل الأجور الساعيّة الخاصة
+  notice_time_entry_delete_failed: "فشل حذف قيد الوقت. الأخطاء: %{errors}"
+  notice_time_entry_update_failed: "فشل تحديث قيد الوقت. الأخطاء: %{errors}"
+  permission_edit_cost_entries: "تعديل تكاليف الوحدة المسجلة"
+  permission_edit_hourly_rates: "تعديل الأسعار بالساعة"
+  permission_edit_own_cost_entries: "تعديل تكاليف الوحدة المسجلة الخاصة"
+  permission_edit_own_hourly_rate: "تعديل الأسعار بالساعة الخاصة"
   permission_edit_rates: تعديل الأسعار
-  permission_log_costs: حجز تكاليف الوحدة
-  permission_log_own_costs: حجز تكاليف الوحدة لنفسه
-  permission_manage_default_hourly_rates: Manage default hourly rates
-  permission_manage_default_hourly_rates_explanation: 'Allows adding, changing and deleting the default hourly rates of users and placeholder users.
-
-    '
-  permission_view_cost_entries: عرض تكاليف الحجز
-  permission_view_cost_rates: عرض معدلات التكلفة
-  permission_view_hourly_rates: عرض جميع الأجور الساعيّة
-  permission_view_own_cost_entries: عرض تكاليف الحجز الخاصة
-  permission_view_own_hourly_rate: عرض الأجور الساعيّة الخاصة
-  permission_view_own_time_entries: عرض الوقت الخاص الذي تم قضاؤه
-  placeholder_activity_select_work_package_first: Work package selection is required first
+  permission_log_costs: "تسجيل تكاليف الوحدة"
+  permission_log_own_costs: "تسجيل تكاليف الوحدة الخاصة"
+  permission_manage_default_hourly_rates: "إدارة الأسعار بالساعة الافتراضية"
+  permission_manage_default_hourly_rates_explanation: "يتيح إضافة وتغيير وحذف الأسعار بالساعة الافتراضية للمستخدمين والمستخدمين المؤقتين.\n"
+  permission_view_cost_entries: "عرض تكاليف الوحدة المسجلة"
+  permission_view_cost_rates: "عرض أسعار التكلفة"
+  permission_view_hourly_rates: "عرض جميع الأسعار بالساعة"
+  permission_view_own_cost_entries: "عرض تكاليف الوحدة المسجلة الخاصة"
+  permission_view_own_hourly_rate: "عرض الأسعار بالساعة الخاصة"
+  permission_view_own_time_entries: "عرض الوقت المُنفَق الخاص"
+  placeholder_activity_select_work_package_first: "اختيار حزمة العمل مطلوب أولًا"
   plugin_costs:
     description: تضيف هذه الوحدة ميزات لتخطيط وتتبع تكاليف المشاريع.
     name: الوقت والتكاليف
   project_module_costs: الوقت والتكاليف
-  setting_allow_tracking_start_and_end_times: Allow start and finish times
-  setting_allow_tracking_start_and_end_times_caption: Enables entering start and finish times when logging time.
+  setting_allow_tracking_start_and_end_times: "السماح بوقتي البدء والانتهاء"
+  setting_allow_tracking_start_and_end_times_caption: "يتيح إدخال وقتي البدء والانتهاء عند تسجيل الوقت."
   setting_costs_currency: العملة
-  setting_costs_currency_caption: This is the unit of currency. It can be a three-letter ISO code like EUR, USD or JPY or a symbol like €, $ or ¥.
-  setting_costs_currency_format: Currency format
-  setting_costs_currency_format_prefix: Before the number (e.g. EUR 100)
-  setting_costs_currency_format_suffix: After the number (e.g. 100 EUR)
-  setting_enforce_tracking_start_and_end_times: Require start and finish times
-  setting_enforce_tracking_start_and_end_times_caption: Makes entering start and finish times mandatory when logging time.
-  setting_enforce_without_allow: Requiring start and finish times is not possible without allowing them
-  setting_time_entries_limit_to_user_working_hours: Limit to the user's working hours
-  setting_time_entries_limit_to_user_working_hours_caption: Limits the total hours that can be logged per day to that user’s effective working hours. Users without defined working times will not be restricted.
-  setting_time_entries_max_hours_per_day: Maximum number of hours per day
-  setting_time_entries_max_hours_per_day_caption: Limits the total number of hours a user can log in a single day. A value of 0 means there are no restrictions.
-  setting_time_entries_max_hours_per_entry: Maximum number of hours per time entry
-  setting_time_entries_max_hours_per_entry_caption: Limits how many hours a single time entry can be. A value of 0 means there are no restrictions.
-  setting_time_entries_past_month_grace_days: Grace period for past months
-  setting_time_entries_past_month_grace_days_caption: Define the number of days a user has when a new month starts to log time entries for the past month. A value of 5 lets users log time for the previous month till the 5th of the current month. A value of 0 represents no grace period at all.
-  setting_time_entries_prohibit_logging_for_past_months: Do not allow logging for past months
-  setting_time_entries_prohibit_logging_for_past_months_caption: Restricts adding, changing and deleting time entries to the current month. Time that is logged in past months can no longer be modified.
-  setting_time_entries_prohibit_logging_on_non_working_days: Do not allow logging time on non-working days
-  setting_time_entries_prohibit_logging_on_non_working_days_caption: Users will not be able to log time on days that are defined as non-working either by an administrator or by individual users in their account settings.
-  text_assign_time_and_cost_entries_to_project: تعيين الساعات والتكاليف التي تمّ الإبلاغ عنها للمشروع
-  text_destroy_cost_entries_question: "%{cost_entries} تم الإبلاغ عنها في مجموعات العمل التي توشك أن تلغيها. ماذا تريد أن تفعل؟"
-  text_destroy_time_and_cost_entries: إلغاء الساعات والتكاليف التي تم الإبلاغ عنها
-  text_destroy_time_and_cost_entries_question: "%{hours} ساعات، %{cost_entries} تم الإبلاغ عنها في مجموعات العمل التي توشك على إلغائها. ماذا تريد أن تفعل؟"
-  text_hourly_rate_destroy_confirmation: The rate of %{rate} valid from %{valid_from} will be deleted. Costs booked against it are recalculated with the rate that then applies.
-  text_hourly_rate_destroy_confirmation_checkbox_label: I understand that this action is not reversible.
-  text_hourly_rate_recalculation: This rate applies from its valid from date until a later rate takes effect. Changing it will also recalculate existing time entries and budgets in that period.
-  text_no_default_rate: The default rate is used in all projects where the user does not have a specific rate set up.
-  text_no_project_rate: This project will use the current default rate.
-  text_reassign_time_and_cost_entries: 'إعادة تعيين الساعات والتكاليف التي تم التبليغ عنها لمجموعة العمل هذه:'
-  text_warning_hidden_elements: من الممكن أنه تمّ استبعاد بعض الإدخالات من التجميع.
+  setting_costs_currency_caption: "هذه وحدة العملة. يمكن أن تكون رمز ISO من ثلاثة أحرف مثل EUR أو USD أو JPY أو رمزًا مثل € أو $ أو ¥."
+  setting_costs_currency_format: "تنسيق العملة"
+  setting_costs_currency_format_prefix: "قبل الرقم (مثل EUR 100)"
+  setting_costs_currency_format_suffix: "بعد الرقم (مثل 100 EUR)"
+  setting_enforce_tracking_start_and_end_times: "إلزام وقتي البدء والانتهاء"
+  setting_enforce_tracking_start_and_end_times_caption: "يجعل إدخال وقتي البدء والانتهاء إلزاميًا عند تسجيل الوقت."
+  setting_enforce_without_allow: "إلزام وقتي البدء والانتهاء غير ممكن دون السماح بهما"
+  setting_time_entries_limit_to_user_working_hours: "الحصر في ساعات عمل المستخدم"
+  setting_time_entries_limit_to_user_working_hours_caption: "يحصر إجمالي الساعات التي يمكن تسجيلها يوميًا في ساعات العمل الفعلية لذلك المستخدم. المستخدمون دون أوقات عمل محددة لن يُقيدوا."
+  setting_time_entries_max_hours_per_day: "الحد الأقصى لعدد الساعات في اليوم"
+  setting_time_entries_max_hours_per_day_caption: "يحصر إجمالي عدد الساعات التي يمكن للمستخدم تسجيلها في يوم واحد. القيمة 0 تعني عدم وجود قيود."
+  setting_time_entries_max_hours_per_entry: "الحد الأقصى لعدد الساعات لقيد الوقت الواحد"
+  setting_time_entries_max_hours_per_entry_caption: "يحصر عدد الساعات التي يمكن أن يكون عليها قيد الوقت الواحد. القيمة 0 تعني عدم وجود قيود."
+  setting_time_entries_past_month_grace_days: "فترة السماح للأشهر الماضية"
+  setting_time_entries_past_month_grace_days_caption: "عرّف عدد الأيام المتاحة للمستخدم عند بدء شهر جديد لتسجيل قيود وقت للشهر الماضي. القيمة 5 تتيح للمستخدمين تسجيل وقت للشهر السابق حتى الخامس من الشهر الحالي. القيمة 0 تعني عدم وجود فترة سماح إطلاقًا."
+  setting_time_entries_prohibit_logging_for_past_months: "عدم السماح بالتسجيل للأشهر الماضية"
+  setting_time_entries_prohibit_logging_for_past_months_caption: "يحصر إضافة وتغيير وحذف قيود الوقت في الشهر الحالي. لا يمكن بعد ذلك تعديل الوقت المسجل في الأشهر الماضية."
+  setting_time_entries_prohibit_logging_on_non_working_days: "عدم السماح بتسجيل الوقت في أيام غير العمل"
+  setting_time_entries_prohibit_logging_on_non_working_days_caption: "لن يتمكن المستخدمون من تسجيل الوقت في أيام معرّفة كغير عمل سواء من المدير أو من المستخدمين أنفسهم في إعدادات حساباتهم."
+  text_assign_time_and_cost_entries_to_project: إسناد الساعات والتكاليف المسجّلة للمشروع
+  text_destroy_cost_entries_question: "سُجّل %{cost_entries} في حزم العمل التي أنت بصدد حذفها. ماذا تريد أن تفعل؟"
+  text_destroy_time_and_cost_entries: حذف الساعات والتكاليف المُبلَّغ عنها
+  text_destroy_time_and_cost_entries_question: "سُجّل %{hours} ساعة و%{cost_entries} في حزم العمل التي أنت بصدد حذفها. ماذا تريد أن تفعل؟"
+  text_hourly_rate_destroy_confirmation: "سيُحذف السعر %{rate} الساري من %{valid_from}. تُعاد حساب التكاليف المحجوزة عليه بالسعر الذي يسري حينها."
+  text_hourly_rate_destroy_confirmation_checkbox_label: "أفهم أن هذا الإجراء لا يمكن التراجع عنه."
+  text_hourly_rate_recalculation: "يسري هذا السعر من تاريخ سريانه حتى يسري سعر لاحق. تغييره سيعيد أيضًا حساب قيود الوقت والميزانيات القائمة في تلك الفترة."
+  text_no_default_rate: "يُستخدم السعر الافتراضي في جميع المشاريع التي ليس للمستخدم فيها سعر محدد."
+  text_no_project_rate: "سيستخدم هذا المشروع السعر الافتراضي الحالي."
+  text_reassign_time_and_cost_entries: "إعادة إسناد الساعات والتكاليف المسجلة إلى حزمة العمل هذه:"
+  text_warning_hidden_elements: من المحتمل أن بعض الإدخالات قد استُبعدت من التجميع.
   total_times:
-    day: 'Day Total: %{hours}'
-    month: 'Month Total: %{hours}'
-    week: 'Week Total: %{hours}'
-    workweek: 'Workweek Total: %{hours}'
+    day: "إجمالي اليوم: %{hours}"
+    month: "إجمالي الشهر: %{hours}"
+    week: "إجمالي الأسبوع: %{hours}"
+    workweek: "إجمالي أسبوع العمل: %{hours}"
   week: الأسبوع

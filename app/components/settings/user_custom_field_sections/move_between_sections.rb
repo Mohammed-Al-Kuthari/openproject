@@ -62,7 +62,7 @@ module Settings
 
       def move_to_section_item(menu, key:, section:)
         menu.with_item(
-          label: t("settings.user_custom_field_sections.label_move_to_section", name: section.name),
+          label: t("settings.user_custom_field_sections.label_move_to_section", name: section.localized_name),
           tag: :button,
           content_arguments: {
             type: :submit,

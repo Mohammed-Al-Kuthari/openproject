@@ -3,5 +3,5 @@ ar:
   js:
     work_packages:
       default_queries:
-        milestones: الأحداث الرئيسية
-      label_gantt_chart_plural: Gantt charts
+        milestones: "المعالم"
+      label_gantt_chart_plural: "مخططات غانت"

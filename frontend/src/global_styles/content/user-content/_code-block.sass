@@ -1,4 +1,9 @@
 .op-uc-code-block
+  // Code is an LTR island regardless of document direction: keeps code
+  // token/punctuation order intact in RTL documents (same policy as the
+  // .-placeholder direction:ltr precedent in _generic.sass)
+  direction: ltr
+  text-align: left
   break-inside: avoid
   display: block
   margin: 0
@@ -24,6 +29,11 @@
     font-style: italic
 
 .op-uc-code
+  // Inline code is an LTR island in any prose: isolate alone still lets
+  // boundary neutrals (a trailing ";") take the surrounding RTL direction,
+  // so the base direction is pinned LTR too
+  direction: ltr
+  unicode-bidi: isolate
   font-family: Consolas, "Liberation Mono", Courier, monospace
   font-weight: normal
   color: var(--fgColor-muted)

@@ -51,7 +51,7 @@ module Users
       end
 
       def section_title
-        @section.name
+        @section.localized_name
       end
     end
   end

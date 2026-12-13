@@ -80,7 +80,7 @@ module Settings
           controller: "sortable-lists--item",
           sortable_lists__item_id_value: section.id,
           sortable_lists__item_type_value: UserCustomFieldSection::SORTABLE_LIST_TYPE,
-          sortable_lists__item_label_value: section.name
+          sortable_lists__item_label_value: section.localized_name
         }
       end
     end

@@ -3,171 +3,171 @@ ar:
   activerecord:
     attributes:
       repositories/gitlab_provider:
-        gitlab_user: Webhook user
-        url: GitLab URL
-        webhook_secret: Webhook secret
+        gitlab_user: "مستخدم Webhook"
+        url: "رابط GitLab"
+        webhook_secret: "سر Webhook"
       repositories/provider:
-        created_at: Created
-        name: Name
+        created_at: "أُنشئ"
+        name: "الاسم"
     errors:
       models: {}
     models:
       repositories/gitlab_provider:
-        zero: GitLab providers
-        one: GitLab provider
-        two: GitLab providers
-        few: GitLab providers
-        many: GitLab providers
-        other: GitLab providers
+        zero: "مزوّدو GitLab"
+        one: "مزوّد GitLab"
+        two: "مزوّدا GitLab"
+        few: "مزوّدو GitLab"
+        many: "مزوّد GitLab"
+        other: "مزوّد GitLab"
       repositories/provider:
-        zero: Repository providers
-        one: Repository provider
-        two: Repository providers
-        few: Repository providers
-        many: Repository providers
-        other: Repository providers
-  permission_show_repository_content: Show repository content
-  project_module_repositories: Repositories
+        zero: "مزوّدو المستودعات"
+        one: "مزوّد مستودع"
+        two: "مزوّدا مستودع"
+        few: "مزوّدو المستودعات"
+        many: "مزوّد مستودع"
+        other: "مزوّد مستودع"
+  permission_show_repository_content: "عرض محتوى المستودع"
+  project_module_repositories: "المستودعات"
   repositories:
     admin:
       buttons:
-        save_and_continue: Save and continue
+        save_and_continue: "حفظ ومتابعة"
       destroy_confirmation_dialog_component:
         delete_result:
-          branches_and_commits: All branches and commits received from this provider and their links to work packages.
-          issues: All issues received from this provider and their links to work packages.
-          merge_requests: All merge requests and pipelines received from this provider and their links to work packages.
-        description_html: 'The repository provider %{provider} will be deleted together with all data OpenProject received from it. This includes:'
-        heading: Permanently delete this repository provider?
-        title: Delete repository provider
+          branches_and_commits: "جميع الفروع والإيداعات المستلمة من هذا المزوّد وروابطها بحزم العمل."
+          issues: "جميع القضايا المستلمة من هذا المزوّد وروابطها بحزم العمل."
+          merge_requests: "جميع طلبات الدمج وخطوط الأنابيب المستلمة من هذا المزوّد وروابطها بحزم العمل."
+        description_html: "سيُحذف مزوّد المستودع %{provider} مع جميع البيانات التي استلمها OpenProject منه. يشمل ذلك:"
+        heading: "حذف مزوّد المستودع هذا نهائيًا؟"
+        title: "حذف مزوّد المستودع"
       gitlab_integration:
-        go_to_repositories: Go to Repositories
-        moved_notice: GitLab is now configured as a repository provider in the new Repositories section of the administration.
-      index_description: Connect repository providers to show issues, merge requests, branches and commits in the work packages they reference.
-      label_add_new: Add new repository provider
-      label_new_provider: New %{provider_type} provider
-      label_provider: Repository provider
-      menu: Repositories
-      open_provider: Open
+        go_to_repositories: "الانتقال إلى المستودعات"
+        moved_notice: "يُهيأ GitLab الآن كمزوّد مستودع في قسم المستودعات الجديد من الإدارة."
+      index_description: "اربط مزوّدي المستودعات لعرض القضايا وطلبات الدمج والفروع والإيداعات في حزم العمل التي تشير إليها."
+      label_add_new: "إضافة مزوّد مستودع جديد"
+      label_new_provider: "مزوّد %{provider_type} جديد"
+      label_provider: "مزوّد المستودع"
+      menu: "المستودعات"
+      open_provider: "فتح"
       regenerate_webhook_secret_dialog_component:
-        confirm_button: Regenerate secret
-        description: The current webhook secret will stop working immediately. You have to enter the new secret in all webhooks of this provider.
-        heading: Regenerate the webhook secret?
-        title: Regenerate webhook secret
+        confirm_button: "إعادة توليد السر"
+        description: "سيتوقف سر Webhook الحالي عن العمل فورًا. عليك إدخال السر الجديد في جميع webhooks الخاصة بهذا المزوّد."
+        heading: "إعادة توليد سر Webhook؟"
+        title: "إعادة توليد سر Webhook"
       sections:
-        general_information: General information
-        webhook: Webhook
+        general_information: "معلومات عامة"
+        webhook: "Webhook"
       steps:
         general_information:
-          edit: Edit provider configuration
-          name_caption: Give the provider a name so that users can tell multiple providers apart.
-          title: Provider configuration
-          url_caption: The address of your GitLab instance, including the https://. Webhooks are accepted for all projects below this address.
+          edit: "تعديل تهيئة المزوّد"
+          name_caption: "امنح المزوّد اسمًا حتى يتمكن المستخدمون من التمييز بين مزوّدين متعددين."
+          title: "تهيئة المزوّد"
+          url_caption: "عنوان منصة GitLab الخاصة بك، بما في ذلك https://. تُقبل Webhooks لجميع المشاريع تحت هذا العنوان."
         webhook:
-          description_configured: The webhook secret is configured.
-          description_pending: No webhook secret is configured. Requests to the webhook are accepted without verification, which may allow unauthorized actors to forge events.
-          edit: Show webhook configuration
-          form_description: Create a webhook in your GitLab projects or groups with the following URL and secret token.
-          regenerate_secret: Regenerate secret
-          secret: Secret token
-          secret_caption: Copy this value into the "Secret token" field of the GitLab webhook.
-          title: Webhook configuration
-          url: URL
-          url_caption: Replace %{placeholder} with an API key of the webhook user.
+          description_configured: "سر Webhook مُهيأ."
+          description_pending: "لم يُهيأ سر Webhook. تُقبل الطلبات إلى Webhook دون تحقق، ما قد يسمح لجهات غير مصرح لها بتزوير الأحداث."
+          edit: "عرض تهيئة Webhook"
+          form_description: "أنشئ Webhook في مشاريع أو مجموعات GitLab بالرابط والرمز السري التاليين."
+          regenerate_secret: "إعادة توليد السر"
+          secret: "الرمز السري"
+          secret_caption: "انسخ هذه القيمة إلى حقل \"Secret token\" في GitLab webhook."
+          title: "تهيئة Webhook"
+          url: "الرابط"
+          url_caption: "استبدل %{placeholder} بمفتاح API لمستخدم Webhook."
         webhook_user:
-          caption: When set, webhook requests authenticated with any other user's API key are rejected.
-          description_any_user: Webhooks may be sent with the API key of any user.
-          description_pending: No webhook user has been chosen yet.
-          description_user: Webhooks have to be sent with an API key of %{name}.
-          edit: Edit webhook user
-          form_description: The OpenProject user whose API key authenticates webhook requests. This user also posts automated comments on work packages and needs permission to view and comment on them.
-          title: Webhook user
+          caption: "عند تعيينه، تُرفض طلبات Webhook المصادق عليها بمفتاح API لأي مستخدم آخر."
+          description_any_user: "يمكن إرسال Webhooks بمفتاح API لأي مستخدم."
+          description_pending: "لم يُختر مستخدم Webhook بعد."
+          description_user: "يجب إرسال Webhooks بمفتاح API لـ %{name}."
+          edit: "تعديل مستخدم Webhook"
+          form_description: "مستخدم OpenProject الذي يُستخدم مفتاح API الخاص به لمصادقة طلبات Webhook. ينشر هذا المستخدم أيضًا تعليقات آلية على حزم العمل ويحتاج صلاحية عرضها والتعليق عليها."
+          title: "مستخدم Webhook"
       table:
-        blank_description: Add a repository provider to see its activity in work packages.
-        blank_title: No repository providers configured yet
-        provider_type: Provider
+        blank_description: "أضف مزوّد مستودع لرؤية نشاطه في حزم العمل."
+        blank_title: "لم يُهيأ أي مزوّد مستودع بعد"
+        provider_type: "المزوّد"
     branch_component:
-      copy_name: Copy branch name
-      create_merge_request: Create merge request
-      updated_at: Updated on %{date_time}.
-      updated_by: Last updated by %{name}.
+      copy_name: "نسخ اسم الفرع"
+      create_merge_request: "إنشاء طلب دمج"
+      updated_at: "حُدث في %{date_time}."
+      updated_by: "آخر تحديث بواسطة %{name}."
     commit_component:
-      authored_at: Authored on %{date_time}.
-      copy_sha: Copy SHA to clipboard
-      created_by: Created by %{name}.
-      empty_message: "<empty commit message>"
+      authored_at: "أُلِّف في %{date_time}."
+      copy_sha: "نسخ SHA إلى الحافظة"
+      created_by: "أنشأه %{name}."
+      empty_message: "<رسالة إيداع فارغة>"
     git_snippets_dialog_component:
-      branch_name: Branch name
-      commit_message: Commit message
-      copy_branch_name: Copy branch name
-      copy_commit_message: Copy commit message
-      copy_create_branch_command: Copy command to create a branch with empty commit
-      create_branch_with_empty_commit: Create branch with empty commit
-      title: Git quick snippets
+      branch_name: "اسم الفرع"
+      commit_message: "رسالة الإيداع"
+      copy_branch_name: "نسخ اسم الفرع"
+      copy_commit_message: "نسخ رسالة الإيداع"
+      copy_create_branch_command: "نسخ أمر إنشاء فرع بإيداع فارغ"
+      create_branch_with_empty_commit: "إنشاء فرع بإيداع فارغ"
+      title: "مقتطفات Git السريعة"
     gitlab:
-      issue_closed_referenced_comment: "**Issue Closed:** Issue %{issue_number} [%{issue_title}](%{issue_url}) for [%{repository}](%{repository_url}) has been closed by [%{gitlab_user}](%{gitlab_user_url}).\n"
-      issue_opened_referenced_comment: "**Issue Opened:** Issue %{issue_number} [%{issue_title}](%{issue_url}) for [%{repository}](%{repository_url}) has been opened by [%{gitlab_user}](%{gitlab_user_url}).\n"
-      issue_reopened_referenced_comment: "**Issue Reopened:** Issue %{issue_number} [%{issue_title}](%{issue_url}) for [%{repository}](%{repository_url}) has been reopened by [%{gitlab_user}](%{gitlab_user_url}).\n"
-      merge_request_closed_comment: "**MR Closed:** Merge request %{mr_number} [%{mr_title}](%{mr_url}) for [%{repository}](%{repository_url}) has been closed by [%{gitlab_user}](%{gitlab_user_url}).\n"
-      merge_request_merged_comment: "**MR Merged:** Merge request %{mr_number} [%{mr_title}](%{mr_url}) for [%{repository}](%{repository_url}) has been merged by [%{gitlab_user}](%{gitlab_user_url}).\n"
-      merge_request_opened_comment: "**MR Opened:** Merge request %{mr_number} [%{mr_title}](%{mr_url}) for [%{repository}](%{repository_url}) has been opened by [%{gitlab_user}](%{gitlab_user_url}).\n"
-      merge_request_reopened_comment: "**MR Reopened:** Merge request %{mr_number} [%{mr_title}](%{mr_url}) for [%{repository}](%{repository_url}) has been reopened by [%{gitlab_user}](%{gitlab_user_url}).\n"
-      note_commit_referenced_comment: "**Referenced in Commit:** [%{gitlab_user}](%{gitlab_user_url}) referenced this WP in a Commit Note [%{commit_id}](%{commit_url}) on [%{repository}](%{repository_url}): %{commit_note}\n"
-      note_issue_commented_comment: "**Commented in Issue:** [%{gitlab_user}](%{gitlab_user_url}) commented this WP in Issue %{issue_number} [%{issue_title}](%{issue_url}) on [%{repository}](%{repository_url}): %{issue_note}\n"
-      note_issue_referenced_comment: "**Referenced in Issue:** [%{gitlab_user}](%{gitlab_user_url}) referenced this WP in Issue %{issue_number} [%{issue_title}](%{issue_url}) on [%{repository}](%{repository_url}): %{issue_note}\n"
-      note_mr_commented_comment: "**Commented in MR:** [%{gitlab_user}](%{gitlab_user_url}) commented this WP in Merge Request %{mr_number} [%{mr_title}](%{mr_url}) on [%{repository}](%{repository_url}): %{mr_note}\n"
-      note_mr_referenced_comment: "**Referenced in MR:** [%{gitlab_user}](%{gitlab_user_url}) referenced this WP in Merge Request %{mr_number} [%{mr_title}](%{mr_url}) on [%{repository}](%{repository_url}): %{mr_note}\n"
-      note_snippet_referenced_comment: "**Referenced in Snippet:** [%{gitlab_user}](%{gitlab_user_url}) referenced this WP in Snippet %{snippet_number} [%{snippet_title}](%{snippet_url}) on [%{repository}](%{repository_url}): %{snippet_note}\n"
-      push_single_commit_comment_with_ref: "**Pushed in %{reference}:** [%{gitlab_user}](%{gitlab_user_url}) pushed [%{commit_number}](%{commit_url}) to [%{repository}](%{repository_url}) at %{commit_timestamp}: %{commit_note}\n"
+      issue_closed_referenced_comment: "**أُغلقت قضية:** القضية %{issue_number} [%{issue_title}](%{issue_url}) لـ [%{repository}](%{repository_url}) أُغلقت بواسطة [%{gitlab_user}](%{gitlab_user_url}).\n"
+      issue_opened_referenced_comment: "**فُتحت قضية:** القضية %{issue_number} [%{issue_title}](%{issue_url}) لـ [%{repository}](%{repository_url}) فُتحت بواسطة [%{gitlab_user}](%{gitlab_user_url}).\n"
+      issue_reopened_referenced_comment: "**أُعيد فتح قضية:** القضية %{issue_number} [%{issue_title}](%{issue_url}) لـ [%{repository}](%{repository_url}) أُعيد فتحها بواسطة [%{gitlab_user}](%{gitlab_user_url}).\n"
+      merge_request_closed_comment: "**أُغلق طلب دمج:** طلب الدمج %{mr_number} [%{mr_title}](%{mr_url}) لـ [%{repository}](%{repository_url}) أُغلق بواسطة [%{gitlab_user}](%{gitlab_user_url}).\n"
+      merge_request_merged_comment: "**دُمج طلب دمج:** طلب الدمج %{mr_number} [%{mr_title}](%{mr_url}) لـ [%{repository}](%{repository_url}) دُمج بواسطة [%{gitlab_user}](%{gitlab_user_url}).\n"
+      merge_request_opened_comment: "**فُتح طلب دمج:** طلب الدمج %{mr_number} [%{mr_title}](%{mr_url}) لـ [%{repository}](%{repository_url}) فُتح بواسطة [%{gitlab_user}](%{gitlab_user_url}).\n"
+      merge_request_reopened_comment: "**أُعيد فتح طلب دمج:** طلب الدمج %{mr_number} [%{mr_title}](%{mr_url}) لـ [%{repository}](%{repository_url}) أُعيد فتحه بواسطة [%{gitlab_user}](%{gitlab_user_url}).\n"
+      note_commit_referenced_comment: "**مُشار إليه في إيداع:** أشار [%{gitlab_user}](%{gitlab_user_url}) إلى حزمة العمل هذه في ملاحظة الإيداع [%{commit_id}](%{commit_url}) على [%{repository}](%{repository_url}): %{commit_note}\n"
+      note_issue_commented_comment: "**عُلق في قضية:** علق [%{gitlab_user}](%{gitlab_user_url}) على حزمة العمل هذه في القضية %{issue_number} [%{issue_title}](%{issue_url}) على [%{repository}](%{repository_url}): %{issue_note}\n"
+      note_issue_referenced_comment: "**مُشار إليه في قضية:** أشار [%{gitlab_user}](%{gitlab_user_url}) إلى حزمة العمل هذه في القضية %{issue_number} [%{issue_title}](%{issue_url}) على [%{repository}](%{repository_url}): %{issue_note}\n"
+      note_mr_commented_comment: "**عُلق في طلب دمج:** علق [%{gitlab_user}](%{gitlab_user_url}) على حزمة العمل هذه في طلب الدمج %{mr_number} [%{mr_title}](%{mr_url}) على [%{repository}](%{repository_url}): %{mr_note}\n"
+      note_mr_referenced_comment: "**مُشار إليه في طلب دمج:** أشار [%{gitlab_user}](%{gitlab_user_url}) إلى حزمة العمل هذه في طلب الدمج %{mr_number} [%{mr_title}](%{mr_url}) على [%{repository}](%{repository_url}): %{mr_note}\n"
+      note_snippet_referenced_comment: "**مُشار إليه في مقتطف:** أشار [%{gitlab_user}](%{gitlab_user_url}) إلى حزمة العمل هذه في المقتطف %{snippet_number} [%{snippet_title}](%{snippet_url}) على [%{repository}](%{repository_url}): %{snippet_note}\n"
+      push_single_commit_comment_with_ref: "**دُفع في %{reference}:** دفع [%{gitlab_user}](%{gitlab_user_url}) [%{commit_number}](%{commit_url}) إلى [%{repository}](%{repository_url}) في %{commit_timestamp}: %{commit_note}\n"
     issue_component:
       states:
-        closed: Closed
-        opened: Open
-      updated_at: Updated on %{date_time}.
-      updated_by: Last updated by %{name}.
+        closed: "مغلقة"
+        opened: "مفتوحة"
+      updated_at: "حُدثت في %{date_time}."
+      updated_by: "آخر تحديث بواسطة %{name}."
     merge_request_component:
       pipeline_statuses:
-        canceled: Canceled
-        canceling: Canceling
-        created: Created
-        failed: Failed
-        manual: Manual
-        pending: Pending
-        preparing: Preparing
-        running: Running
-        scheduled: Scheduled
-        skipped: Skipped
-        success: Success
-        waiting_for_callback: Waiting for callback
-        waiting_for_resource: Waiting for resource
+        canceled: "ملغى"
+        canceling: "قيد الإلغاء"
+        created: "أُنشئ"
+        failed: "فشل"
+        manual: "يدوي"
+        pending: "معلق"
+        preparing: "قيد التحضير"
+        running: "قيد التشغيل"
+        scheduled: "مجدول"
+        skipped: "متجاوَز"
+        success: "ناجح"
+        waiting_for_callback: "بانتظار رد الاستدعاء"
+        waiting_for_resource: "بانتظار المورد"
       states:
-        closed: Closed
-        locked: Locked
-        merged: Merged
-        opened: Open
-      updated_at: Updated on %{date_time}.
-      updated_by: Last updated by %{name}.
+        closed: "مغلق"
+        locked: "مقفل"
+        merged: "مدمج"
+        opened: "مفتوح"
+      updated_at: "حُدث في %{date_time}."
+      updated_by: "آخر تحديث بواسطة %{name}."
     provider_types:
       gitlab:
-        name: GitLab
+        name: "GitLab"
     work_package_tab_component:
       blank_slates:
         branches:
-          description_html: Link a branch by naming the branch, so that it starts with %{code} or only %{identifier}.
-          title: No branches
+          description_html: "اربط فرعًا بتسمية الفرع بحيث يبدأ بـ %{code} أو بـ %{identifier} فقط."
+          title: "لا توجد فروع"
         commits:
-          description_html: Link a commit by adding the code %{code} or the URL %{url} to the commit message.
-          title: No commits
+          description_html: "اربط إيداعًا بإضافة الرمز %{code} أو الرابط %{url} إلى رسالة الإيداع."
+          title: "لا توجد إيداعات"
         issues:
-          description_html: Link an issue by adding the code %{code} to the title or description.
-          title: No issues
+          description_html: "اربط قضية بإضافة الرمز %{code} إلى العنوان أو الوصف."
+          title: "لا توجد قضايا"
         merge_requests:
-          description_html: Link a merge request by adding the code %{code} to the title or description.
-          title: No merge requests
-      branches: Branches
-      commits: Commits
-      description_html: Link an existing GitLab element by adding the code %{code} to the title or description.
-      git_snippets: Git snippets
-      issues: Issues
-      merge_requests: Merge requests
-      snippets_button_label: Git snippets
+          description_html: "اربط طلب دمج بإضافة الرمز %{code} إلى العنوان أو الوصف."
+          title: "لا توجد طلبات دمج"
+      branches: "الفروع"
+      commits: "الإيداعات"
+      description_html: "اربط عنصر GitLab قائمًا بإضافة الرمز %{code} إلى العنوان أو الوصف."
+      git_snippets: "مقتطفات Git"
+      issues: "القضايا"
+      merge_requests: "طلبات الدمج"
+      snippets_button_label: "مقتطفات Git"

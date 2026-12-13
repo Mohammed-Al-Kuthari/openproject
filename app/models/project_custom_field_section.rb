@@ -28,6 +28,11 @@
 #++
 
 class ProjectCustomFieldSection < CustomFieldSection
+  # I18n key used to localize the built-in default section's name at display time.
+  DEFAULT_SECTION_LABEL_KEY = "admin.settings.project_custom_field_sections.label_default_section"
+
+  def self.default_section_label_key = DEFAULT_SECTION_LABEL_KEY
+
   has_many :custom_fields,
            class_name: "ProjectCustomField",
            dependent: :destroy,

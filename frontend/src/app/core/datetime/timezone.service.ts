@@ -74,9 +74,20 @@ export class TimezoneService {
     return this.parseDate(date, 'YYYY-MM-DD');
   }
 
+  /**
+   * Removes bidi control characters (LRM/RLM and directional embeddings) from
+   * formatted date/time output. Some moment locales inject them into their
+   * format templates (Arabic 'L' is 'D/\u200FM/\u200FYYYY'); in an RTL context
+   * these marks break the numeric date run apart and scramble the component
+   * order (showing 23/2026/11 instead of 23/11/2026).
+   */
+  private static stripBidiMarks(value:string):string {
+    return value.replace(/[\u200E\u200F\u202A-\u202E]/g, '');
+  }
+
   public formattedDate(date:string, format = this.getDateFormat()):string {
     const d = this.parseDate(date);
-    return d.format(format);
+    return TimezoneService.stripBidiMarks(d.format(format));
   }
 
   /**
@@ -92,7 +103,7 @@ export class TimezoneService {
   }
 
   public formattedTime(datetimeString:string, format?:string):string {
-    return this.parseDatetime(datetimeString).format(format || this.getTimeFormat());
+    return TimezoneService.stripBidiMarks(this.parseDatetime(datetimeString).format(format || this.getTimeFormat()));
   }
 
   public formattedDatetime(datetimeString:string):string {
@@ -119,8 +130,8 @@ export class TimezoneService {
   public formattedDatetimeComponents(datetimeString:string):string[] {
     const d = this.parseDatetime(datetimeString);
     return [
-      d.format(this.getDateFormat()),
-      d.format(this.getTimeFormat()),
+      TimezoneService.stripBidiMarks(d.format(this.getDateFormat())),
+      TimezoneService.stripBidiMarks(d.format(this.getTimeFormat())),
     ];
   }
 

@@ -37,6 +37,20 @@ export type { Edge };
 
 export type SortableAxis = 'vertical'|'horizontal';
 
+// The hitbox reports the physical closest edge, and reorderWithEdge reads
+// 'left' as "before the target" (an LTR assumption). In a right-to-left row
+// the physical left edge of an item is on its "after" side, so a horizontal
+// edge has to be swapped before it is read as list order. The drop indicator
+// keeps using the physical edge.
+export function edgeInFlowOrder(edge:Edge|null, axis:SortableAxis, direction:string):Edge|null {
+  if (axis !== 'horizontal' || direction !== 'rtl') {
+    return edge;
+  }
+  if (edge === 'left') return 'right';
+  if (edge === 'right') return 'left';
+  return edge;
+}
+
 // Reorders by item identity and the target's closest edge; indices are
 // resolved fresh from `list`, never carried in the payload. Returns the
 // original reference for an unknown id or a no-op, so callers can detect

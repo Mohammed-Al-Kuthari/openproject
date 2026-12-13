@@ -25,7 +25,7 @@
 // See COPYRIGHT and LICENSE files for more details.
 //++
 
-import { reorderById } from './reorder';
+import { edgeInFlowOrder, reorderById } from './reorder';
 
 describe('reorderById', () => {
   interface Item { id:string }
@@ -99,5 +99,19 @@ describe('reorderById', () => {
     });
 
     expect(result).toBe(list);
+  });
+});
+
+describe('edgeInFlowOrder', () => {
+  it('keeps edges in LTR and on the vertical axis', () => {
+    expect(edgeInFlowOrder('left', 'horizontal', 'ltr')).toBe('left');
+    expect(edgeInFlowOrder('top', 'vertical', 'rtl')).toBe('top');
+    expect(edgeInFlowOrder('bottom', 'vertical', 'rtl')).toBe('bottom');
+  });
+
+  it('swaps left and right on the horizontal axis in RTL', () => {
+    expect(edgeInFlowOrder('left', 'horizontal', 'rtl')).toBe('right');
+    expect(edgeInFlowOrder('right', 'horizontal', 'rtl')).toBe('left');
+    expect(edgeInFlowOrder(null, 'horizontal', 'rtl')).toBeNull();
   });
 });

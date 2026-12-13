@@ -8,14 +8,14 @@ ar:
       projects:
         demo-project:
           resource_planner:
-            name: Team allocations
+            name: تخصيصات الفريق
             work_package_list:
-              name: Work packages
+              name: حزم العمل
             work_package_timeline:
-              name: Work package timeline
+              name: الجدول الزمني لحزم العمل
             user_card:
-              name: Team members
+              name: أعضاء الفريق
             user_timeline:
-              name: Team timeline
+              name: الجدول الزمني للفريق
             generic_allocation:
-              filter_name: Software Developer
+              filter_name: مطوّر برمجيات

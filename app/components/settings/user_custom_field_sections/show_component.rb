@@ -65,7 +65,7 @@ module Settings
           sortable_lists__list_type_value: UserCustomFieldSection::FIELD_SORTABLE_LIST_TYPE,
           sortable_lists__list_accepted_type_value: UserCustomFieldSection::FIELD_SORTABLE_LIST_TYPE,
           sortable_lists__list_id_value: @user_custom_field_section.id,
-          sortable_lists__list_name_value: @user_custom_field_section.name,
+          sortable_lists__list_name_value: @user_custom_field_section.localized_name,
           # To omit the box's top margin and square off any rounded corners.
           sortable_lists__item_target: "preview"
         }

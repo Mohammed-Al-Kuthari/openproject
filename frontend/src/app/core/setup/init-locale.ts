@@ -53,6 +53,22 @@ export function initializeLocale(
   // Using moment.locale() ensures locale like "zh-CN" falls back to "zh-cn"
   moment.updateLocale(moment.locale(), { postformat: (string:string) => string });
 
+  // moment's "ar" locale embeds RIGHT-TO-LEFT MARKs in its short date format ('D/\u200FM/\u200FYYYY').
+  // In an RTL page they re-order the numeric segments visually (23/11/2026 renders as 23/2026/11).
+  // Drop the direction marks; the surrounding dir=rtl context is enough for numeric dates.
+  const localeData = moment.localeData();
+  const longDateFormatKeys = ['LT', 'LTS', 'L', 'LL', 'LLL', 'LLLL'] as const;
+  const longDateFormats = {} as Record<typeof longDateFormatKeys[number], string>;
+  let hasBidiMarks = false;
+  for (const key of longDateFormatKeys) {
+    const value = localeData.longDateFormat(key);
+    longDateFormats[key] = value.replace(/[\u200E\u200F]/g, '');
+    hasBidiMarks = hasBidiMarks || longDateFormats[key] !== value;
+  }
+  if (hasBidiMarks) {
+    moment.updateLocale(moment.locale(), { longDateFormat: longDateFormats });
+  }
+
   if (!Number.isNaN(firstDayOfWeek) && !Number.isNaN(firstWeekOfYear)) {
     // ensure locale like "zh-CN" falls back to "zh-cn"
     moment.updateLocale(moment.locale(), {

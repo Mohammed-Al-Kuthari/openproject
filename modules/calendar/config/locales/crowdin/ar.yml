@@ -7,6 +7,6 @@ ar:
   permission_share_calendars: الاشتراك في iCalendar
   permission_view_calendar: عرض التقويمات
   plugin_openproject_calendar:
-    description: يوفر مشاهدات التقويم.
-    name: فتح تقويم OpenProject
+    description: "يوفر طرق عرض التقويم."
+    name: "تقويم OpenProject"
   project_module_calendar_view: التقويمات

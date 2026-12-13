@@ -3,11 +3,11 @@ ar:
   activerecord:
     models:
       grids/my_page:
-        zero: My pages
-        one: My page
-        two: My pages
-        few: My pages
-        many: My pages
-        other: My pages
+        zero: "صفحاتي"
+        one: "صفحتي"
+        two: "صفحتاي"
+        few: "صفحاتي"
+        many: "صفحة من صفحاتي"
+        other: "صفحة من صفحاتي"
   my_page:
     label: صفحتي

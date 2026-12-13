@@ -8,7 +8,7 @@
   render(Primer::Alpha::TreeView.new(mt: 2, node_variant: :anchor, expanded: true)) do |tree_view|
     custom_fields_by_section.keys.each do |section|
       tree_view.with_leaf(
-        label: section.name,
+        label: section.localized_name,
         href: project_creation_wizard_path(project, section: section.id),
         current: section_current?(section),
         data: {

@@ -5,5 +5,5 @@ ar:
       create_new: إنشاء تقويم جديد
       label_calendar_plural: التقويمات
       title: التقويم
-      too_many: هناك %{count} عمل إجمالاً، ولكن يمكن عرض %{max} فقط.
+      too_many: "هناك %{count} حزمة عمل إجمالًا، لكن لا يمكن عرض إلا %{max}."
       unsaved_title: تقويم غير مسمى

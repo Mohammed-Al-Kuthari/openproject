@@ -26,17 +26,17 @@ ar:
       budget:
         author: المؤلف
         available: متاح
-        base_amount: Base amount
-        budget: مُخَطَّط
+        base_amount: "المبلغ الأساسي"
+        budget: مخطط
         budget_ratio: أنفق (النسبة)
         description: الوصف
         labor_budget: تكاليف العمل المخطط لها
-        labor_budget_items: Planned labor costs
+        labor_budget_items: "تكاليف العمالة المخططة"
         material_budget: تكاليف الوحدة المخطط لها
         spent: أنفق
         status: الحالة
         subject: الموضوع
-        type: أنواع التكلفة
+        type: "نوع التكلفة"
       work_package:
         budget_subject: عنوان الميزانية
     errors:
@@ -44,29 +44,29 @@ ar:
         labor_budget_item:
           attributes:
             principal:
-              not_a_member_of_budget_project: is not a member of the budget's project
+              not_a_member_of_budget_project: "ليس عضوًا في مشروع الميزانية"
     models:
       budget:
-        zero: Budgets
-        one: Budget
-        two: Budgets
-        few: Budgets
-        many: Budgets
-        other: Budgets
+        zero: "الميزانيات"
+        one: "ميزانية"
+        two: "ميزانيتان"
+        few: "الميزانيات"
+        many: "ميزانية"
+        other: "ميزانية"
       labor_budget_item:
-        zero: Planned labor costs
-        one: Planned labor cost
-        two: Planned labor costs
-        few: Planned labor costs
-        many: Planned labor costs
-        other: Planned labor costs
+        zero: "تكاليف العمالة المخططة"
+        one: "تكلفة عمالة مخططة"
+        two: "تكلفتا عمالة مخططتان"
+        few: "تكاليف العمالة المخططة"
+        many: "تكلفة عمالة مخططة"
+        other: "تكلفة عمالة مخططة"
       material_budget_item:
-        zero: Units
-        one: Unit
-        two: Units
-        few: Units
-        many: Units
-        other: Units
+        zero: "الوحدات"
+        one: "وحدة"
+        two: "وحدتان"
+        few: "الوحدات"
+        many: "وحدة"
+        other: "وحدة"
   activity:
     filter:
       budget: الميزانيات
@@ -74,74 +74,86 @@ ar:
     budget: الميزانية
   budgets:
     labor_budget_items:
-      no_rate_at_fixed_date: No hourly rate on %{date}
+      no_rate_at_fixed_date: "لا يوجد سعر بالساعة في %{date}"
     widgets:
       budget_by_cost_type:
         blankslate:
-          description: Get an overview of your budgets and costs to efficiently track the health status of your project
-          heading: Start project controlling
+          description: "احصل على نظرة عامة على ميزانياتك وتكاليفك لتتبع الحالة الصحية لمشروعك بكفاءة"
+          heading: "ابدأ بضبط ميزانية المشروع"
         blankslate_zero:
-          description: Add details about your planned budget to see data here
-          heading: Budget details missing
+          description: "أضف تفاصيل عن ميزانيتك المخططة لرؤية البيانات هنا"
+          heading: "تفاصيل الميزانية مفقودة"
         count_caption:
-          one: Data aggregated from %{count} budget
-          other: Data aggregated from %{count} budgets
-          zero: No budget data.
+          one: "بيانات مجمعة من %{count} ميزانية"
+          other: "بيانات مجمعة من %{count} ميزانية"
+          zero: "لا توجد بيانات ميزانية."
+          two: "بيانات مجمعة من ميزانيتين"
+          few: "بيانات مجمعة من %{count} ميزانيات"
+          many: "بيانات مجمعة من %{count} ميزانية"
         count_caption_with_subitems:
           portfolio:
-            one: Data aggregated from %{count} budget included in this portfolio and its subitems.
-            other: Data aggregated from %{count} budgets included in this portfolio and its subitems.
-            zero: No budget data.
+            one: "بيانات مجمعة من %{count} ميزانية مضمنة في هذه المحفظة وعناصرها الفرعية."
+            other: "بيانات مجمعة من %{count} ميزانية مضمنة في هذه المحفظة وعناصرها الفرعية."
+            zero: "لا توجد بيانات ميزانية."
+            two: "بيانات مجمعة من ميزانيتين مضمنتين في هذه المحفظة وعناصرها الفرعية."
+            few: "بيانات مجمعة من %{count} ميزانيات مضمنة في هذه المحفظة وعناصرها الفرعية."
+            many: "بيانات مجمعة من %{count} ميزانية مضمنة في هذه المحفظة وعناصرها الفرعية."
           program:
-            one: Data aggregated from %{count} budget included in this program and its subitems.
-            other: Data aggregated from %{count} budgets included in this program and its subitems.
-            zero: No budget data.
+            one: "بيانات مجمعة من %{count} ميزانية مضمنة في هذا البرنامج وعناصره الفرعية."
+            other: "بيانات مجمعة من %{count} ميزانية مضمنة في هذا البرنامج وعناصره الفرعية."
+            zero: "لا توجد بيانات ميزانية."
+            two: "بيانات مجمعة من ميزانيتين مضمنتين في هذا البرنامج وعناصره الفرعية."
+            few: "بيانات مجمعة من %{count} ميزانيات مضمنة في هذا البرنامج وعناصره الفرعية."
+            many: "بيانات مجمعة من %{count} ميزانية مضمنة في هذا البرنامج وعناصره الفرعية."
           project:
-            one: Data aggregated from %{count} budget included in this project and its subitems.
-            other: Data aggregated from %{count} budgets included in this project and its subitems.
-            zero: No budget data.
-        title: Budget by cost type
-        view_details: View budget details
+            one: "بيانات مجمعة من %{count} ميزانية مضمنة في هذا المشروع وعناصره الفرعية."
+            other: "بيانات مجمعة من %{count} ميزانية مضمنة في هذا المشروع وعناصره الفرعية."
+            zero: "لا توجد بيانات ميزانية."
+            two: "بيانات مجمعة من ميزانيتين مضمنتين في هذا المشروع وعناصره الفرعية."
+            few: "بيانات مجمعة من %{count} ميزانيات مضمنة في هذا المشروع وعناصره الفرعية."
+            many: "بيانات مجمعة من %{count} ميزانية مضمنة في هذا المشروع وعناصره الفرعية."
+        title: "الميزانية حسب نوع التكلفة"
+        view_details: "عرض تفاصيل الميزانية"
       budget_totals:
-        remaining_budget: Remaining budget
-        spent_budget: Spent budget
-        title: Budget totals
-        total_actual_costs: Total actual costs
-        total_planned_budget: Total planned budget
+        remaining_budget: "الميزانية المتبقية"
+        spent_budget: "الميزانية المصروفة"
+        title: "إجماليات الميزانية"
+        total_actual_costs: "إجمالي التكاليف الفعلية"
+        total_planned_budget: "إجمالي الميزانية المخططة"
   budgets_title: الميزانيات
-  button_add_budget: أضِف الميزانية
-  button_add_budget_item: أضِف التكاليف المخطط لها
-  button_add_cost_type: أضِف نوع التكلفة
-  button_cancel_edit_budget: قُم بإلغاء تعديل الميزانية
-  button_cancel_edit_costs: قُم بإلغاء تعديل التكاليف
+  button_add_budget: "إضافة ميزانية"
+  button_add_budget_item: "إضافة التكاليف المخطط لها"
+  button_add_cost_type: "إضافة نوع تكلفة"
+  button_cancel_edit_budget: "إلغاء تعديل الميزانية"
+  button_cancel_edit_costs: "إلغاء تعديل التكاليف"
   caption_labor: العمل
   caption_labor_costs: تكاليف العمالة الفعلية
   caption_material_costs: تكاليف الوحدة الفعلية
   events:
     budget: تم تعديل الميزانية
   help_click_to_edit: اضغط هنا للتعديل.
-  help_currency_format: Format of displayed currency values. %n is replaced with the currency value, %u is replaced with the currency unit.
-  help_override_rate: أدخل قيمة هنا لتجاهل المعدل الافتراضي.
-  label_budget_available: Budget available
-  label_budget_details: Budget details
+  help_currency_format: "تنسيق قيم العملة المعروضة. يُستبدل %n بقيمة العملة، ويُستبدل %u بوحدة العملة."
+  help_override_rate: "أدخل قيمة هنا لتجاوز السعر الافتراضي."
+  label_budget_available: "الميزانية المتاحة"
+  label_budget_details: "تفاصيل الميزانية"
   label_budget_id: 'الميزانية #%{id}'
-  label_budget_new: الميزانية الجديدة
-  label_budget_planned: Budget planned
+  label_budget_new: "ميزانية جديدة"
+  label_budget_planned: "الميزانية المخططة"
   label_budget_plural: الميزانيات
-  label_budget_spent: Budget spent
-  label_budget_spent_ratio: Budget spent ratio
-  label_budget_totals: Totals
+  label_budget_spent: "الميزانية المصروفة"
+  label_budget_spent_ratio: "نسبة الميزانية المصروفة"
+  label_budget_totals: "الإجماليات"
   label_deliverable: الميزانية
   label_example_placeholder: مثال، %{decimal}
   label_view_all_budgets: عرض جميع الميزانيات
   label_yes: نعم
-  notice_budget_conflict: مجموعات العمل يجب أن تكون لنفس المشروع.
-  notice_no_budgets_available: لا يوجد ميزانيات متاحة.
-  permission_edit_budgets: تحرير الميزانية
+  notice_budget_conflict: "يجب أن تنتمي حزم العمل إلى المشروع نفسه."
+  notice_no_budgets_available: "لا توجد ميزانيات متاحة."
+  permission_edit_budgets: تعديل الميزانية
   permission_view_budgets: عرض الميزانيات
   plugin_budgets_engine:
     name: الميزانيات
   project_module_budgets: الميزانيات
-  text_budget_delete: حذف الميزانية من جميع مجموعات العمل
-  text_budget_destroy_assigned_wp: هناك %{count} مجموعة عمل تم تعيينها لهذه الميزانية. ماذا تريد أن تفعل؟
-  text_budget_reassign_to: 'إعادة تعيينهم إلى هذه الميزانية:'
+  text_budget_delete: "حذف الميزانية من جميع حزم العمل"
+  text_budget_destroy_assigned_wp: "هناك %{count} حزمة عمل معيّنة لهذه الميزانية. ماذا تريد أن تفعل؟"
+  text_budget_reassign_to: 'إعادة تعيينها إلى هذه الميزانية:'

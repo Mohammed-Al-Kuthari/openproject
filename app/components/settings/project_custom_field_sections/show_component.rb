@@ -63,7 +63,7 @@ module Settings
           sortable_lists__list_type_value: "custom_field",
           sortable_lists__list_accepted_type_value: "custom_field",
           sortable_lists__list_id_value: @project_custom_field_section.id,
-          sortable_lists__list_name_value: @project_custom_field_section.name,
+          sortable_lists__list_name_value: @project_custom_field_section.localized_name,
           # Belongs to the section's own sortable-lists--item controller on the
           # enclosing StackItem: the box is its drag preview, so the native
           # snapshot of the wrapper never squares off the box's rounded corners.

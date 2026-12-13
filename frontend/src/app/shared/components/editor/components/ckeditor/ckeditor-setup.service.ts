@@ -159,7 +159,9 @@ export class CKEditorSetupService {
 
   private createConfig(context:ICKEditorContext, initialData:string):OpenProjectEditorConfig {
     const uiLocale = this.loadedLocale;
-    const contentLanguage = context.options?.rtl ? 'ar' : 'en';
+    // Content direction follows the UI direction unless the editor sets it explicitly.
+    const rtl = context.options?.rtl ?? document.documentElement.dir === 'rtl';
+    const contentLanguage = rtl ? 'ar' : 'en';
     const macros = this.resolveMacros(context.macros);
     const resolvedContext:ICKEditorContext = { ...context, macros };
 
