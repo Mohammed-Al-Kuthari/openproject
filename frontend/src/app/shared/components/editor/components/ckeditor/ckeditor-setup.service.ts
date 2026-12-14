@@ -36,6 +36,7 @@ import {
 } from 'core-app/shared/components/editor/components/ckeditor/ckeditor.types';
 import type { ToolbarConfigItem } from '@ckeditor/ckeditor5-core';
 import { ConfigurationService } from 'core-app/core/config/configuration.service';
+import { loadEditorLocale } from './ckeditor-locale';
 
 export type ICKEditorType = 'full'|'constrained';
 
@@ -210,8 +211,9 @@ export class CKEditorSetupService {
 
   private async loadLocale():Promise<void> {
     try {
-      await import(`../../../../../../vendor/ckeditor/translations/${I18n.locale}.js`);
-      this.loadedLocale = I18n.locale;
+      const locale = I18n.locale;
+      await loadEditorLocale(locale);
+      this.loadedLocale = locale;
     } catch (e:unknown) {
       console.warn(`Failed to load translation for CKEditor: ${e as string}`);
     }

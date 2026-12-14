@@ -92,7 +92,7 @@ ar:
             spent_on:
               format: "%{message}"
               in_past_month: "لا يمكنك تخطيط وقت في شهر ماضٍ. يمكن إضافة أو تغيير أو حذف قيود الوقت اعتبارًا من %{date} فصاعدًا."
-              not_a_working_day: "اليوم المحدد يوم غير عمل لهذا المستخدم."
+              not_a_working_day: "يصادف اليوم المحدد عطلةً لهذا المستخدم."
             start_time:
               format: "%{message}"
               invalid_time: "وقت غير صالح. يجب أن يكون الوقت بين 00:00 و 23:59."
@@ -267,7 +267,7 @@ ar:
   label_generic_user: المستخدم العام
   label_greater_or_equal: "أكبر من أو يساوي"
   label_group_by: "تجميع حسب"
-  label_group_by_add: أضِف حقل التجميع
+  label_group_by_add: "إضافة حقل للتجميع"
   label_include_deleted: "تضمين المحذوف"
   label_kind: النوع
   label_less_or_equal: "أصغر من أو يساوي"
@@ -343,8 +343,8 @@ ar:
   setting_time_entries_past_month_grace_days_caption: "عرّف عدد الأيام المتاحة للمستخدم عند بدء شهر جديد لتسجيل قيود وقت للشهر الماضي. القيمة 5 تتيح للمستخدمين تسجيل وقت للشهر السابق حتى الخامس من الشهر الحالي. القيمة 0 تعني عدم وجود فترة سماح إطلاقًا."
   setting_time_entries_prohibit_logging_for_past_months: "عدم السماح بالتسجيل للأشهر الماضية"
   setting_time_entries_prohibit_logging_for_past_months_caption: "يحصر إضافة وتغيير وحذف قيود الوقت في الشهر الحالي. لا يمكن بعد ذلك تعديل الوقت المسجل في الأشهر الماضية."
-  setting_time_entries_prohibit_logging_on_non_working_days: "عدم السماح بتسجيل الوقت في أيام غير العمل"
-  setting_time_entries_prohibit_logging_on_non_working_days_caption: "لن يتمكن المستخدمون من تسجيل الوقت في أيام معرّفة كغير عمل سواء من المدير أو من المستخدمين أنفسهم في إعدادات حساباتهم."
+  setting_time_entries_prohibit_logging_on_non_working_days: "منع تسجيل الوقت في أيام العطلة"
+  setting_time_entries_prohibit_logging_on_non_working_days_caption: "لن يتمكن المستخدمون من تسجيل الوقت في أيام العطلة التي يحدّدها المسؤول أو التي يحدّدونها بأنفسهم في إعدادات حساباتهم."
   text_assign_time_and_cost_entries_to_project: إسناد الساعات والتكاليف المسجّلة للمشروع
   text_destroy_cost_entries_question: "سُجّل %{cost_entries} في حزم العمل التي أنت بصدد حذفها. ماذا تريد أن تفعل؟"
   text_destroy_time_and_cost_entries: حذف الساعات والتكاليف المُبلَّغ عنها

@@ -20,7 +20,7 @@ ar:
         limit_self_registration: "تقييد التسجيل الذاتي"
         metadata_url: "رابط البيانات الوصفية لمزوّد الهوية"
         name_identifier_format: تنسيق معرّف الاسم
-        private_key: المفتاح الخصوصي المقابل لطلبات OpenProject SAML
+        private_key: "المفتاح الخاص المقابل لطلبات SAML الصادرة من OpenProject"
         scope: النطاق
         secret: السر
         signature_method: خوارزمية التوقيع

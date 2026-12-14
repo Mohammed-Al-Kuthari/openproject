@@ -10,8 +10,8 @@ ar:
   permission_manage_team_planner: إدارة مخطط الفريق
   permission_view_team_planner: عرض مخطط الفريق
   plugin_openproject_team_planner:
-    description: "يوفر طرق عرض مخطط الفريق."
-    name: "OpenProject Team Planner"
+    description: "تتيح عرض خطط الفريق بطرق مختلفة."
+    name: "مخطط الفريق في OpenProject"
   project_module_team_planner_view: "مخططات الفريق"
   team_planner:
     label_assignees: المكلفون

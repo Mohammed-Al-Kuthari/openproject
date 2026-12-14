@@ -96,6 +96,12 @@ export function initializeLocale(
     },
   );
 
+  const arabicPlurals = new Intl.PluralRules('ar');
+  i18n.pluralization.register('ar', (_i18n:I18n, count:number) => {
+    const form = arabicPlurals.select(count);
+    return form === 'other' ? ['other'] : [form, 'other'];
+  });
+
   const localeImports = [...new Set([userLocale, instanceLocale])]
     .map(
       (locale) => loadLocale(locale)

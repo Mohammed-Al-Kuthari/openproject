@@ -49,6 +49,34 @@ describe('initializeLocale', () => {
     document.head.appendChild(meta);
   }
 
+  it('selects all six Arabic plural forms and falls back to other for incomplete translations', async () => {
+    setInitializer('ar');
+    await initializeLocale(loadLocale);
+    window.I18n.store({
+      ar: {
+        days: {
+          zero: 'zero', one: 'one', two: 'two', few: 'few', many: 'many', other: 'other',
+        },
+        partial: { other: 'fallback' },
+      },
+    });
+
+    const forms = [0, 1, 2, 3, 10, 11, 99, 100, 102, 103, 111, 1.5]
+      .map((count) => window.I18n.t('days', { count }));
+    expect(forms).toEqual([
+      'zero', 'one', 'two', 'few', 'few', 'many', 'many', 'other', 'other', 'few', 'many', 'other',
+    ]);
+    expect(window.I18n.t('partial', { count: 2 })).toBe('fallback');
+  });
+
+  it('keeps the default plural rules for English', async () => {
+    setInitializer('en');
+    await initializeLocale(loadLocale);
+    window.I18n.store({ en: { days: { two: 'two', other: 'other' } } });
+
+    expect(window.I18n.t('days', { count: 2 })).toBe('other');
+  });
+
   it('uses the German week numbering rules', async () => {
     setInitializer('de');
 

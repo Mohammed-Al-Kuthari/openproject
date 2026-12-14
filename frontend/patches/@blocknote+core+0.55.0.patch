@@ -1,0 +1,212 @@
+diff --git a/node_modules/@blocknote/core/dist/locales.js b/node_modules/@blocknote/core/dist/locales.js
+index f21942e..98f4ce5 100644
+--- a/node_modules/@blocknote/core/dist/locales.js
++++ b/node_modules/@blocknote/core/dist/locales.js
+@@ -5,5 +5,5 @@ var t = {
+ 		heading: {
+ 			title: "عنوان 1",
+-			subtext: "يستخدم لعناوين المستوى الأعلى",
++			subtext: "عنوان رئيسي للمستند",
+ 			aliases: [
+ 				"ع",
+@@ -15,5 +15,5 @@ var t = {
+ 		heading_2: {
+ 			title: "عنوان 2",
+-			subtext: "يستخدم للأقسام الرئيسية",
++			subtext: "عنوان لقسم رئيسي",
+ 			aliases: [
+ 				"ع2",
+@@ -25,5 +25,5 @@ var t = {
+ 		heading_3: {
+ 			title: "عنوان 3",
+-			subtext: "يستخدم للأقسام الفرعية والعناوين المجموعة",
++			subtext: "عنوان لقسم فرعي أو مجموعة من العناوين",
+ 			aliases: [
+ 				"ع3",
+@@ -133,5 +133,5 @@ var t = {
+ 		check_list: {
+ 			title: "قائمة تحقق",
+-			subtext: "تستخدم لعرض قائمة بمربعات التحقق",
++			subtext: "قائمة بعناصر يمكن وضع علامة عليها",
+ 			aliases: [
+ 				"قوائم غير مرتبة",
+@@ -158,17 +158,17 @@ var t = {
+ 		paragraph: {
+ 			title: "فقرة",
+-			subtext: "تستخدم لنص الوثيقة الأساسي",
++			subtext: "نص الفقرة الأساسي في المستند",
+ 			aliases: ["ف", "فقرة"],
+ 			group: "الكتل الأساسية"
+ 		},
+ 		code_block: {
+-			title: "كود",
+-			subtext: "يستخدم لعرض الكود مع تحديد الصيغة",
++			title: "شفرة برمجية",
++			subtext: "عرض الشفرة البرمجية مع تمييز بناء الجملة",
+ 			aliases: ["كود", "مسبق"],
+ 			group: "الكتل الأساسية"
+ 		},
+ 		page_break: {
+-			title: "فاصل الصفحة",
+-			subtext: "فاصل الصفحة",
++			title: "فاصل صفحات",
++			subtext: "فاصل صفحات",
+ 			aliases: [
+ 				"page",
+@@ -182,5 +182,5 @@ var t = {
+ 		table: {
+ 			title: "جدول",
+-			subtext: "يستخدم للجداول",
++			subtext: "إدراج جدول",
+ 			aliases: ["جدول"],
+ 			group: "متقدم"
+@@ -216,5 +216,5 @@ var t = {
+ 		audio: {
+ 			title: "صوت",
+-			subtext: "إدراج صوت",
++			subtext: "إدراج مقطع صوتي",
+ 			aliases: [
+ 				"صوت",
+@@ -250,5 +250,5 @@ var t = {
+ 				"وجه"
+ 			],
+-			group: "آخرون"
++			group: "أخرى"
+ 		},
+ 		divider: {
+@@ -271,7 +271,7 @@ var t = {
+ 		numberedListItem: "قائمة",
+ 		checkListItem: "قائمة",
+-		new_comment: "اكتب تعليقًا...",
+-		edit_comment: "تحرير التعليق...",
+-		comment_reply: "أضف تعليقًا..."
++		new_comment: "اكتب تعليقًا…",
++		edit_comment: "عدّل التعليق…",
++		comment_reply: "أضف تعليقًا…"
+ 	},
+ 	file_blocks: { add_button_text: {
+@@ -281,18 +281,18 @@ var t = {
+ 		file: "إضافة ملف"
+ 	} },
+-	toggle_blocks: { add_block_button: "تبديل فارغ. انقر لإضافة كتلة." },
++	toggle_blocks: { add_block_button: "القسم القابل للطي فارغ. انقر لإضافة كتلة." },
+ 	code_block: {
+-		add_source_button_text: "إضافة كود المصدر",
++		add_source_button_text: "إضافة شفرة المصدر",
+ 		ok_button_text: "موافق"
+ 	},
+ 	side_menu: {
+-		add_block_label: "إضافة محتوي",
+-		drag_handle_label: "فتح قائمة المحتويات"
++		add_block_label: "إضافة كتلة",
++		drag_handle_label: "فتح قائمة الكتلة"
+ 	},
+ 	drag_handle: {
+ 		delete_menuitem: "حذف",
+ 		colors_menuitem: "ألوان",
+-		header_row_menuitem: "عنوان الصف",
+-		header_column_menuitem: "عنوان العمود"
++		header_row_menuitem: "صف ترويسة",
++		header_column_menuitem: "عمود ترويسة"
+ 	},
+ 	table_handle: {
+@@ -304,8 +304,8 @@ var t = {
+ 		add_below_menuitem: "إضافة صف أسفل",
+ 		split_cell_menuitem: "تقسيم الخلية",
+-		merge_cells_menuitem: "جمع الخلايا",
++		merge_cells_menuitem: "دمج الخلايا",
+ 		background_color_menuitem: "لون الخلفية"
+ 	},
+-	suggestion_menu: { no_items_title: "لم يتم العثور على عناصر" },
++	suggestion_menu: { no_items_title: "لا توجد عناصر" },
+ 	color_picker: {
+ 		text_title: "نص",
+@@ -342,5 +342,5 @@ var t = {
+ 		},
+ 		code: {
+-			tooltip: "كود",
++			tooltip: "شفرة برمجية",
+ 			secondary_tooltip: ""
+ 		},
+@@ -388,28 +388,28 @@ var t = {
+ 		file_preview_toggle: { tooltip: "تبديل المعاينة" },
+ 		nest: {
+-			tooltip: "محتويات متداخلة",
++			tooltip: "زيادة المسافة البادئة للكتلة",
+ 			secondary_tooltip: "Tab"
+ 		},
+ 		unnest: {
+-			tooltip: "إلغاء التداخل",
++			tooltip: "تقليل المسافة البادئة للكتلة",
+ 			secondary_tooltip: "Shift+Tab"
+ 		},
+ 		align_left: { tooltip: "محاذاة النص إلى اليسار" },
+-		align_center: { tooltip: "محاذاة النص في المنتصف" },
++		align_center: { tooltip: "توسيط النص" },
+ 		align_right: { tooltip: "محاذاة النص إلى اليمين" },
+ 		align_justify: { tooltip: "ضبط النص" },
+-		table_cell_merge: { tooltip: "جمع الخلايا" },
+-		comment: { tooltip: "إضافة ملاحظة" }
++		table_cell_merge: { tooltip: "دمج الخلايا" },
++		comment: { tooltip: "إضافة تعليق" }
+ 	},
+ 	file_panel: {
+ 		upload: {
+-			title: "تحميل",
++			title: "رفع",
+ 			file_placeholder: {
+-				image: "تحميل صورة",
+-				video: "تحميل فيديو",
+-				audio: "تحميل صوت",
+-				file: "تحميل ملف"
++				image: "رفع صورة",
++				video: "رفع فيديو",
++				audio: "رفع مقطع صوتي",
++				file: "رفع ملف"
+ 			},
+-			upload_error: "خطأ: فشل التحميل"
++			upload_error: "تعذّر رفع الملف"
+ 		},
+ 		embed: {
+@@ -430,5 +430,5 @@ var t = {
+ 			tooltip: "تحرير"
+ 		},
+-		open: { tooltip: "فتح في تبويب جديد" },
++		open: { tooltip: "فتح في علامة تبويب جديدة" },
+ 		form: {
+ 			title_placeholder: "تحرير العنوان",
+@@ -437,11 +437,11 @@ var t = {
+ 	},
+ 	comments: {
+-		edited: "تم التحرير",
++		edited: "عُدِّل",
+ 		save_button_text: "حفظ",
+ 		cancel_button_text: "إلغاء",
+-		deleted_reference_text: "تم حذف المحتوى الأصلي",
+-		discard_pending_comment: "هل أنت متأكد أنك تريد تجاهل هذا التعليق؟",
++		deleted_reference_text: "حُذف المحتوى الأصلي",
++		discard_pending_comment: "هل تريد تجاهل هذا التعليق؟",
+ 		actions: {
+-			add_reaction: "أضف تفاعلًا",
++			add_reaction: "إضافة تفاعل",
+ 			resolve: "حل",
+ 			reopen: "إعادة فتح",
+@@ -450,8 +450,8 @@ var t = {
+ 			more_actions: "المزيد من الإجراءات"
+ 		},
+-		reactions: { reacted_by: "تفاعل بواسطة" },
++		reactions: { reacted_by: "تفاعل معه" },
+ 		sidebar: {
+-			marked_as_resolved: "تم وضع علامة كتم الحل",
+-			more_replies: (e) => `${e} ردود أخرى`
++			marked_as_resolved: "وُضعت علامة «تم الحل»",
++			more_replies: (e) => `ردود إضافية (${e})`
+ 		}
+ 	},
+@@ -466,5 +466,5 @@ var t = {
+ 		open_file: "فتح الملف",
+ 		open_video_file: "فتح الفيديو",
+-		open_audio_file: "فتح الصوت"
++		open_audio_file: "فتح الملف الصوتي"
+ 	},
+ 	generic: {

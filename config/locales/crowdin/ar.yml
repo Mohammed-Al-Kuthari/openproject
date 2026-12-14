@@ -25,52 +25,46 @@ ar:
     macro:
       aria_label_with_name: "%{name}: %{description}"
       resource_links:
-        attachment: "رابط ديناميكي إلى مرفق مُدرج باستخدام ماكرو."
-        commit: "رابط ديناميكي إلى إيداع مُدرج باستخدام ماكرو."
-        document: "رابط ديناميكي إلى مستند مُدرج باستخدام ماكرو."
-        export: "رابط ديناميكي إلى تصدير ملف مصدري مُدرج باستخدام ماكرو."
-        group: "رابط ديناميكي إلى مجموعة مُدرج باستخدام ماكرو."
-        meeting: "رابط ديناميكي إلى اجتماع مُدرج باستخدام ماكرو."
-        message: "رابط ديناميكي إلى رسالة مُدرج باستخدام ماكرو."
-        project: "رابط ديناميكي إلى مشروع مُدرج باستخدام ماكرو."
-        revision: "رابط ديناميكي إلى مراجعة مُدرج باستخدام ماكرو."
-        source: "رابط ديناميكي إلى ملف مصدري مُدرج باستخدام ماكرو."
-        user: "رابط ديناميكي إلى مستخدم مُدرج باستخدام ماكرو."
-        version: "رابط ديناميكي إلى إصدار مُدرج باستخدام ماكرو."
-        view: "رابط ديناميكي إلى عرض مُدرج باستخدام ماكرو."
-        work_package: "رابط ديناميكي إلى حزمة عمل مُدرج باستخدام ماكرو."
+        attachment: "رابط ديناميكي إلى مرفق أُدرج باستخدام ماكرو."
+        commit: "رابط ديناميكي إلى إيداع أُدرج باستخدام ماكرو."
+        document: "رابط ديناميكي إلى مستند أُدرج باستخدام ماكرو."
+        export: "رابط ديناميكي إلى نسخة مُصدّرة من ملف مصدري أُدرج باستخدام ماكرو."
+        group: "رابط ديناميكي إلى مجموعة أُدرج باستخدام ماكرو."
+        meeting: "رابط ديناميكي إلى اجتماع أُدرج باستخدام ماكرو."
+        message: "رابط ديناميكي إلى رسالة أُدرج باستخدام ماكرو."
+        project: "رابط ديناميكي إلى مشروع أُدرج باستخدام ماكرو."
+        revision: "رابط ديناميكي إلى مراجعة أُدرج باستخدام ماكرو."
+        source: "رابط ديناميكي إلى ملف مصدري أُدرج باستخدام ماكرو."
+        user: "رابط ديناميكي إلى مستخدم أُدرج باستخدام ماكرو."
+        version: "رابط ديناميكي إلى إصدار أُدرج باستخدام ماكرو."
+        view: "رابط ديناميكي إلى عرض أُدرج باستخدام ماكرو."
+        work_package: "رابط ديناميكي إلى حزمة عمل أُدرج باستخدام ماكرو."
   account:
-    already_have_an_account: "لديك حساب مسبقًا؟"
+    already_have_an_account: "هل لديك حساب بالفعل؟"
     auth_source_login_html: "يرجى تسجيل الدخول باسم <em>%{login}</em> لتفعيل حسابك."
     continue_with_provider: "المتابعة عبر %{name}"
     delete: حذف الحساب
     delete_confirmation: هل أنت متأكد من رغبتك في حذف الحساب؟
     deletion_info:
       data_consequences:
-        other: "ستُحذف جميع البيانات الخاصة بالمستخدم. ولن يُحذف نشاط المستخدم في العروض المشارَكة مثل حزم العمل والاجتماعات، بل سيُنسب إلى 'مستخدم محذوف' عام لا يمكن ربطه بالحساب الأصلي."
-        self: "ستُحذف جميع البيانات الخاصة بالمستخدم. ولن يُحذف نشاطك في العروض المشارَكة مثل حزم العمل والاجتماعات، بل سيُنسب إلى 'مستخدم محذوف' عام لا يمكن ربطه بحسابك الأصلي."
+        other: "ستُحذف جميع البيانات الخاصة بهذا المستخدم. وسيبقى نشاطه في العروض المشتركة، مثل حزم العمل والاجتماعات، منسوبًا إلى «مستخدم محذوف» من دون أي رابط بحسابه الأصلي."
+        self: "ستُحذف جميع بياناتك الخاصة. وسيبقى نشاطك في العروض المشتركة، مثل حزم العمل والاجتماعات، منسوبًا إلى «مستخدم محذوف» من دون أي رابط بحسابك الأصلي."
       heading: "حذف حساب %{name}؟"
       login_consequences:
         other: "سيُزال هذا الحساب فورًا من النظام ولن يتمكن المستخدم من تسجيل الدخول ببياناته بعد الآن."
         self: "سيُزال حسابك فورًا من النظام ولن تتمكن من تسجيل الدخول ببياناتك بعد الآن."
       title: "حذف حساب %{name}"
-    deletion_pending: "جُدول الحساب للحذف. لاحظ أن هذه العملية تتم في الخلفية. وقد يستغرق حذف المستخدم بالكامل بضع لحظات."
-    error_inactive_activation_by_mail: 'حسابك لم يُفعّل حتى الآن. لتفعيل حسابك، اضغط على الرابط الذي تم إرساله بالبريد الإلكتروني إليك.
-
-      '
-    error_inactive_manual_activation: 'حسابك لم يُفعل حتى الآن، من فضلك انتظر المدير ليفعّله لك.
-
-      '
-    error_self_registration_disabled: 'تسجيل المستخدم معطّل على هذا النظام، من فضلك اطلب من المدير أن ينشئ حسابًا لك.
-
-      '
-    error_self_registration_limited_provider: "تسجيل المستخدمين مقيّد لمزوّد تسجيل الدخول الموحّد '%{name}'. يرجى أن تطلب من مدير تفعيل الحساب لك أو تغيير حد التسجيل الذاتي لهذا المزوّد.\n"
+    deletion_pending: "جرت جدولة حذف الحساب. قد يستغرق حذفه بالكامل بضع لحظات لأن العملية تُنفَّذ في الخلفية."
+    error_inactive_activation_by_mail: "لم يُفعَّل حسابك بعد. لتفعيله، اضغط على الرابط الذي أرسلناه إلى بريدك الإلكتروني.\n"
+    error_inactive_manual_activation: "لم يُفعَّل حسابك بعد. يُرجى الانتظار حتى يفعّله أحد مسؤولي النظام.\n"
+    error_self_registration_disabled: "التسجيل الذاتي غير متاح في هذا النظام. اطلب من أحد مسؤولي النظام إنشاء حساب لك.\n"
+    error_self_registration_limited_provider: "التسجيل عبر مزوّد تسجيل الدخول الموحّد «%{name}» مقيّد. اطلب من أحد مسؤولي النظام تفعيل حسابك أو تعديل حدّ التسجيل الذاتي لهذا المزوّد.\n"
     login_title: "تسجيل الدخول إلى %{app_title}"
     login_with_external_account: "تسجيل الدخول بحساب خارجي"
     no_account_yet: "ليس لديك حساب بعد؟"
-    omniauth_direct_login_continue: "المتابعة إلى تسجيل الدخول"
-    omniauth_direct_login_redirecting: "يجري تحويلك إلى مزوّد الهوية…"
-    omniauth_login: يرجى تسجيل الدخول لتفعيل حسابك.
+    omniauth_direct_login_continue: "متابعة تسجيل الدخول"
+    omniauth_direct_login_redirecting: "جارٍ توجيهك إلى مزوّد الهوية…"
+    omniauth_login: "سجّل الدخول لتفعيل حسابك."
     signup_title: "إنشاء حساب في %{app_title}"
     signup_with_external_account: "التسجيل بحساب خارجي"
     username_or_email: "اسم المستخدم أو البريد الإلكتروني"
@@ -552,11 +546,11 @@ ar:
         end_deletion: نهاية الحذف
         end_insertion: نهاية الإدراج
         identifier: "المعرّف"
-        ignore_non_working_days: "تجاهل أيام غير العمل"
+        ignore_non_working_days: "تجاهل أيام العطلة"
         include_non_working_days:
           false: أيام العمل فقط
           title: "أيام العمل"
-          true: تضمين أيام غير العمل
+          true: "احتساب أيام العطلة"
         journal_internal: "سجل داخلي"
         labels: "التسميات"
         notify: "إشعار"
@@ -600,10 +594,10 @@ ar:
       messages:
         accepted: يجب قبوله.
         after: يجب أن يكون بعد %{date}.
-        after_or_equal_to: يجب أن يكون بعد أو يساويه %{date}.
+        after_or_equal_to: "يجب أن يوافق تاريخ %{date} أو يأتي بعده."
         after_today: "يجب أن يكون في المستقبل."
         before: يجب أن يكون قبل %{date}.
-        before_or_equal_to: يجب أن يكون قبل أو يساوي %{date}.
+        before_or_equal_to: "يجب أن يوافق تاريخ %{date} أو يسبقه."
         blank: لا يمكن أن يكون فارغًا.
         blank_nested: "يجب تعيين الخاصية '%{property}' فيه."
         blocked_domain: "غير مسموح. يرجى استخدام بريد إلكتروني من نطاق مختلف."
@@ -663,7 +657,7 @@ ar:
         not_json_object: "ليس كائن JSON."
         not_same_project: لا ينتمي إلى نفس المشروع.
         odd: يجب أن يكون فرديًا.
-        overlapping_range: "يتداخل مع نطاق قائم لأيام غير العمل."
+        overlapping_range: "يتداخل مع فترة عطلة مسجّلة مسبقًا."
         regex_invalid: "تعذر التحقق منه بالتعبير النمطي المرتبط."
         regex_list_invalid: "تعذر تحليل الأسطر %{invalid_lines} كتعبير نمطي."
         regex_match_failed: "لا يطابق التعبير النمطي %{expression}."
@@ -673,7 +667,7 @@ ar:
         smaller_than_or_equal_to_max_value: "يجب أن يكون أصغر من أو مساويًا للقيمة القصوى."
         ssrf_filtered: "ينتهك سياسة SSRF لنسخة OpenProject هذه."
         status_transition_invalid: "غير صالح لعدم وجود انتقال صالح من الحالة القديمة إلى الجديدة لأدوار المستخدم الحالي."
-        system_wide_non_working_day_exists: "يتعارض مع يوم غير عمل قائم على مستوى النظام لهذا التاريخ."
+        system_wide_non_working_day_exists: "يتعارض مع عطلة محدّدة مسبقًا في هذا التاريخ على مستوى النظام."
         taken: مُستخدم مسبقًا.
         too_long: طويل جدًا (الحد الأقصى %{count} حرف).
         too_short: قصير جدًا (الحد الأدنى %{count} أحرف).
@@ -839,7 +833,7 @@ ar:
           attributes:
             date:
               format: "%{message}"
-              taken: "يوجد أصلًا يوم غير عمل في %{value}."
+              taken: "سُجّل يوم %{value} عطلةً من قبل."
         notifications:
           at_least_one_channel: "يجب تحديد قناة واحدة على الأقل لإرسال الإشعارات."
           attributes:
@@ -885,7 +879,7 @@ ar:
             start_date:
               must_be_before_finish_date: "يجب أن يكون قبل تاريخ الانتهاء."
               non_continuous_dates: "لا يمكن أن يسبق تاريخ انتهاء المرحلة السابقة."
-          cannot_be_a_non_working_day: "لا يمكن أن يكون يوم غير عمل."
+          cannot_be_a_non_working_day: "لا يمكن أن يصادف يوم عطلة."
         project_custom_field_project_mapping:
           attributes:
             project_ids:
@@ -1020,12 +1014,12 @@ ar:
               numeric: رقمية (مثل '1')
               requirements_not_met: "يجب أن تتضمن أحرفًا من الأنواع التالية: %{rules}"
               reused:
-                zero: "استُخدمت من قبل. يرجى اختيار واحدة تختلف عن آخر %{count} كلمات مرور لك."
-                one: "استُخدمت من قبل. يرجى اختيار واحدة تختلف عن كلمة مرورك الأخيرة."
-                two: "استُخدمت من قبل. يرجى اختيار واحدة تختلف عن آخر كلمتي مرور لك."
-                few: "استُخدمت من قبل. يرجى اختيار واحدة تختلف عن آخر %{count} كلمات مرور لك."
-                many: "استُخدمت من قبل. يرجى اختيار واحدة تختلف عن آخر %{count} كلمات مرور لك."
-                other: "استُخدمت من قبل. يرجى اختيار واحدة تختلف عن آخر %{count}."
+                zero: "استُخدمت من قبل. اختر كلمة مرور جديدة."
+                one: "استُخدمت من قبل. اختر كلمة مرور تختلف عن الأخيرة."
+                two: "استُخدمت من قبل. اختر كلمة مرور تختلف عن آخر كلمتَي مرور استخدمتهما."
+                few: "استُخدمت من قبل. اختر كلمة مرور تختلف عن آخر %{count} كلمات مرور استخدمتها."
+                many: "استُخدمت من قبل. اختر كلمة مرور تختلف عن آخر %{count} كلمة مرور استخدمتها."
+                other: "استُخدمت من قبل. اختر كلمة مرور تختلف عن آخر %{count} كلمة مرور استخدمتها."
               special: خاصة (مثل '%')
               uppercase: أحرف كبيرة (مثل 'A')
             password_confirmation:
@@ -1113,7 +1107,7 @@ ar:
               must_be_set_when_work_is_set: "مطلوب عند تعيين العمل."
               not_a_number: "ليست مدة صالحة."
             schedule_manually:
-              cannot_be_automatically_scheduled: "لا يمكن تعيينه على «معطّل» (الجدولة التلقائية) لعدم وجود سابقات أو فرعيات لها."
+              cannot_be_automatically_scheduled: "لا يمكن إيقاف الجدولة اليدوية لأن حزمة العمل هذه ليس لها حزم سابقة أو فرعية تُحدَّد مواعيدها على أساسها."
             sequence_number:
               must_not_be_changed: "يجب ألا يُغيَّر يدويًا. ويُخصَّص تلقائيًا مع المعرّف. إن كان هذا التغيير مقصودًا، فاحفظ بـ `save(context: :%{context})`."
             start_date:
@@ -1128,21 +1122,21 @@ ar:
             target_versions:
               error_readonly: "لا يمكن تعيينه لأنك لا تملك صلاحية إسناد الإصدارات في هذا المشروع."
             type:
-              cannot_be_milestone_due_to_children: "لا يمكن أن يكون معلمًا لأن لحزمة العمل هذه فرعيات."
+              cannot_be_milestone_due_to_children: "لا يمكن تحويل حزمة العمل هذه إلى مَعلَم لأن لها حزم عمل فرعية."
           categories_only_allow_single_value: "لا يمكن أن تحوي الفئات إلا قيمة واحدة."
           category_and_categories_mutually_exclusive: "لا يمكن تعيين قيمتين مختلفتين للفئة والفئات في الوقت نفسه."
           is_not_a_valid_target_for_time_entries: "حزمة العمل #%{id} ليست هدفًا صالحًا لإعادة تعيين إدخالات الوقت."
-          readonly_status: "حزمة العمل في حالة مقروءة فقط لذا لا يمكن تغيير خصائصها."
+          readonly_status: "حزمة العمل في حالة تتيح القراءة فقط، لذا لا يمكن تعديل سماتها."
           target_versions_only_allow_single_value: "لا يمكن أن تحوي الإصدارات المستهدفة إلا قيمة واحدة."
       template:
         body: 'يرجى التحقق من الحقول التالية:'
         header:
-          zero: "منع %{count} خطأ حفظ %{model}"
-          one: "منع خطأ واحد حفظ %{model}"
-          two: "منع خطآن حفظ %{model}"
-          few: "منعت %{count} أخطاء حفظ %{model}"
-          many: "منع %{count} خطأ حفظ %{model}"
-          other: "منعت %{count} أخطاء حفظ %{model}"
+          zero: "تعذّر حفظ %{model}"
+          one: "تعذّر حفظ %{model} بسبب خطأ واحد"
+          two: "تعذّر حفظ %{model} بسبب خطأين"
+          few: "تعذّر حفظ %{model} بسبب %{count} أخطاء"
+          many: "تعذّر حفظ %{model} بسبب %{count} خطأً"
+          other: "تعذّر حفظ %{model} بسبب %{count} خطأ"
     models:
       action:
         zero: "إجراءات"
@@ -1194,33 +1188,33 @@ ar:
         many: "ملف"
         other: "ملفات"
       attribute_help_text:
-        zero: "نص مساعدة سمة"
-        one: "نص مساعدة سمة"
-        two: "نصّا مساعدة خاصية"
-        few: "نصوص مساعدة خصائص"
-        many: "نص مساعدة سمة"
-        other: "نصوص مساعدة السمات"
+        zero: "نصوص مساعدة للسمات"
+        one: "نص مساعدة للسمة"
+        two: "نصّا مساعدة للسمة"
+        few: "نصوص مساعدة للسمات"
+        many: "نصوص مساعدة للسمات"
+        other: "نصوص مساعدة للسمات"
       attribute_help_text/project:
-        zero: "نص مساعدة سمة مشروع"
-        one: "نص مساعدة سمة مشروع"
-        two: "نصّا مساعدة سمة مشروع"
-        few: "نصوص مساعدة خصائص مشاريع"
-        many: "نص مساعدة سمة مشروع"
-        other: "نصوص مساعدة سمات المشاريع"
+        zero: "نصوص مساعدة لسمات المشاريع"
+        one: "نص مساعدة لسمة المشروع"
+        two: "نصّا مساعدة لسمة المشروع"
+        few: "نصوص مساعدة لسمات المشاريع"
+        many: "نصوص مساعدة لسمات المشاريع"
+        other: "نصوص مساعدة لسمات المشاريع"
       attribute_help_text/user:
-        zero: "نص مساعدة سمة مستخدم"
-        one: "نص مساعدة سمة مستخدم"
-        two: "نصّا مساعدة سمة مستخدم"
-        few: "نصوص مساعدة سمات مستخدمين"
-        many: "نص مساعدة سمة مستخدم"
-        other: "نصوص مساعدة سمات المستخدمين"
+        zero: "نصوص مساعدة لسمات المستخدمين"
+        one: "نص مساعدة لسمة المستخدم"
+        two: "نصّا مساعدة لسمة المستخدم"
+        few: "نصوص مساعدة لسمات المستخدمين"
+        many: "نصوص مساعدة لسمات المستخدمين"
+        other: "نصوص مساعدة لسمات المستخدمين"
       attribute_help_text/work_package:
-        zero: "نص مساعدة سمة حزمة عمل"
-        one: "نص مساعدة سمة حزمة عمل"
-        two: "نصّا مساعدة خاصية حزمة عمل"
-        few: "نصوص مساعدة خصائص حزم عمل"
-        many: "نص مساعدة سمة حزمة عمل"
-        other: "نصوص مساعدة سمات حزم العمل"
+        zero: "نصوص مساعدة لسمات حزم العمل"
+        one: "نص مساعدة لسمة حزمة العمل"
+        two: "نصّا مساعدة لسمة حزمة العمل"
+        few: "نصوص مساعدة لسمات حزم العمل"
+        many: "نصوص مساعدة لسمات حزم العمل"
+        other: "نصوص مساعدة لسمات حزم العمل"
       auth_provider:
         zero: "مزوّدو مصادقة"
         one: "مزوّد مصادقة"
@@ -1348,12 +1342,12 @@ ar:
         many: "تطبيق OAuth"
         other: "تطبيقات OAuth"
       emoji_reaction:
-        zero: "تفاعلات إيموجي"
-        one: "تفاعل إيموجي"
-        two: "تفاعلا إيموجي"
-        few: "تفاعلات إيموجي"
-        many: "تفاعل إيموجي"
-        other: "تفاعلات إيموجي"
+        zero: "تفاعلات بالرموز التعبيرية"
+        one: "تفاعل برمز تعبيري"
+        two: "تفاعلان برمز تعبيري"
+        few: "تفاعلات بالرموز التعبيرية"
+        many: "تفاعلات بالرموز التعبيرية"
+        other: "تفاعلات بالرموز التعبيرية"
       enterprise_token:
         zero: "رموز مؤسسية"
         one: "رمز مؤسسي"
@@ -1399,9 +1393,9 @@ ar:
       forum:
         zero: "منتديات"
         one: "منتدى"
-        two: "منتدىان"
+        two: "منتديان"
         few: "منتديات"
-        many: "منتدى"
+        many: "منتديات"
         other: "منتديات"
       global_role:
         zero: "أدوار عامة"
@@ -1425,12 +1419,12 @@ ar:
         many: "حقل مخصص للمجموعات"
         other: "حقول مخصصة للمجموعات"
       health_report:
-        zero: "تقارير صحية"
-        one: "تقرير صحي"
-        two: "تقريران صحيان"
-        few: "تقارير صحية"
-        many: "تقرير صحي"
-        other: "تقارير صحية"
+        zero: "تقارير الحالة"
+        one: "تقرير الحالة"
+        two: "تقريرا الحالة"
+        few: "تقارير الحالة"
+        many: "تقارير الحالة"
+        other: "تقارير الحالة"
       issue_priority:
         zero: "الأولويات"
         one: الأولوية
@@ -1495,12 +1489,12 @@ ar:
         many: "خبر"
         other: "أخبار"
       non_working_day:
-        zero: "أيام غير العمل"
-        one: "يوم غير عمل"
-        two: "يوما غير عمل"
-        few: "أيام غير العمل"
-        many: "يوم غير عمل"
-        other: "أيام غير العمل"
+        zero: "أيام العطلة"
+        one: "يوم عطلة"
+        two: "يوما عطلة"
+        few: "أيام العطلة"
+        many: "أيام العطلة"
+        other: "أيام العطلة"
       notification:
         zero: "إشعارات"
         one: "إشعار"
@@ -1539,9 +1533,9 @@ ar:
       persisted_view:
         zero: "عروض محفوظة"
         one: "عرض محفوظ"
-        two: "طريقتا عرض"
+        two: "عرضان محفوظان"
         few: "عروض محفوظة"
-        many: "عرض محفوظ"
+        many: "عروض محفوظة"
         other: "عروض محفوظة"
       placeholder_user:
         zero: "مستخدمون مؤقتون"
@@ -1671,10 +1665,10 @@ ar:
         other: "مستودعات Subversion"
       role:
         zero: أدوار
-        one: الدور
+        one: "دور"
         two: دوران
         few: أدوار
-        many: دور
+        many: "أدوار"
         other: أدوار
       scim_client:
         zero: "عملاء SCIM"
@@ -1782,12 +1776,12 @@ ar:
         many: "قسم خصائص مستخدم"
         other: "أقسام سمات المستخدمين"
       user_non_working_time:
-        zero: "أوقات غير العمل"
-        one: "وقت غير عمل"
-        two: "وقتا غير عمل"
-        few: "أوقات غير العمل"
-        many: "وقت غير عمل"
-        other: "أوقات غير العمل"
+        zero: "فترات خارج أوقات العمل"
+        one: "فترة خارج أوقات العمل"
+        two: "فترتان خارج أوقات العمل"
+        few: "فترات خارج أوقات العمل"
+        many: "فترات خارج أوقات العمل"
+        other: "فترات خارج أوقات العمل"
       user_password:
         zero: "كلمات مرور"
         one: "كلمة مرور"
@@ -1933,19 +1927,19 @@ ar:
       removed_on: "أُزيل في %{datetime}"
       time_entry:
         hour:
-          zero: "%{count} ساعات"
-          one: "%{count} ساعة"
+          zero: "%{count} ساعة"
+          one: "ساعة واحدة"
           two: "ساعتان"
           few: "%{count} ساعات"
           many: "%{count} ساعة"
-          other: "%{count} ساعات"
+          other: "%{count} ساعة"
         hour_html:
-          zero: "<i>%{count} ساعات</i>"
-          one: "<i>%{count} ساعة</i>"
+          zero: "<i>%{count} ساعة</i>"
+          one: "<i>ساعة واحدة</i>"
           two: "<i>ساعتان</i>"
           few: "<i>%{count} ساعات</i>"
           many: "<i>%{count} ساعة</i>"
-          other: "<i>%{count} ساعات</i>"
+          other: "<i>%{count} ساعة</i>"
         logged_for: "مسجّل لـ"
         updated: "غُيّر من %{old_value} إلى %{value}"
       updated_by_on: "حدّثه %{user} في %{datetime}"
@@ -2305,61 +2299,61 @@ ar:
             title: "يرجى التأكد من وجود نسخة احتياطية!"
           parts:
             issues:
-              zero: "%{count} قضايا"
-              one: "%{count} قضية"
+              zero: "%{count} قضية"
+              one: "قضية واحدة"
               two: "قضيتان"
               few: "%{count} قضايا"
               many: "%{count} قضية"
-              other: "%{count} قضايا"
+              other: "%{count} قضية"
             jobs:
-              zero: "%{count} مهام"
-              one: "%{count} مهمة"
+              zero: "%{count} مهمة"
+              one: "مهمة واحدة"
               two: "مهمتان"
               few: "%{count} مهام"
               many: "%{count} مهمة"
-              other: "%{count} مهام"
+              other: "%{count} مهمة"
             projects:
-              zero: "%{count} مشاريع"
-              one: "%{count} مشروع"
+              zero: "لا توجد مشاريع"
+              one: "مشروع واحد"
               two: "مشروعان"
               few: "%{count} مشاريع"
-              many: "%{count} مشروع"
-              other: "%{count} مشاريع"
+              many: "%{count} مشروعًا"
+              other: "%{count} مشروع"
             resolutions:
-              zero: "%{count} حلول"
-              one: "%{count} حل"
-              two: "حلان"
+              zero: "%{count} حل"
+              one: "حل واحد"
+              two: "حلّان"
               few: "%{count} حلول"
-              many: "%{count} حل"
-              other: "%{count} حلول"
+              many: "%{count} حلًا"
+              other: "%{count} حل"
             statuses:
-              zero: "%{count} حالات"
-              one: "%{count} حالة"
+              zero: "%{count} حالة"
+              one: "حالة واحدة"
               two: "حالتان"
               few: "%{count} حالات"
               many: "%{count} حالة"
-              other: "%{count} حالات"
+              other: "%{count} حالة"
             types:
-              zero: "%{count} أنواع"
-              one: "%{count} نوع"
+              zero: "%{count} نوع"
+              one: "نوع واحد"
               two: "نوعان"
               few: "%{count} أنواع"
-              many: "%{count} نوع"
-              other: "%{count} أنواع"
+              many: "%{count} نوعًا"
+              other: "%{count} نوع"
             users:
-              zero: "%{count} مستخدمين"
-              one: "%{count} مستخدم"
+              zero: "لا يوجد مستخدمون"
+              one: "مستخدم واحد"
               two: "مستخدمان"
               few: "%{count} مستخدمين"
-              many: "%{count} مستخدم"
-              other: "%{count} مستخدمين"
+              many: "%{count} مستخدمًا"
+              other: "%{count} مستخدم"
             work_packages:
-              zero: "%{count} حزم عمل"
-              one: "%{count} حزمة عمل"
+              zero: "لا توجد حزم عمل"
+              one: "حزمة عمل واحدة"
               two: "حزمتا عمل"
               few: "%{count} حزم عمل"
               many: "%{count} حزمة عمل"
-              other: "%{count} حزم عمل"
+              other: "%{count} حزمة عمل"
           revert_dialog:
             confirm: "أدرك أن هذا التراجع سيحذف البيانات نهائيًا"
             description: "سيحذف هذا جميع الكائنات المستورَدة (بما فيها المشاريع كاملة)."
@@ -2468,7 +2462,7 @@ ar:
           select_projects:
             button_select: "اختيار"
             button_select_all: "اختيار الكل"
-            button_unselect_all: "إلغاء اختيار الكل"
+            button_unselect_all: "إلغاء تحديد الكل"
             filter_projects: "تصفية بالنص"
             info: "لا يمكن اختيار كنطاق استيراد إلا المشاريع التي يكون مالك رمز Jira عضوًا فيها."
             title: "اختيار المشاريع المراد استيرادها"
@@ -2541,12 +2535,12 @@ ar:
         description: "يمكن لجميع المستخدمين القادرين على تعديل حزم العمل وسمها بحرية بتسميات موجودة أو إنشاء تسميات جديدة فورًا. ويشمل هذا جميع التسميات التي أنشأها المستخدمون في كل المشاريع."
       row_component:
         used_in_work_packages:
-          zero: "%{count} حزم عمل"
-          one: "%{count} حزمة عمل"
+          zero: "لا توجد حزم عمل"
+          one: "حزمة عمل واحدة"
           two: "حزمتا عمل"
           few: "%{count} حزم عمل"
           many: "%{count} حزمة عمل"
-          other: "%{count} حزم عمل"
+          other: "%{count} حزمة عمل"
       sub_header_component:
         button_add: "تسمية"
         label_add: "إضافة تسمية"
@@ -2668,7 +2662,7 @@ ar:
           title: "لا يوجد عملاء SCIM مهيأون بعد"
         user_count: المستخدمون
       token_list_component:
-        description: "يمكن أن يمرر عميل SCIM الرموز التي تولدها هنا للوصول إلى OpenProject SCIM API."
+        description: "يمكن لعميل SCIM استخدام الرموز التي تنشئها هنا للوصول إلى واجهة برمجة تطبيقات SCIM في OpenProject."
         heading: "الرموز"
         label_add_token: "رمز"
         label_aria_add_token: "إضافة رمز"
@@ -2724,7 +2718,7 @@ ar:
           title: "تجديد المفاتيح"
         unreachable: "غير قابل للوصول"
         verify_reachability: "التحقق من إمكانية الوصول"
-        verify_reachability_description: "لفحص الإشعارات، يرسل OpenProject إشعار تنبيه خالٍ من المحتوى. ثم يجلب تطبيق PWA المثبت عدد غير المقروء عبر جلسة المستخدم. وترى خدمات الإشعارات التالية نقطة نهاية الاشتراك وعنوان هذه النسخة ومفتاحها العام ووقت كل إشعار."
+        verify_reachability_description: "للتحقق من وجود إشعارات، يرسل OpenProject تنبيهًا بلا محتوى لتنشيط تطبيق الويب التقدّمي (PWA) المثبّت على الجهاز. ثم يجلب التطبيق عدد الإشعارات غير المقروءة عبر جلسة المستخدم. تطّلع خدمات الإشعارات التالية على عنوان نقطة نهاية الاشتراك، وعنوان هذه المنصّة ومفتاحها العام، ووقت إرسال كل تنبيه."
       user_custom_field_sections:
         destroy:
           error: "تعذر حذف القسم."
@@ -2833,12 +2827,12 @@ ar:
         label_actions: "قائمة الإجراءات"
         label_toggle: "تبديل %{label}"
         scope_specific_work_package_types:
-          zero: "%{count} نوع حزمة عمل"
-          one: "%{count} نوع حزمة عمل"
-          two: "نوعا حزمة عمل"
-          few: "%{count} أنواع حزم عمل"
-          many: "%{count} نوع حزمة عمل"
-          other: "%{count} أنواع حزم عمل"
+          zero: "%{count} نوع من حزم العمل"
+          one: "نوع واحد من حزم العمل"
+          two: "نوعان من حزم العمل"
+          few: "%{count} أنواع من حزم العمل"
+          many: "%{count} نوعًا من حزم العمل"
+          other: "%{count} نوع من حزم العمل"
       usage_scopes:
         all_work_package_types: "جميع أنواع حزم العمل"
         everywhere: "في كل مكان"
@@ -2863,12 +2857,12 @@ ar:
         label: "الدور: %{role}"
         no_role: "اختيار دور"
         roles:
-          zero: "%{count} أدوار مختارة"
-          one: "دور واحد مختار"
-          two: "دوران مختاران"
-          few: "%{count} أدوار مختارة"
-          many: "دور واحد مختار"
-          other: "%{count} أدوار مختارة"
+          zero: "لم يُحدَّد أي دور"
+          one: "دور واحد محدد"
+          two: "دوران محددان"
+          few: "%{count} أدوار محددة"
+          many: "%{count} دورًا محددًا"
+          other: "%{count} دور محدد"
         title: "اختيار الأدوار"
         with_transitions: "بانتقالات"
         without_transitions: "بدون انتقالات"
@@ -3231,7 +3225,7 @@ ar:
   button_edit_associated_wikipage: "تعديل صفحة الويكي المرتبطة: %{page_title}"
   button_edit_non_working_time: "تعديل الإجازة"
   button_enable: "تفعيل"
-  button_expand_all: توسيع الجميع
+  button_expand_all: "توسيع الكل"
   button_favorite: "إضافة إلى المفضلة"
   button_filter: تصفية
   button_finish_setup: "إنهاء الإعداد"
@@ -3260,7 +3254,7 @@ ar:
   button_revoke_access: "إلغاء الوصول"
   button_revoke_all: "إلغاء الكل"
   button_revoke_only: "إلغاء %{shared_role_name} فقط"
-  button_revoke_work_package_shares: "إلغاء مشاركات حزمة العمل"
+  button_revoke_work_package_shares: "إيقاف مشاركة حزم العمل"
   button_rollback: العودة إلى هذا الإصدار
   button_save: حفظ
   button_save_as: حفظ باسم
@@ -3269,20 +3263,20 @@ ar:
   button_set_reminder: "ضبط تذكير"
   button_show: إظهار
   button_sort: فرز
-  button_stop_timer: "إيقاف المؤقت"
+  button_stop_timer: "إيقاف المؤقّت"
   button_submit: إرسال
   button_test: اختبار
   button_unarchive: إلغاء الأرشفة
-  button_uncheck_all: إلغاء اختيار الكل
+  button_uncheck_all: "إلغاء تحديد الكل"
   button_unfavorite: "إزالة من المفضلة"
   button_unlock: فتح القفل
   button_unpublish: "جعله خاصًا"
   button_unwatch: إيقاف المتابعة
-  button_update: التحديث
+  button_update: "تحديث"
   button_upgrade: "ترقية"
   button_upload: "رفع"
   button_view: عرض
-  button_view_shared_work_packages: "عرض حزم العمل المشارَكة"
+  button_view_shared_work_packages: "عرض حزم العمل المشتركة"
   button_watch: متابعة
   calculated_values:
     error_dialog:
@@ -3348,7 +3342,7 @@ ar:
     failed_internal: "فشل النسخ بسبب خطأ داخلي."
     project_custom_fields: "الحقول المخصصة على المشروع"
     source_project_label: "المشروع المنسوخ"
-    started: "بدأ نسخ المشروع \"%{source_project_name}\" إلى \"%{target_project_name}\". وسيُبلَّغك بالبريد الإلكتروني حالما يتوفّر \"%{target_project_name}\"."
+    started: "بدأ نسخ المشروع «%{source_project_name}» إلى «%{target_project_name}». ستتلقى رسالة بريد إلكتروني فور جاهزية «%{target_project_name}»."
     succeeded: "أُنشئ المشروع %{target_project_name}"
     text:
       failed: تعذّر نسخ المشروع "%{source_project_name}" إلى "%{target_project_name}".
@@ -3398,9 +3392,9 @@ ar:
     admin:
       hierarchy:
         subitems:
-          one: "%{count} قيمة فرعية"
-          other: "%{count} قيم فرعية"
-          zero: "لا قيم فرعية"
+          one: "قيمة فرعية واحدة"
+          other: "%{count} قيمة فرعية"
+          zero: "لا توجد قيم فرعية"
           two: "قيمتان فرعيتان"
           few: "%{count} قيم فرعية"
           many: "%{count} قيمة فرعية"
@@ -3561,12 +3555,12 @@ ar:
       project_admins:
         additional_values_caption: "القيم المضافة متاحة فقط في المشروع الذي أُنشئت فيه. ويمكنك إتاحتها لجميع المشاريع لاحقًا."
         remaining_values_count:
-          zero: "%{count} قيم خاصة بالمشروع"
-          one: "%{count} قيمة خاصة بالمشروع"
+          zero: "%{count} قيمة خاصة بالمشروع"
+          one: "قيمة واحدة خاصة بالمشروع"
           two: "قيمتان خاصتان بالمشروع"
           few: "%{count} قيم خاصة بالمشروع"
           many: "%{count} قيمة خاصة بالمشروع"
-          other: "%{count} قيم خاصة بالمشروع"
+          other: "%{count} قيمة خاصة بالمشروع"
         remaining_values_warning:
           zero: "مشروع %{count} لديه أصلًا %{values}. وتبقى متاحة في ذلك المشروع لكن لم يعد بإمكان مدراء المشاريع إضافة قيم جديدة ما لم يُحدَّد '%{setting}'."
           one: "مشروع %{count} لديه أصلًا %{values}. وتبقى متاحة في ذلك المشروع لكن لم يعد بإمكان مدراء المشاريع إضافة قيم جديدة ما لم يُحدَّد '%{setting}'."
@@ -3633,7 +3627,7 @@ ar:
     - تشرين الأول
     - تشرين الثاني
     - كانون الأول
-    abbr_week: "أس"
+    abbr_week: "أسبوع"
     day_names:
     - الأحد
     - الاثنين
@@ -3668,32 +3662,32 @@ ar:
     distance_in_words:
       about_x_hours:
         zero: "نحو %{count} ساعة"
-        one: "نحو %{count} ساعة"
+        one: "نحو ساعة"
         two: "نحو ساعتين"
         few: "نحو %{count} ساعات"
         many: "نحو %{count} ساعة"
-        other: "نحو %{count} ساعات"
+        other: "نحو %{count} ساعة"
       about_x_months:
         zero: "نحو %{count} شهر"
-        one: "نحو %{count} شهر"
+        one: "نحو شهر"
         two: "نحو شهرين"
         few: "نحو %{count} أشهر"
-        many: "نحو %{count} شهر"
-        other: "نحو %{count} أشهر"
+        many: "نحو %{count} شهرًا"
+        other: "نحو %{count} شهر"
       about_x_years:
         zero: "نحو %{count} سنة"
-        one: "نحو %{count} سنة"
+        one: "نحو سنة"
         two: "نحو سنتين"
         few: "نحو %{count} سنوات"
         many: "نحو %{count} سنة"
-        other: "نحو %{count} سنوات"
+        other: "نحو %{count} سنة"
       almost_x_years:
-        zero: "تقريبًا %{count} سنة"
-        one: "تقريبًا %{count} سنة"
-        two: "تقريبًا سنتين"
-        few: "تقريبًا %{count} سنوات"
-        many: "تقريبًا %{count} سنة"
-        other: "تقريبًا %{count} سنوات"
+        zero: "ما يقارب %{count} سنة"
+        one: "ما يقارب سنة"
+        two: "ما يقارب سنتين"
+        few: "ما يقارب %{count} سنوات"
+        many: "ما يقارب %{count} سنة"
+        other: "ما يقارب %{count} سنة"
       half_a_minute: نصف دقيقة
       less_than_x_minutes:
         zero: أقل من %{count} دقائق
@@ -3704,32 +3698,32 @@ ar:
         other: أقل من %{count} دقائق
       less_than_x_seconds:
         zero: "أقل من %{count} ثانية"
-        one: "أقل من %{count} ثانية"
+        one: "أقل من ثانية"
         two: "أقل من ثانيتين"
         few: "أقل من %{count} ثوانٍ"
         many: "أقل من %{count} ثانية"
-        other: "أقل من %{count} ثوانٍ"
+        other: "أقل من %{count} ثانية"
       over_x_years:
         zero: "أكثر من %{count} سنة"
-        one: "أكثر من %{count} سنة"
+        one: "أكثر من سنة"
         two: "أكثر من سنتين"
         few: "أكثر من %{count} سنوات"
         many: "أكثر من %{count} سنة"
-        other: "أكثر من %{count} سنوات"
+        other: "أكثر من %{count} سنة"
       x_days:
-        zero: "%{count} أيام"
-        one: "%{count} يوم"
+        zero: "%{count} يوم"
+        one: "يوم واحد"
         two: "يومان"
         few: "%{count} أيام"
-        many: "%{count} يوم"
-        other: "%{count} أيام"
+        many: "%{count} يومًا"
+        other: "%{count} يوم"
       x_hours:
-        zero: "%{count} ساعات"
-        one: "%{count} ساعة"
+        zero: "%{count} ساعة"
+        one: "ساعة واحدة"
         two: "ساعتان"
         few: "%{count} ساعات"
         many: "%{count} ساعة"
-        other: "%{count} ساعات"
+        other: "%{count} ساعة"
       x_hours_abbreviated:
         zero: "%{count} س"
         one: "%{count} س"
@@ -3738,12 +3732,12 @@ ar:
         many: "%{count} س"
         other: "%{count} س"
       x_minutes:
-        zero: "%{count} دقائق"
-        one: "%{count} دقيقة"
+        zero: "%{count} دقيقة"
+        one: "دقيقة واحدة"
         two: "دقيقتان"
         few: "%{count} دقائق"
         many: "%{count} دقيقة"
-        other: "%{count} دقائق"
+        other: "%{count} دقيقة"
       x_minutes_abbreviated:
         zero: "%{count} د"
         one: "%{count} د"
@@ -3752,19 +3746,19 @@ ar:
         many: "%{count} د"
         other: "%{count} د"
       x_months:
-        zero: "%{count} أشهر"
-        one: "%{count} شهر"
+        zero: "%{count} شهر"
+        one: "شهر واحد"
         two: "شهران"
         few: "%{count} أشهر"
-        many: "%{count} شهر"
-        other: "%{count} أشهر"
+        many: "%{count} شهرًا"
+        other: "%{count} شهر"
       x_seconds:
-        zero: "%{count} ثوانٍ"
-        one: "%{count} ثانية"
+        zero: "%{count} ثانية"
+        one: "ثانية واحدة"
         two: "ثانيتان"
         few: "%{count} ثوانٍ"
         many: "%{count} ثانية"
-        other: "%{count} ثوانٍ"
+        other: "%{count} ثانية"
       x_seconds_abbreviated:
         zero: "%{count} ث"
         one: "%{count} ث"
@@ -3773,19 +3767,19 @@ ar:
         many: "%{count} ث"
         other: "%{count} ث"
       x_weeks:
-        zero: "%{count} أسابيع"
-        one: "%{count} أسبوع"
+        zero: "%{count} أسبوع"
+        one: "أسبوع واحد"
         two: "أسبوعان"
         few: "%{count} أسابيع"
-        many: "%{count} أسبوع"
-        other: "%{count} أسابيع"
+        many: "%{count} أسبوعًا"
+        other: "%{count} أسبوع"
       x_years:
-        zero: "%{count} سنوات"
-        one: "%{count} سنة"
+        zero: "%{count} سنة"
+        one: "سنة واحدة"
         two: "سنتان"
         few: "%{count} سنوات"
         many: "%{count} سنة"
-        other: "%{count} سنوات"
+        other: "%{count} سنة"
     units:
       day:
         zero: أيام
@@ -3882,7 +3876,7 @@ ar:
       messages:
         access_denied: "رفض مالك المورد أو خادم التخويل الطلب."
         admin_authenticator_not_configured: "الوصول إلى لوحة المدير محظور لأن Doorkeeper.configure.admin_authenticator غير مهيأ."
-        credential_flow_not_configured: "فشل تدفق Resource Owner Password Credentials لأن Doorkeeper.configure.resource_owner_from_credentials غير مهيأ."
+        credential_flow_not_configured: "تعذّر تنفيذ مسار المصادقة بكلمة مرور مالك المورد (Resource Owner Password Credentials) لعدم ضبط الإعداد Doorkeeper.configure.resource_owner_from_credentials."
         forbidden_token:
           missing_scope: "يتطلب الوصول إلى هذا المورد النطاق \"%{oauth_scopes}\"."
         invalid_client: "فشلت مصادقة العميل بسبب عميل غير معروف، أو غياب مصادقة عميل، أو طريقة مصادقة غير مدعومة."
@@ -4034,7 +4028,7 @@ ar:
       readonly_work_packages:
         description: "علّم حزم العمل كقراءة فقط لحالات محددة."
       scim_api:
-        description: "أتمت إدارة المستخدمين في OpenProject بدمج خدمات الهوية الخارجية مثل Microsoft Entra أو Keycloak بسلاسة عبر SCIM Server API. متاحة ابتداءً من خطة Enterprise corporate."
+        description: "يمكنك أتمتة إدارة المستخدمين في OpenProject بربط خدمات الهوية الخارجية، مثل Microsoft Entra وKeycloak، عبر واجهة برمجة تطبيقات خادم SCIM. تتوفر هذه الميزة بدءًا من خطة Enterprise corporate."
         title: "عملاء SCIM"
       sso_auth_providers:
         description: "مكّن المستخدمين من تسجيل الدخول عبر مزوّدي SSO خارجيين باستخدام SAML أو OpenID Connect لوصول سلس وتكامل مع أنظمة الهوية القائمة."
@@ -4104,7 +4098,7 @@ ar:
   error_journal_attribute_not_present: "سجل التغييرات لا يحتوي على السمة %{attribute}."
   error_menu_item_not_created: لا يمكن إضافة عنصر للقائمة
   error_menu_item_not_saved: لا يمكن حفظ عنصر القائمة
-  error_migrations_are_pending: "توجد ترحيلات قاعدة بيانات معلّقة في تثبيت OpenProject لديك. يبدو أنك لم تُشغّل الترحيلات عند آخر ترقية. يرجى مراجعة دليل الترقية لترقية تثبيتك بالشكل الصحيح."
+  error_migrations_are_pending: "ما زالت بعض عمليات ترحيل قاعدة بيانات OpenProject معلّقة. ربما لم تُنفَّذ أثناء الترقية الأخيرة. راجع دليل الترقية لإكمال الخطوات اللازمة."
   error_migrations_visit_upgrade_guides: "يرجى زيارة وثائق دليل الترقية"
   error_must_be_project_member: يجب أن تكون عضوًا في المشروع
   error_no_default_work_package_status: "لم يتم تعريف حالة افتراضية لحزمة العمل. يرجى التحقق من إعداداتك (من \"الإدارة\" ← \"حالات حزمة العمل\")."
@@ -4268,7 +4262,7 @@ ar:
     continue_button: "المتابعة إلى الموقع الخارجي"
     continue_message: "هل أنت متأكد من المتابعة إلى الرابط الخارجي التالي؟"
     title: "مغادرة OpenProject"
-    warning_message: "أنت على وشك مغادرة OpenProject وزيارة موقع خارجي. يرجى العلم أن المواقع الخارجية ليست تحت سيطرتنا وقد تكون لها سياسات خصوصية وأمان مختلفة."
+    warning_message: "أنت على وشك مغادرة OpenProject والانتقال إلى موقع خارجي لا نتحكّم فيه. قد تختلف سياسات الخصوصية والأمان في ذلك الموقع."
   extraction:
     available:
       catdoc: "Catdoc متاح (اختياري)"
@@ -4332,27 +4326,27 @@ ar:
         name_placeholder: "تصفية باسم النموذج أو وصفه…"
         projects_placeholder: "تصفية المشاريع…"
       projects_count:
-        zero: "%{count} مشاريع"
-        one: "%{count} مشروع"
+        zero: "لا توجد مشاريع"
+        one: "مشروع واحد"
         two: "مشروعان"
         few: "%{count} مشاريع"
-        many: "%{count} مشروع"
-        other: "%{count} مشاريع"
+        many: "%{count} مشروعًا"
+        other: "%{count} مشروع"
       types_and_variants_count: "%{types} (بما فيها %{variants})"
       types_count:
-        zero: "%{count} أنواع"
-        one: "%{count} نوع"
+        zero: "%{count} نوع"
+        one: "نوع واحد"
         two: "نوعان"
         few: "%{count} أنواع"
-        many: "%{count} نوع"
-        other: "%{count} أنواع"
+        many: "%{count} نوعًا"
+        other: "%{count} نوع"
       variants_count:
-        zero: "%{count} متغيرات"
-        one: "%{count} متغير"
-        two: "متغيران"
-        few: "%{count} متغيرات"
-        many: "%{count} متغير"
-        other: "%{count} متغيرات"
+        zero: "%{count} متغيّر"
+        one: "متغيّر واحد"
+        two: "متغيّران"
+        few: "%{count} متغيّرات"
+        many: "%{count} متغيّرًا"
+        other: "%{count} متغيّر"
     name:
       fallback: "نموذج"
       implicit: "نموذج %{name}"
@@ -4550,7 +4544,7 @@ ar:
         warning: "تحذير"
   help_texts:
     views:
-      favoured: "علّم هذا العرض كمفضل وأضفه إلى الشريط الجانبي للعروض المحفوظة ."
+      favoured: "أضف هذا العرض إلى المفضلة ليظهر في الشريط الجانبي للعروض المحفوظة."
       project: "تُرفق %{plural} دائمًا بمشروع. ولا يمكنك اختيار هنا إلا المشاريع التي تكون وحدة %{plural} نشطة فيها. وبعد إنشاء %{singular} يمكنك إضافة حزم عمل من مشاريع أخرى إليه.\n"
       public: "انشر هذا العرض، مما يسمح للمستخدمين الآخرين بالوصول إلى عرضك. ويمكن للمستخدمين ذوي صلاحية 'إدارة العروض العامة' تعديل الاستعلام العام أو إزالته. ولا يؤثر هذا في رؤية نتائج حزم العمل في ذلك العرض، وقد يرى المستخدمون نتائج مختلفة بحسب صلاحياتهم."
   homescreen:
@@ -4619,7 +4613,7 @@ ar:
     response:
       unexpected: "وردت استجابة غير متوقعة."
   image_conversion:
-    imagemagick: "Imagemagick"
+    imagemagick: "ImageMagick"
   incoming_mails:
     ignore_filenames: "حدد قائمة أسماء تُتجاهل عند معالجة مرفقات البريد الوارد (مثل التواقيع أو الأيقونات). أدخل اسم ملف واحدًا في كل سطر.\n"
   instructions_after_error_link: "يمكنك محاولة تسجيل الدخول مجددًا بالضغط [هنا](signin_url). وإذا استمر الخطأ، اطلب المساعدة من مدير النظام."
@@ -4664,7 +4658,7 @@ ar:
         sprint_migration: "نُسخ الإصدار '%{version_name}' كسبرنت."
         stale_target_versions_removed: "أُزيل الإصدار المستهدف القديم تلقائيًا. وكان قد أُعيدت إضافته خطأً عند تفعيل إصدارات مستهدفة متعددة."
         target_versions_repaired: "زُامنت الإصدارات المستهدفة تلقائيًا مع حقل الإصدار قبل تفعيل إصدارات مستهدفة متعددة."
-        totals_removed_from_childless_work_packages: "أُزيلت إجماليات العمل والتقدم تلقائيًا لحزم العمل التي لا فرعيات لها <a href=\"%{href}\" target=\"_blank\">مع تحديث الإصدار</a>. هذه مهمة صيانة ويمكن تجاهلها بأمان."
+        totals_removed_from_childless_work_packages: "عند <a href=\"%{href}\" target=\"_blank\">تحديث الإصدار</a>، أُزيلت تلقائيًا إجماليات العمل والتقدّم من حزم العمل التي لا تتفرع منها حزم أخرى. هذا إجراء صيانة لا يتطلب منك أي خطوة."
       total_percent_complete_mode_changed_to_simple_average: "تُتجاهل قيم العمل لحزم العمل الفرعية."
       total_percent_complete_mode_changed_to_work_weighted_average: "تُتجاهل حزم العمل الفرعية التي لا قيمة عمل لها."
       unaccessable_work_package_changed: "بسبب تغييرات في حزمة عمل مرتبطة"
@@ -4678,10 +4672,10 @@ ar:
       working_days_changed:
         changed: "بسبب تغييرات في أيام العمل (%{changes})"
         dates:
-          non_working: "%{date} أصبح يوم غير عمل"
+          non_working: "أصبح %{date} يوم عطلة"
           working: "%{date} أصبح يوم عمل"
         days:
-          non_working: "%{day} أصبح يوم غير عمل"
+          non_working: "أصبح %{day} يوم عطلة"
           working: "%{day} أصبح يوم عمل"
     caused_changes:
       budget_deleted: "حُذفت الميزانية"
@@ -4993,7 +4987,7 @@ ar:
   label_here: هنا
   label_hide: إخفاء
   label_hierarchy: "التسلسل الهرمي"
-  label_hierarchy_leaf: "عنصر طرفي في التسلسل الهرمي"
+  label_hierarchy_leaf: "عنصر بلا عناصر فرعية"
   label_history: السجل
   label_home: الصفحة الرئيسية
   label_i_am_member: "أنا عضو"
@@ -5145,7 +5139,7 @@ ar:
   label_nobody: لا أحد
   label_non_working_days: "تقويم التوفر"
   label_non_working_days_summary: "الملخص"
-  label_non_working_days_with_count: "أيام غير العمل (%{count})"
+  label_non_working_days_with_count: "أيام العطلة (%{count})"
   label_non_working_times_summary: "ملخص %{year}"
   label_non_working_times_with_count: "إجازات %{year} (%{count})"
   label_none: لا شيء
@@ -5174,7 +5168,7 @@ ar:
   label_other: أخرى
   label_overall_activity: النشاط الإجمالي
   label_overview: نظرة عامة
-  label_parent_group_caption: "تعيين مجموعة أم سيجعل هذه المجموعة مجموعة فرعية من المجموعة الأم المحددة. وسيرث ذلك أيضًا جميع العضويات، بما فيها صلاحيات المجموعة الأم.\n"
+  label_parent_group_caption: "عند اختيار مجموعة أم، تصبح هذه المجموعة فرعًا منها وترث جميع عضوياتها وصلاحياتها.\n"
   label_part_of: جزء من
   label_password_lost: هل نسيت كلمة المرور؟
   label_password_requirement_lowercase: "يجب أن تحتوي على حرف صغير واحد على الأقل."
@@ -5376,8 +5370,8 @@ ar:
   label_topic_plural: مواضيع
   label_total: الإجمالي
   label_total_days_off: "إجمالي أيام الإجازة"
-  label_total_global_non_working_days: "أيام غير العمل العامة"
-  label_total_user_non_working_times: "أيام غير العمل الشخصية"
+  label_total_global_non_working_days: "أيام العطلة العامة"
+  label_total_user_non_working_times: "أيام العطلة الشخصية"
   label_type_new: نوع جديد
   label_type_plural: الأنواع
   label_ui: واجهة المستخدم
@@ -5426,7 +5420,7 @@ ar:
   label_widget_new: "أداة جديدة"
   label_wiki_content_added: "أُضيفت صفحة الويكي"
   label_wiki_content_updated: "حُدّثت صفحة الويكي"
-  label_wiki_dont_show_menu_item: "عدم عرض صفحة الويكي هذه في تنقل المشروع"
+  label_wiki_dont_show_menu_item: "عدم عرض صفحة الويكي هذه في قائمة المشروع"
   label_wiki_edit: "تعديل الويكي"
   label_wiki_edit_plural: "تعديلات الويكي"
   label_wiki_navigation: "التنقل في الويكي"
@@ -5435,7 +5429,7 @@ ar:
   label_wiki_page_plural: "صفحات الويكي"
   label_wiki_page_versions: "إصدارات صفحة الويكي"
   label_wiki_show_index_page_link: إظهار عنصر القائمة الفرعية ’جدول المحتويات’
-  label_wiki_show_menu_item: "إظهار كعنصر قائمة في تنقل المشروع"
+  label_wiki_show_menu_item: "إظهار كعنصر قائمة في قائمة المشروع"
   label_wiki_show_new_page_link: إظهار عنصر القائمة الفرعية 'إنشاء صفحة فرعية جديدة'
   label_wiki_start: صفحة البداية
   label_wiki_toc: جدول المحتويات
@@ -5468,101 +5462,101 @@ ar:
   label_x_closed_work_packages_abbr:
     one: "%{count} مغلقة"
     other: "%{count} مغلقة"
-    zero: "%{count} مغلقة"
+    zero: "0 مغلقة"
     two: "مغلقتان"
     few: "%{count} مغلقات"
     many: "%{count} مغلقة"
   label_x_comments:
-    one: "%{count} تعليق"
-    other: "%{count} تعليقات"
-    zero: "لا تعليقات"
+    one: "تعليق واحد"
+    other: "%{count} تعليق"
+    zero: "لا توجد تعليقات"
     two: "تعليقان"
     few: "%{count} تعليقات"
-    many: "%{count} تعليق"
+    many: "%{count} تعليقًا"
   label_x_days:
-    zero: "%{count} أيام"
-    one: "%{count} يوم"
+    zero: "%{count} يوم"
+    one: "يوم واحد"
     two: "يومان"
     few: "%{count} أيام"
-    many: "%{count} يوم"
-    other: "%{count} أيام"
+    many: "%{count} يومًا"
+    other: "%{count} يوم"
   label_x_files:
-    one: "%{count} ملف"
-    other: "%{count} ملفات"
-    zero: "لا ملفات"
+    one: "ملف واحد"
+    other: "%{count} ملف"
+    zero: "لا توجد ملفات"
     two: "ملفان"
     few: "%{count} ملفات"
-    many: "%{count} ملف"
+    many: "%{count} ملفًا"
   label_x_forms:
-    zero: "%{count} نماذج"
-    one: "%{count} نموذج"
+    zero: "%{count} نموذج"
+    one: "نموذج واحد"
     two: "نموذجان"
     few: "%{count} نماذج"
-    many: "%{count} نموذج"
-    other: "%{count} نماذج"
+    many: "%{count} نموذجًا"
+    other: "%{count} نموذج"
   label_x_in_progress_work_packages_abbr:
-    one: "%{count} قيد التنفيذ"
+    one: "1 قيد التنفيذ"
     other: "%{count} قيد التنفيذ"
-    zero: "%{count} قيد التنفيذ"
+    zero: "0 قيد التنفيذ"
     two: "%{count} قيد التنفيذ"
     few: "%{count} قيد التنفيذ"
     many: "%{count} قيد التنفيذ"
   label_x_items:
-    one: "%{count} عنصر"
-    other: "%{count} عناصر"
-    zero: "لا عناصر"
+    one: "عنصر واحد"
+    other: "%{count} عنصر"
+    zero: "لا توجد عناصر"
     two: "عنصران"
     few: "%{count} عناصر"
-    many: "%{count} عنصر"
+    many: "%{count} عنصرًا"
   label_x_items_selected:
-    zero: "%{count} عناصر مختارة"
-    one: "%{count} عنصر مختار"
-    two: "عنصران مختاران"
-    few: "%{count} عناصر مختارة"
-    many: "%{count} عنصر مختار"
-    other: "%{count} عناصر مختارة"
+    zero: "لم يُحدَّد أي عنصر"
+    one: "عنصر واحد محدد"
+    two: "عنصران محددان"
+    few: "%{count} عناصر محددة"
+    many: "%{count} عنصرًا محددًا"
+    other: "%{count} عنصر محدد"
   label_x_open_work_packages_abbr:
     one: "%{count} مفتوحة"
     other: "%{count} مفتوحة"
-    zero: "%{count} مفتوحة"
+    zero: "0 مفتوحة"
     two: "مفتوحتان"
     few: "%{count} مفتوحات"
     many: "%{count} مفتوحة"
   label_x_projects:
-    one: "%{count} مشروع"
-    other: "%{count} مشاريع"
-    zero: "لا مشاريع"
+    one: "مشروع واحد"
+    other: "%{count} مشروع"
+    zero: "لا توجد مشاريع"
     two: "مشروعان"
     few: "%{count} مشاريع"
-    many: "%{count} مشروع"
+    many: "%{count} مشروعًا"
   label_x_to_do_work_packages_abbr:
-    one: "%{count} للتنفيذ"
+    one: "1 للتنفيذ"
     other: "%{count} للتنفيذ"
-    zero: "%{count} للتنفيذ"
+    zero: "0 للتنفيذ"
     two: "%{count} للتنفيذ"
     few: "%{count} للتنفيذ"
     many: "%{count} للتنفيذ"
   label_x_work_packages:
-    one: "%{count} حزمة عمل"
-    other: "%{count} حزم عمل"
-    zero: "لا حزم عمل"
+    one: "حزمة عمل واحدة"
+    other: "%{count} حزمة عمل"
+    zero: "لا توجد حزم عمل"
     two: "حزمتا عمل"
     few: "%{count} حزم عمل"
     many: "%{count} حزمة عمل"
   label_x_working_days:
-    zero: "%{count} أيام عمل"
-    one: "%{count} يوم عمل"
-    two: "يومان عمل"
+    zero: "%{count} يوم عمل"
+    one: "يوم عمل واحد"
+    two: "يوما عمل"
     few: "%{count} أيام عمل"
     many: "%{count} يوم عمل"
-    other: "%{count} أيام عمل"
+    other: "%{count} يوم عمل"
   label_x_working_days_time_off:
-    zero: "إجازة: %{count} أيام عمل"
-    one: "إجازة: %{count} يوم عمل"
-    two: "إجازة: يومان عمل"
-    few: "إجازة: %{count} أيام عمل"
-    many: "إجازة: %{count} يوم عمل"
-    other: "إجازة: %{count} أيام عمل"
+    zero: "إجازة لمدة %{count} يوم عمل"
+    one: "إجازة لمدة يوم عمل واحد"
+    two: "إجازة لمدة يومَي عمل"
+    few: "إجازة لمدة %{count} أيام عمل"
+    many: "إجازة لمدة %{count} يوم عمل"
+    other: "إجازة لمدة %{count} يوم عمل"
   label_yesterday: الأمس
   label_zen_mode: "وضع التركيز"
   ldap_auth_sources:
@@ -5684,7 +5678,7 @@ ar:
           healthy:
             details: "لمزيد من التفاصيل أو لإجراء أي تعديلات لازمة، يمكنك زيارة تهيئة التخزين لديك"
             error-solved-on: "حُلّت في"
-            recommendation: "سنواصل مراقبة النظام للتأكد من بقائه بصحة جيدة. وفي حال وجود أي اختلالات، سنبلغك."
+            recommendation: "سنواصل مراقبة النظام للتأكد من أنه يعمل بصورة سليمة، وسنُبلغك إذا رصدنا أي خلل."
             summary: "أخبار جيدة! حالة تخزينك، %{storage_name}، تظهر حاليًا بأنها \"سليمة\"."
           storage: "التخزين"
           unhealthy:
@@ -5801,70 +5795,70 @@ ar:
       shared: "مشارَك"
     delete_member_dialog:
       also_work_packages_shared_with_user_html:
-        zero: "كذلك، %{shared_work_packages_link} مشارَكة مع هذا المستخدم."
-        one: "كذلك، %{shared_work_packages_link} مشارَكة مع هذا المستخدم."
-        two: "كذلك، %{shared_work_packages_link} مشارَكة مع هذا المستخدم."
-        few: "كذلك، %{shared_work_packages_link} مشارَكة مع هذا المستخدم."
-        many: "كذلك، %{shared_work_packages_link} مشارَكة مع هذا المستخدم."
-        other: "كذلك، %{shared_work_packages_link} مشارَكة مع هذا المستخدم."
+        zero: "وشُوركت أيضًا %{shared_work_packages_link} مع هذا المستخدم."
+        one: "وشُوركت أيضًا %{shared_work_packages_link} مع هذا المستخدم."
+        two: "وشُوركت أيضًا %{shared_work_packages_link} مع هذا المستخدم."
+        few: "وشُوركت أيضًا %{shared_work_packages_link} مع هذا المستخدم."
+        many: "وشُوركت أيضًا %{shared_work_packages_link} مع هذا المستخدم."
+        other: "وشُوركت أيضًا %{shared_work_packages_link} مع هذا المستخدم."
       can_remove_direct_but_not_shared_roles: "يمكنك إزالة هذا المستخدم كعضو مباشر في المشروع، لكن مجموعة ينتمي إليها هي أيضًا عضو في هذا المشروع، لذا سيبقى عضوًا عبر المجموعة."
       cannot_delete_inherited_membership: "لا يمكنك حذف هذا العضو لأنه ينتمي إلى مجموعة هي نفسها عضو في هذا المشروع."
       cannot_delete_inherited_membership_note_admin_html: "يمكنك إما إزالة المجموعة من عضوية المشروع أو إزالة هذا العضو بعينه من المجموعة في %{administration_settings_link}."
       cannot_delete_inherited_membership_note_non_admin: "يمكنك إما إزالة المجموعة من عضوية المشروع أو التواصل مع مديرك لإزالة هذا العضو بعينه من المجموعة."
       however_work_packages_shared_with_group_html:
-        zero: "مع ذلك، %{shared_work_packages_link} مشارَكة أيضًا مع هذه المجموعة."
-        one: "مع ذلك، %{shared_work_packages_link} مشارَكة أيضًا مع هذه المجموعة."
-        two: "مع ذلك، %{shared_work_packages_link} مشارَكة أيضًا مع هذه المجموعة."
-        few: "مع ذلك، %{shared_work_packages_link} مشارَكة أيضًا مع هذه المجموعة."
-        many: "مع ذلك، %{shared_work_packages_link} مشارَكة أيضًا مع هذه المجموعة."
-        other: "مع ذلك، %{shared_work_packages_link} مشارَكة أيضًا مع هذه المجموعة."
+        zero: "ومع ذلك، شُوركت أيضًا %{shared_work_packages_link} مع هذه المجموعة."
+        one: "ومع ذلك، شُوركت أيضًا %{shared_work_packages_link} مع هذه المجموعة."
+        two: "ومع ذلك، شُوركت أيضًا %{shared_work_packages_link} مع هذه المجموعة."
+        few: "ومع ذلك، شُوركت أيضًا %{shared_work_packages_link} مع هذه المجموعة."
+        many: "ومع ذلك، شُوركت أيضًا %{shared_work_packages_link} مع هذه المجموعة."
+        other: "ومع ذلك، شُوركت أيضًا %{shared_work_packages_link} مع هذه المجموعة."
       however_work_packages_shared_with_user_html:
-        zero: "مع ذلك، %{shared_work_packages_link} مشارَكة أيضًا مع هذا المستخدم."
-        one: "مع ذلك، %{shared_work_packages_link} مشارَكة أيضًا مع هذا المستخدم."
-        two: "مع ذلك، %{shared_work_packages_link} مشارَكة أيضًا مع هذا المستخدم."
-        few: "مع ذلك، %{shared_work_packages_link} مشارَكة أيضًا مع هذا المستخدم."
-        many: "مع ذلك، %{shared_work_packages_link} مشارَكة أيضًا مع هذا المستخدم."
-        other: "مع ذلك، %{shared_work_packages_link} مشارَكة أيضًا مع هذا المستخدم."
+        zero: "ومع ذلك، شُوركت أيضًا %{shared_work_packages_link} مع هذا المستخدم."
+        one: "ومع ذلك، شُوركت أيضًا %{shared_work_packages_link} مع هذا المستخدم."
+        two: "ومع ذلك، شُوركت أيضًا %{shared_work_packages_link} مع هذا المستخدم."
+        few: "ومع ذلك، شُوركت أيضًا %{shared_work_packages_link} مع هذا المستخدم."
+        many: "ومع ذلك، شُوركت أيضًا %{shared_work_packages_link} مع هذا المستخدم."
+        other: "ومع ذلك، شُوركت أيضًا %{shared_work_packages_link} مع هذا المستخدم."
       remove_project_membership_or_work_package_shares_too: "هل تريد إزالة المستخدم كعضو مباشر فقط (مع إبقاء المشاركات) أم إزالة مشاركات حزم العمل أيضًا؟"
-      remove_work_packages_shared_with_group_too: "المجموعة التي أُزيلت من العضوية ما تزال قادرة على الوصول إلى حزم العمل المشارَكة. هل تريد إزالة المشاركات أيضًا؟"
-      remove_work_packages_shared_with_user_too: "المستخدم الذي أُزيل من العضوية ما يزال قادرًا على الوصول إلى حزم العمل المشارَكة. هل تريد إزالة المشاركات أيضًا؟"
+      remove_work_packages_shared_with_group_too: "لا يزال بإمكان المجموعة الوصول إلى حزم العمل المشتركة معها بعد إلغاء عضويتها. هل تريد إلغاء هذا الوصول أيضًا؟"
+      remove_work_packages_shared_with_user_too: "لا يزال بإمكان المستخدم الوصول إلى حزم العمل المشتركة معه بعد إلغاء عضويته. هل تريد إلغاء هذا الوصول أيضًا؟"
       title: "إزالة العضو"
-      will_not_affect_inherited_shares: "(لن يؤثر هذا في حزم العمل المشارَكة مع مجموعته)."
+      will_not_affect_inherited_shares: "(لن يؤثر ذلك في حزم العمل المشتركة مع مجموعته)."
       will_remove_all_group_access_priveleges: "سيؤدي حذف هذا العضو إلى إزالة جميع صلاحيات وصول المجموعة إلى المشروع. وستبقى المجموعة موجودة كجزء من النسخة."
       will_remove_all_user_access_priveleges: "سيؤدي حذف هذا العضو إلى إزالة جميع صلاحيات وصول المستخدم إلى المشروع. وسيبقى المستخدم موجودًا كجزء من النسخة."
       will_remove_the_groups_role: "سيؤدي هذا إلى إزالة دور المجموعة من هذا المشروع."
       will_remove_the_users_role: "سيؤدي هذا إلى إزالة دور المستخدم من هذا المشروع."
     delete_work_package_shares_dialog:
-      cannot_remove_inherited: "لا يمكن إزالة مشاركات حزم العمل المشارَكة عبر المجموعات."
+      cannot_remove_inherited: "لا يمكن إلغاء صلاحية الوصول إلى حزم العمل التي مُنحت عبر المجموعات."
       cannot_remove_inherited_note_admin_html: "يمكنك إما إلغاء المشاركة مع المجموعة أو إزالة هذا العضو بعينه من المجموعة في %{administration_settings_link}."
       cannot_remove_inherited_note_non_admin: "يمكنك إما إلغاء المشاركة مع المجموعة أو التواصل مع مديرك لإزالة هذا العضو بعينه من المجموعة."
       cannot_remove_inherited_with_role: "مشاركات حزم العمل بدور %{shared_role_name} مشارَكة عبر المجموعات ولا يمكن إزالتها."
-      revoke_all_or_with_role: "هل تريد إلغاء الوصول إلى جميع حزم العمل المشارَكة، أم فقط تلك ذات صلاحيات %{shared_role_name}؟"
+      revoke_all_or_with_role: "هل تريد إلغاء الوصول إلى جميع حزم العمل المشتركة أم إلى الحزم التي مُنحت فيها صلاحيات «%{shared_role_name}» فقط؟"
       shared_with_permission_html:
-        zero: "فقط %{shared_work_packages_link} مشارَكة بصلاحيات %{shared_role_name}."
-        one: "فقط %{shared_work_packages_link} مشارَكة بصلاحيات %{shared_role_name}."
-        two: "فقط %{shared_work_packages_link} مشارَكة بصلاحيات %{shared_role_name}."
-        few: "فقط %{shared_work_packages_link} مشارَكة بصلاحيات %{shared_role_name}."
-        many: "فقط %{shared_work_packages_link} مشارَكة بصلاحيات %{shared_role_name}."
-        other: "فقط %{shared_work_packages_link} مشارَكة بصلاحيات %{shared_role_name}."
+        zero: "اقتصرت المشاركة بصلاحيات «%{shared_role_name}» على %{shared_work_packages_link}."
+        one: "اقتصرت المشاركة بصلاحيات «%{shared_role_name}» على %{shared_work_packages_link}."
+        two: "اقتصرت المشاركة بصلاحيات «%{shared_role_name}» على %{shared_work_packages_link}."
+        few: "اقتصرت المشاركة بصلاحيات «%{shared_role_name}» على %{shared_work_packages_link}."
+        many: "اقتصرت المشاركة بصلاحيات «%{shared_role_name}» على %{shared_work_packages_link}."
+        other: "اقتصرت المشاركة بصلاحيات «%{shared_role_name}» على %{shared_work_packages_link}."
       shared_with_this_group_html:
-        zero: "%{all_shared_work_packages_link} مشارَكة مع هذه المجموعة."
-        one: "%{all_shared_work_packages_link} مشارَكة مع هذه المجموعة."
-        two: "%{all_shared_work_packages_link} مشارَكة مع هذه المجموعة."
-        few: "%{all_shared_work_packages_link} مشارَكة مع هذه المجموعة."
-        many: "%{all_shared_work_packages_link} مشارَكة مع هذه المجموعة."
-        other: "%{all_shared_work_packages_link} مشارَكة مع هذه المجموعة."
+        zero: "شُوركت %{all_shared_work_packages_link} مع هذه المجموعة."
+        one: "شُوركت %{all_shared_work_packages_link} مع هذه المجموعة."
+        two: "شُوركت %{all_shared_work_packages_link} مع هذه المجموعة."
+        few: "شُوركت %{all_shared_work_packages_link} مع هذه المجموعة."
+        many: "شُوركت %{all_shared_work_packages_link} مع هذه المجموعة."
+        other: "شُوركت %{all_shared_work_packages_link} مع هذه المجموعة."
       shared_with_this_user_html:
-        zero: "%{all_shared_work_packages_link} مشارَكة مع هذا المستخدم."
-        one: "%{all_shared_work_packages_link} مشارَكة مع هذا المستخدم."
-        two: "%{all_shared_work_packages_link} مشارَكة مع هذا المستخدم."
-        few: "%{all_shared_work_packages_link} مشارَكة مع هذا المستخدم."
-        many: "%{all_shared_work_packages_link} مشارَكة مع هذا المستخدم."
-        other: "%{all_shared_work_packages_link} مشارَكة مع هذا المستخدم."
+        zero: "شُوركت %{all_shared_work_packages_link} مع هذا المستخدم."
+        one: "شُوركت %{all_shared_work_packages_link} مع هذا المستخدم."
+        two: "شُوركت %{all_shared_work_packages_link} مع هذا المستخدم."
+        few: "شُوركت %{all_shared_work_packages_link} مع هذا المستخدم."
+        many: "شُوركت %{all_shared_work_packages_link} مع هذا المستخدم."
+        other: "شُوركت %{all_shared_work_packages_link} مع هذا المستخدم."
       title: "إلغاء مشاركات حزم العمل"
-      will_not_affect_inherited_shares: "(لن يؤثر هذا في حزم العمل المشارَكة مع مجموعته)."
+      will_not_affect_inherited_shares: "(لن يؤثر هذا في حزم العمل المشتركة مع مجموعته)."
       will_revoke_access_to_all: "سيؤدي هذا الإجراء إلى إلغاء وصولهم إليها جميعًا."
-      will_revoke_directly_granted_access: "سيؤدي هذا الإجراء إلى إلغاء وصولهم إليها جميعًا، باستثناء حزم العمل المشارَكة مع مجموعة."
+      will_revoke_directly_granted_access: "سيؤدي هذا الإجراء إلى إلغاء وصولهم إليها جميعًا، باستثناء حزم العمل المشتركة مع مجموعة."
     filters:
       all_shares: "كل المشاركات"
     index:
@@ -5913,12 +5907,12 @@ ar:
           expiry_label: "تاريخ الانتهاء"
           expiry_never: "بدون انتهاء"
           expiry_preset:
-            zero: "%{count} أيام (%{date})"
-            one: "%{count} يوم (%{date})"
+            zero: "%{count} يوم (%{date})"
+            one: "يوم واحد (%{date})"
             two: "يومان (%{date})"
             few: "%{count} أيام (%{date})"
-            many: "%{count} يوم (%{date})"
-            other: "%{count} أيام (%{date})"
+            many: "%{count} يومًا (%{date})"
+            other: "%{count} يوم (%{date})"
           name_label: "اسم الرمز"
       failed_to_create_token: "فشل إنشاء رمز الوصول: %{error}"
       failed_to_reset_token: "فشل إعادة تعيين رمز الوصول: %{error}"
@@ -6014,7 +6008,7 @@ ar:
     email_reminders:
       daily_reminders:
         add_time: "إضافة وقت"
-        description: "ستستلم هذه التذكيرات فقط عن الإشعارات غير المقروءة وفقط في الساعات التي تحددها. وستُفسَّر الأوقات على أنها بتوقيت UTC حتى تضبط منطقة زمنية لحسابك."
+        description: "ستصلك التذكيرات بالإشعارات غير المقروءة فقط، وفي الأوقات التي تحددها. سيعتمد النظام التوقيت العالمي المنسّق (UTC) إلى أن تختار منطقة زمنية لحسابك."
         enabled: "تفعيل تذكيرات البريد الإلكتروني اليومية"
         remove_time: "إزالة الوقت"
         time_slot_label: "وقت التذكير (UTC)"
@@ -6141,7 +6135,7 @@ ar:
   notice_account_register_done: أُنشئ حسابك بنجاح. لتفعيله، اضغط على الرابط الذي أُرسل إليك بالبريد الإلكتروني.
   notice_account_registered_and_logged_in: "مرحبًا بك! تم تفعيل حسابك وتسجيل دخولك."
   notice_account_unknown_email: مستخدم غير معروف.
-  notice_account_update_failed: تعذّر حفظ إعدادات الحساب. من فضلك ألقِ نظرة على صفحة حسابك.
+  notice_account_update_failed: "تعذّر حفظ إعدادات الحساب. راجع البيانات في صفحة حسابك."
   notice_account_updated: تم تحديث الحساب بنجاح.
   notice_account_wrong_password: كلمة المرور خاطئة
   notice_activation_failed: "تعذر تفعيل الحساب."
@@ -6172,7 +6166,7 @@ ar:
   notice_member_removed: "أُزيل %{user} من المشروع."
   notice_members_added: "أُضيف %{number} مستخدمين إلى المشروع."
   notice_no_principals_found: لم يُعثر على نتائج.
-  notice_not_authorized: غير مسموح لك بالوصول إلى هذه الصفحة.
+  notice_not_authorized: "ليست لديك صلاحية الوصول إلى هذه الصفحة."
   notice_not_authorized_archived_project: المشروع الذي تحاول الوصول إليه تمت أرشفته.
   notice_parent_item_not_found: "القيمة الأم غير موجودة."
   notice_password_confirmation_failed: "كلمة المرور المدخلة غير صحيحة."
@@ -6204,21 +6198,21 @@ ar:
       all: الجميع
       all_title: عرض الكل
       unread: "غير مقروء"
-      unread_title: "إظهار غير المقروء"
+      unread_title: "عرض الإشعارات غير المقروءة"
     menu:
-      by_project: "غير المقروء حسب المشروع"
+      by_project: "الإشعارات غير المقروءة حسب المشروع"
       by_reason: "السبب"
       inbox: "صندوق الوارد"
     query:
       invalid_filter: "عامل تصفية الإشعارات غير صالح"
     reasons:
       assigned: مكلّف
-      dateAlert: "تنبيه تاريخ"
-      mentioned: "ذُكرتَ"
+      dateAlert: "تنبيه بموعد"
+      mentioned: "إشارة إليك"
       reminder: "تذكير"
       responsible: "مسؤول"
       shared: "مشارَك"
-      watched: مُتابَعة
+      watched: "متابِع"
     send_notifications: "إرسال إشعارات عن هذا الإجراء"
     work_packages:
       subject:
@@ -6537,11 +6531,11 @@ ar:
   permission_manage_dashboards: "إدارة لوحات المعلومات"
   permission_manage_forums: إدارة منتديات
   permission_manage_members: إدارة الأعضاء
-  permission_manage_members_explanation: "تنبيه: المستخدمون الحاصلون على هذه الصلاحية يمكنهم إسناد أي دور في المشروع إلى أي عضو، بما في ذلك أدوار بصلاحيات لا يملكونها هم أنفسهم. ويشمل ذلك تغيير أدوارهم هم، مما يتيح للمستخدمين منح أنفسهم صلاحيات إضافية على المشروع.\n"
+  permission_manage_members_explanation: "تنبيه! تتيح هذه الصلاحية للمستخدمين إسناد أي دور في المشروع إلى أي عضو، حتى لو تضمّن صلاحيات لا يملكونها. ويمكنهم أيضًا تغيير أدوارهم لمنح أنفسهم صلاحيات إضافية في المشروع.\n"
   permission_manage_news: إدارة الأخبار
   permission_manage_own_reminders: "إنشاء تذكيراته الخاصة"
   permission_manage_own_working_times: "إدارة أوقات عمله"
-  permission_manage_own_working_times_explanation: "يسمح للمستخدمين بإدارة أوقات عملهم وأيام غير العمل الشخصية.\n"
+  permission_manage_own_working_times_explanation: "تتيح للمستخدمين إدارة أوقات عملهم وأيام عطلتهم الشخصية.\n"
   permission_manage_placeholder_user: "إنشاء المستخدمين المؤقتين وتعديلهم وحذفهم"
   permission_manage_project_activities: إدارة أنشطة المشروع
   permission_manage_project_variants: "إدارة متغيرات الأنواع"
@@ -6560,7 +6554,7 @@ ar:
   permission_manage_work_package_custom_field_values_explanation: "اختيار قيم الحقول المخصصة لحزم العمل المتاحة في المشروع، وإذا كان الحقل المخصص يسمح بذلك، إضافة قيم لا تتوفر إلا في ذلك المشروع.\n"
   permission_manage_work_package_relations: إدارة علاقات حزم العمل
   permission_manage_working_times: "إدارة أوقات عمل جميع المستخدمين"
-  permission_manage_working_times_explanation: "يسمح للمستخدمين بإدارة أوقات عمل جميع المستخدمين، بما فيها أيام غير العمل الشخصية.\n"
+  permission_manage_working_times_explanation: "تتيح إدارة أوقات العمل لجميع المستخدمين، بما فيها أيام عطلتهم الشخصية.\n"
   permission_move_work_packages: "نقل حزم العمل"
   permission_project_identifier_visibility_caution: "تنبيه: المستخدمون الحاصلون على هذه الصلاحية يمكنهم معرفة ما إذا كان معرّف المشروع محجوزًا، حتى في المشاريع التي لا يمكنهم رؤيتها. [اعرف المزيد](project_identifier_visibility_url)"
   permission_save_bcf_queries: "حفظ استعلامات BCF"
@@ -6616,15 +6610,15 @@ ar:
     templated_hint: "مُنشأ تلقائيًا عبر النوع %{type}"
   plugin_openproject_auth_plugins:
     description: "تكامل مزوّدي استراتيجيات OmniAuth للمصادقة في OpenProject."
-    name: إضافات OpenProject Auth
+    name: "إضافات المصادقة في OpenProject"
   plugin_openproject_auth_saml:
     description: يضيف مزوّد OmniAuth SAML إلى OpenProject
     name: OmniAuth SAML / تسجيل الدخول الموحد
   portfolio:
     count:
-      one: "%{count} محفظة"
-      other: "%{count} محافظ"
-      zero: "%{count} محافظ"
+      one: "محفظة واحدة"
+      other: "%{count} محفظة"
+      zero: "لا توجد محافظ"
       two: "محفظتان"
       few: "%{count} محافظ"
       many: "%{count} محفظة"
@@ -6636,12 +6630,12 @@ ar:
         label: "عامل تصفية اسم المحفظة"
         placeholder: "بحث في المحافظ"
       sub_items_html:
-        zero: "<strong>%{count}</strong> عناصر فرعية"
-        one: "<strong>%{count}</strong> عنصر فرعي"
-        two: "<strong></strong> عنصران فرعيان"
-        few: "<strong>%{count}</strong> عناصر فرعية"
-        many: "<strong>%{count}</strong> عنصر فرعي"
-        other: "<strong>%{count}</strong> عناصر فرعية"
+        zero: "عدد العناصر الفرعية <strong>%{count}</strong>"
+        one: "عدد العناصر الفرعية <strong>%{count}</strong>"
+        two: "عدد العناصر الفرعية <strong>%{count}</strong>"
+        few: "عدد العناصر الفرعية <strong>%{count}</strong>"
+        many: "عدد العناصر الفرعية <strong>%{count}</strong>"
+        other: "عدد العناصر الفرعية <strong>%{count}</strong>"
     lists:
       active: "المحافظ النشطة"
       archived: "المحافظ المؤرشفة"
@@ -6653,12 +6647,12 @@ ar:
       priority_color_text: "انقر لتعيين أو تغيير لون هذه الأولوية.\nويمكن استخدامه لإبراز حزم العمل في الجدول.\n"
   program:
     count:
-      one: "%{count} برنامج"
-      other: "%{count} برامج"
-      zero: "%{count} برامج"
+      one: "برنامج واحد"
+      other: "%{count} برنامج"
+      zero: "لا توجد برامج"
       two: "برنامجان"
       few: "%{count} برامج"
-      many: "%{count} برنامج"
+      many: "%{count} برنامجًا"
     filters:
       name: "جزء من برنامج"
   project:
@@ -6668,23 +6662,20 @@ ar:
       confirmation_message: "ستجعل أرشفة هذا المشروع هو وجميع مشاريعه الفرعية غير متاحة لجميع مستخدمي هذه النسخة. ويمكن استعادة المشاريع المؤرشفة."
       title: "أرشفة المشروع"
     count:
-      one: "%{count} مشروع"
-      other: "%{count} مشاريع"
-      zero: "%{count} مشاريع"
+      one: "مشروع واحد"
+      other: "%{count} مشروع"
+      zero: "لا توجد مشاريع"
       two: "مشروعان"
       few: "%{count} مشاريع"
-      many: "%{count} مشروع"
+      many: "%{count} مشروعًا"
     destroy:
       confirmation_message_for_subprojects_html:
-        one: "أنت على وشك حذف جميع البيانات المتعلقة بالمشروع <strong>%{name}</strong> وهذا المشروع الفرعي نهائيًا:\n"
-        other: "أنت على وشك حذف جميع البيانات المتعلقة بالمشروع <strong>%{name}</strong> وهذه المشاريع الفرعية نهائيًا:\n"
-        zero: "أنت على وشك حذف جميع البيانات المتعلقة بالمشروع <strong>%{name}</strong> نهائيًا.\n"
-        two: "أنت على وشك حذف جميع البيانات المتعلقة بالمشروع <strong>%{name}</strong> وهذين المشروعين الفرعيين نهائيًا:
-"
-        few: "أنت على وشك حذف جميع البيانات المتعلقة بالمشروع <strong>%{name}</strong> وهذه المشاريع الفرعية نهائيًا:
-"
-        many: "أنت على وشك حذف جميع البيانات المتعلقة بالمشروع <strong>%{name}</strong> وهذه المشاريع الفرعية نهائيًا:
-"
+        one: "أنت على وشك حذف جميع بيانات المشروع <strong>%{name}</strong> والمشروع الفرعي التالي نهائيًا:\n"
+        other: "أنت على وشك حذف جميع بيانات المشروع <strong>%{name}</strong> والمشاريع الفرعية التالية نهائيًا:\n"
+        zero: "ستُحذف جميع بيانات المشروع <strong>%{name}</strong> نهائيًا.\n"
+        two: "أنت على وشك حذف جميع بيانات المشروع <strong>%{name}</strong> والمشروعين الفرعيين التاليين نهائيًا:\n"
+        few: "أنت على وشك حذف جميع بيانات المشروع <strong>%{name}</strong> والمشاريع الفرعية التالية نهائيًا:\n"
+        many: "أنت على وشك حذف جميع بيانات المشروع <strong>%{name}</strong> والمشاريع الفرعية التالية نهائيًا:\n"
       heading: "حذف هذا المشروع نهائيًا؟"
       title: "حذف المشروع"
     filters:
@@ -6697,7 +6688,7 @@ ar:
       warning_two: لن تعمل الروابط الموجودة إلى المشروع بعد الآن.
     not_available: "المشروع غير متاح"
     template:
-      copying: "يجري إنشاء مشروعك من مشروع القالب المختار. وسيُبلَّغك بالبريد فور توفر المشروع.\n"
+      copying: "جارٍ إنشاء مشروعك باستخدام القالب المحدد. ستتلقى رسالة بريد إلكتروني فور جاهزية المشروع.\n"
       copying_title: "يجري تطبيق القالب"
       make_template: "تعيين كقالب"
       remove_from_templates: "إزالة من القوالب"
@@ -6728,7 +6719,7 @@ ar:
       failed: "فشل حذف المشروع '%{name}'"
       failed_text: "فشل طلب حذف المشروع '%{name}'. وتُرك المشروع مؤرشفًا."
       schedule_failed: "لا يمكن حذف المشروع: %{errors}"
-      scheduled: "جُدول الحذف وسيُنفَّذ في الخلفية. وسيُبلَّغك بالنتيجة."
+      scheduled: "جرت جدولة الحذف، وستُنفَّذ العملية في الخلفية. ستتلقى إشعارًا بالنتيجة."
     index:
       no_results_content_text: إنشاء مشروع جديد
       no_results_title_text: لا توجد مشاريع حاليًا
@@ -6800,12 +6791,12 @@ ar:
         column_types: "يظهر في النوع"
         no_results_title_text: لا تتوفر حاليًا حقول مخصصة.
         project_specific_values_count:
-          zero: "%{count} قيم خاصة بالمشروع"
-          one: "%{count} قيمة خاصة بالمشروع"
+          zero: "%{count} قيمة خاصة بالمشروع"
+          one: "قيمة واحدة خاصة بالمشروع"
           two: "قيمتان خاصتان بالمشروع"
           few: "%{count} قيم خاصة بالمشروع"
           many: "%{count} قيمة خاصة بالمشروع"
-          other: "%{count} قيم خاصة بالمشروع"
+          other: "%{count} قيمة خاصة بالمشروع"
         search_label: "ابحث في الحقول المخصصة"
         values_description: "اختر قيم %{custom_field} التي يمكن لفريقك استخدامها في %{project}. القيم العامة مشارَكة مع مشاريع أخرى ويديرها المدراء. أما القيم الخاصة بالمشروع فهي متاحة في هذا المشروع فقط.\n"
         values_filter: "القيم"
@@ -6906,12 +6897,12 @@ ar:
             new_heading: "الحقول التي ستُضاف"
             nothing_affected: "لا تتأثر أي حقول أو حالات."
             status_count:
-              zero: "%{count} حزم عمل"
-              one: "%{count} حزمة عمل"
+              zero: "لا توجد حزم عمل"
+              one: "حزمة عمل واحدة"
               two: "حزمتا عمل"
               few: "%{count} حزم عمل"
               many: "%{count} حزمة عمل"
-              other: "%{count} حزم عمل"
+              other: "%{count} حزمة عمل"
             table_suffix: "(جدول)"
             value_count:
               zero: "%{count} حزمة عمل لها قيمة"
@@ -6991,12 +6982,12 @@ ar:
       all_read_title: "لا توجد إشعارات غير مقروءة"
       fallback_title: "نشاط جديد في OpenProject"
       group_title:
-        zero: "%{count} تحديثات"
-        one: "%{count} تحديث"
+        zero: "%{count} تحديث"
+        one: "تحديث واحد"
         two: "تحديثان"
         few: "%{count} تحديثات"
-        many: "%{count} تحديث"
-        other: "%{count} تحديثات"
+        many: "%{count} تحديثًا"
+        other: "%{count} تحديث"
       more_title:
         zero: "%{count} حزمة عمل أخرى"
         one: "%{count} حزمة عمل أخرى"
@@ -7059,11 +7050,11 @@ ar:
     add_reaction: "إضافة تفاعل"
     and_others:
       zero: "و%{count} آخر"
-      one: "و%{count} آخر"
-      two: "وآخران"
+      one: "وآخر"
+      two: "واثنان آخران"
       few: "و%{count} آخرين"
-      many: "و%{count} آخر"
-      other: "و%{count} آخرين"
+      many: "و%{count} آخرين"
+      other: "و%{count} آخر"
     and_user: "و%{user}"
     react_with: "تفاعل بـ %{reaction}"
     reaction_by: "%{reaction} بواسطة"
@@ -7148,7 +7139,7 @@ ar:
       automatic_managed_repos_text: "عند تعيين مزوّد هنا، ستحصل المشاريع المنشأة حديثًا تلقائيًا على مستودع مُدار من هذا المزوّد."
     storage:
       not_available: استهلاك تخزين القرص غير متوفر لهذا المستودع.
-      oauth_application_details_html: "لن تكون قيمة سر العميل قابلة للوصول مجددًا بعد إغلاق هذه النافذة. يرجى نسخ هذه القيم إلى إعدادات Nextcloud OpenProject Integration:"
+      oauth_application_details_html: "بعد إغلاق هذه النافذة لن تتمكن من عرض سرّ العميل مجددًا. انسخ هذه القيم إلى إعدادات تكامل OpenProject في Nextcloud:"
       oauth_application_details_link_text: "الذهاب إلى صفحة الإعدادات"
       setup_documentation_details: "إن احتجت مساعدة في تهيئة تخزين ملفات جديد، يرجى مراجعة التوثيق: "
       setup_documentation_details_link_text: "إعداد مخازن الملفات"
@@ -7197,28 +7188,28 @@ ar:
         other: "هذا الدور ما يزال منسوبًا إلى %{count} أعضاء:"
       heading_unused: "هل أنت متأكد من حذف الدور \"%{name}\"؟"
       losing_project_access:
-        one: "من بين هؤلاء المستخدمين، سيفقد %{count} الوصول إلى المشاريع التي كان هذا دورهم الوحيد فيها. هل أنت متأكد من حذف هذا الدور؟"
-        other: "من بين هؤلاء المستخدمين، سيفقد %{count} الوصول إلى المشاريع التي كان هذا دورهم الوحيد فيها. هل أنت متأكد من حذف هذا الدور؟"
-        zero: "لن يفقد أي من هؤلاء المستخدمين الوصول إلى أي من مشاريعهم. هل أنت متأكد من حذف هذا الدور؟"
-        two: "من بين هؤلاء المستخدمين، سيفقد اثنان الوصول إلى المشاريع التي كان هذا دورهما الوحيد فيها. هل أنت متأكد من حذف هذا الدور؟"
-        few: "من بين هؤلاء المستخدمين، سيفقد %{count} الوصول إلى المشاريع التي كان هذا دورهم الوحيد فيها. هل أنت متأكد من حذف هذا الدور؟"
-        many: "من بين هؤلاء المستخدمين، سيفقد %{count} الوصول إلى المشاريع التي كان هذا دورهم الوحيد فيها. هل أنت متأكد من حذف هذا الدور؟"
+        one: "سيفقد مستخدم واحد صلاحية الوصول إلى المشاريع التي لا يملك فيها دورًا آخر. هل تريد حذف هذا الدور؟"
+        other: "سيفقد %{count} مستخدم صلاحية الوصول إلى المشاريع التي لا يملكون فيها دورًا آخر. هل تريد حذف هذا الدور؟"
+        zero: "لن يفقد أيّ من هؤلاء المستخدمين صلاحية الوصول إلى مشاريعه. هل تريد حذف هذا الدور؟"
+        two: "سيفقد مستخدمان صلاحية الوصول إلى المشاريع التي لا يملكان فيها دورًا آخر. هل تريد حذف هذا الدور؟"
+        few: "سيفقد %{count} مستخدمين صلاحية الوصول إلى المشاريع التي لا يملكون فيها دورًا آخر. هل تريد حذف هذا الدور؟"
+        many: "سيفقد %{count} مستخدمًا صلاحية الوصول إلى المشاريع التي لا يملكون فيها دورًا آخر. هل تريد حذف هذا الدور؟"
       show_memberships: "عرض جميع العضويات بهذا الدور"
       summary: "%{users} في %{projects}"
       summary_projects:
-        zero: "%{count} مشاريع"
-        one: "%{count} مشروع"
+        zero: "لا توجد مشاريع"
+        one: "مشروع واحد"
         two: "مشروعان"
         few: "%{count} مشاريع"
-        many: "%{count} مشروع"
-        other: "%{count} مشاريع"
+        many: "%{count} مشروعًا"
+        other: "%{count} مشروع"
       summary_users:
-        zero: "%{count} مستخدمين"
-        one: "%{count} مستخدم"
+        zero: "لا يوجد مستخدمون"
+        one: "مستخدم واحد"
         two: "مستخدمان"
         few: "%{count} مستخدمين"
-        many: "%{count} مستخدم"
-        other: "%{count} مستخدمين"
+        many: "%{count} مستخدمًا"
+        other: "%{count} مستخدم"
       title: "حذف الدور"
     edit:
       default_for_new_projects_warning: "هذا الدور مهيأ كالدور الافتراضي الممنوح للمستخدمين غير المدراء الذين ينشئون مشروعًا. لا تُزل الصلاحيات التالية، وإلا فلن يتمكن منشئو المشاريع من إكمال إعداد مشاريعهم المنشأة حديثًا:"
@@ -7235,12 +7226,12 @@ ar:
       edit_permissions: "تعديل صلاحيات الدور"
       no_permissions: "هذا الدور لا يمنح أي صلاحيات."
       permission_count:
-        zero: "%{count} صلاحيات"
-        one: "%{count} صلاحية"
+        zero: "%{count} صلاحية"
+        one: "صلاحية واحدة"
         two: "صلاحيتان"
         few: "%{count} صلاحيات"
         many: "%{count} صلاحية"
-        other: "%{count} صلاحيات"
+        other: "%{count} صلاحية"
       preview_action: "عرض الصلاحيات"
       preview_aria_label: "عرض صلاحيات %{role}"
       title: "صلاحيات \"%{name}\""
@@ -7511,7 +7502,7 @@ ar:
       enable_subscriptions_text_html: يتيح للمستخدمين الذين لديهم الصلاحيات اللازمة الاشتراك في تقاويم OpenProject والوصول إلى معلومات حزم العمل عبر عميل تقويم خارجي. <strong>ملاحظة:</strong> يرجى قراءة <a href="%{link}" target="_blank">اشتراكات iCalendar</a> لفهم المخاطر الأمنية المحتملة قبل تفعيل هذه الميزة.
     language_name_being_default: "%{language_name} (افتراضية)"
     notifications:
-      delay_minutes_explanation: "يمكن تأخير إرسال البريد الإلكتروني لإتاحة الفرصة للمستخدمين المهيّأ لهم إشعار داخل التطبيق لتأكيد الإشعار داخل التطبيق قبل إرسال البريد. ولن يستلم المستخدمون الذين يقرؤون الإشعار داخل التطبيق بريدًا إلكترونيًا عن الإشعار المقروء أصلًا."
+      delay_minutes_explanation: "يمكنك تأخير إرسال البريد الإلكتروني لمن يتلقّون إشعارات داخل التطبيق، حتى يتسنّى لهم قراءتها أولًا. لن تُرسل رسالة بريد إلكتروني عن أي إشعار قرأه المستخدم في التطبيق قبل موعد الإرسال."
       events_explanation: "يحكم أي الأحداث يُرسَل عنها بريد إلكتروني. وتُستثنى حزم العمل من هذه القائمة لأن إشعاراتها يمكن تهيئتها لكل مستخدم على حدة."
     other: "أخرى"
     passwords: كلمات المرور
@@ -7654,12 +7645,12 @@ ar:
       section_work_week: أسبوع العمل
   sharing:
     count:
-      one: "%{count} مستخدم"
-      other: "%{count} مستخدمين"
-      zero: "%{count} مستخدمين"
+      one: "مستخدم واحد"
+      other: "%{count} مستخدم"
+      zero: "لا يوجد مستخدمون"
       two: "مستخدمان"
       few: "%{count} مستخدمين"
-      many: "%{count} مستخدم"
+      many: "%{count} مستخدمًا"
     denied: "ليس لديك صلاحيات لمشاركة %{entities}."
     filter:
       group: مجموعة
@@ -7738,7 +7729,7 @@ ar:
       status_default_text: "تُعيَّن حزم العمل الجديدة افتراضيًا على هذه الحالة. ولا يمكن أن تكون للقراءة فقط."
       status_excluded_from_totals_text: "حدّد هذا الخيار لاستثناء حزم العمل ذات هذه الحالة من إجماليات العمل\nوالعمل المتبقي ونسبة الإنجاز في التسلسل الهرمي."
       status_percent_complete_text_html: "في [وضع حساب التقدم المبني على الحالة](setting_url)، تُعيَّن نسبة إنجاز حزمة\nالعمل تلقائيًا إلى هذه القيمة عند اختيار هذه الحالة.\nوتُتجاهل في الوضع المبني على العمل."
-      status_readonly_html: "حدّد هذا الخيار لتعليم حزم العمل ذات هذه الحالة كمقروءة فقط.\nلا يمكن تغيير أي خصائص باستثناء الحالة.\n<br>\n<strong>ملاحظة</strong>: ستبقى القيم الموروثة (مثلًا من الفرعيات أو العلاقات) سارية.\n"
+      status_readonly_html: "حدّد هذا الخيار لجعل حزم العمل التي تحمل هذه الحالة متاحة للقراءة فقط.\nلن تتمكن من تعديل أي سمة باستثناء الحالة.\n<br>\n<strong>ملاحظة</strong> تبقى القيم الموروثة سارية، مثل القيم المستمدة من الحزم الفرعية أو العلاقات.\n"
       used_by_workflows:
         zero: "هذه الحالة غير مستخدمة في أي مسار عمل."
         one: "هذه الحالة مستخدمة من مسار عمل واحد."
@@ -7757,12 +7748,12 @@ ar:
       no_results_title_text: لا توجد حالات لحزم العمل حاليًا.
       status_actions: "إجراءات الحالة"
       workflows_count:
-        zero: "%{count} مسارات عمل"
-        one: "%{count} مسار عمل"
+        zero: "%{count} مسار عمل"
+        one: "مسار عمل واحد"
         two: "مسارا عمل"
         few: "%{count} مسارات عمل"
         many: "%{count} مسار عمل"
-        other: "%{count} مسارات عمل"
+        other: "%{count} مسار عمل"
   support:
     array:
       sentence_connector: و
@@ -7850,9 +7841,9 @@ ar:
 
     '
   text_project_identifier_description: "يُسبق معرّف المشروع إلى جميع معرّفات حزم العمل. فإذا كان المعرّف \"PROJ\" مثلًا، سيكون معرّف حزمة العمل \"PROJ-12\" أو \"PROJ-246\"."
-  text_project_identifier_format: "يجب أن يبدأ بحرف لاتيني صغير. يُسمح فقط بالأحرف اللاتينية الصغيرة (a-z) والأرقام والشرطات والشرطات السفلية."
+  text_project_identifier_format: "يجب أن يبدأ المعرّف بحرف لاتيني صغير. يُسمح فقط بالأحرف اللاتينية الصغيرة (a-z) والأرقام والشرطة (-) والشرطة السفلية (_)."
   text_project_identifier_handle_format: "يجب أن يبدأ بحرف ويحتوي فقط على أحرف لاتينية كبيرة وأرقام وشرطات سفلية (بحد أقصى 10 أحرف)."
-  text_project_identifier_info: "يُسمح فقط بالأحرف اللاتينية الصغيرة (a-z) والأرقام والشرطات والشرطات السفلية، ويجب أن يبدأ بحرف صغير."
+  text_project_identifier_info: "يجب أن يبدأ المعرّف بحرف لاتيني صغير. يُسمح فقط بالأحرف اللاتينية الصغيرة (a-z) والأرقام والشرطة (-) والشرطة السفلية (_)."
   text_project_identifier_url_description: "يُضمَّن معرّف المشروع في رابط المشروع."
   text_reassign: 'إعادة إسناد حزمة العمل إلى:'
   text_regexp_multiline: 'يتم تطبيق التعبير النمطي في وضع متعدد الأسطر. على سبيل المثال: ^---\s+'
@@ -8385,7 +8376,7 @@ ar:
     close_warning: تجاهل هذا التحذير.
     message: "قد تواجه أخطاءً وتجربة منخفضة الجودة في هذه الصفحة."
     title: "متصفحك قديم وغير مدعوم."
-    update_message: من فضلك حدّث متصفِّحك.
+    update_message: "يُرجى تحديث المتصفّح."
   user:
     activate: تفعيل
     activate_and_reset_failed_logins: تفعيل وإعادة تعيين محاولات الدخول الفاشلة
@@ -8559,12 +8550,12 @@ ar:
         start_date: "تاريخ البدء"
         work_days: "أيام العمل"
         work_days_count:
-          zero: "%{count} أيام عمل"
-          one: "%{count} يوم عمل"
+          zero: "%{count} يوم عمل"
+          one: "يوم عمل واحد"
           two: "يوما عمل"
           few: "%{count} أيام عمل"
           many: "%{count} يوم عمل"
-          other: "%{count} أيام عمل"
+          other: "%{count} يوم عمل"
         work_hours: "ساعات العمل"
   version_status_closed: مغلق
   version_status_locked: مقفل
@@ -8687,8 +8678,8 @@ ar:
       label_blocked_singular: معيقة بواسطة
       label_blocks_plural: تعيق
       label_blocks_singular: تعيق
-      label_child_plural: "فرعيات"
-      label_child_singular: "فرعية"
+      label_child_plural: "حزم فرعية"
+      label_child_singular: "حزمة فرعية"
       label_closest: "الأقرب"
       label_duplicated_by_plural: مكرر بواسطة
       label_duplicated_by_singular: مكرر بواسطة
@@ -8696,29 +8687,29 @@ ar:
       label_duplicated_singular: مكرر بواسطة
       label_duplicates_plural: يُكرِّر
       label_duplicates_singular: يُكرِّر
-      label_follows_plural: "سابقات (قبل)"
-      label_follows_singular: "سابقة (قبل)"
-      label_includes_plural: مشمولة
-      label_includes_singular: مشمولة
-      label_new_child_created: "أُنشئت حزمة عمل جديدة وأُضيفت كفرعية"
+      label_follows_plural: "حزم سابقة (قبل)"
+      label_follows_singular: "حزمة سابقة (قبل)"
+      label_includes_plural: "تشمل"
+      label_includes_singular: "تشمل"
+      label_new_child_created: "أُنشئت حزمة عمل جديدة وأُضيفت بوصفها حزمة فرعية"
       label_other_relations: "علاقات أخرى"
-      label_parent_plural: "الأم"
-      label_parent_singular: "الأم"
+      label_parent_plural: "الحزمة الأم"
+      label_parent_singular: "الحزمة الأم"
       label_part_of_plural: جزء من
       label_part_of_singular: جزء من
       label_partof_plural: جزء من
       label_partof_singular: جزء من
-      label_precedes_plural: "لاحقات (بعد)"
-      label_precedes_singular: "لاحقة (بعد)"
-      label_relates_plural: المتعلقة ب
-      label_relates_singular: المتعلقة ب
-      label_relates_to_plural: المتعلقة ب
-      label_relates_to_singular: المتعلقة ب
+      label_precedes_plural: "حزم لاحقة (بعد)"
+      label_precedes_singular: "حزمة لاحقة (بعد)"
+      label_relates_plural: "مرتبطة بـ"
+      label_relates_singular: "مرتبطة بـ"
+      label_relates_to_plural: "مرتبطة بـ"
+      label_relates_to_singular: "مرتبطة بـ"
       label_required_plural: "مطلوبة من"
       label_required_singular: "مطلوبة من"
-      label_requires_plural: يتطلب
-      label_requires_singular: يتطلب
-      new_child: إنشاء فرعية جديدة
+      label_requires_plural: "تتطلب"
+      label_requires_singular: "تتطلب"
+      new_child: "إنشاء حزمة عمل فرعية"
       new_child_description: "تنشئ حزمة عمل مرتبطة كعنصر فرعي من حزمة العمل الحالية (الأم)"
       parent: الأم
       parent_description: "يجعل حزمة العمل المرتبطة أمًّا لحزمة العمل الحالية (الفرعية)"
@@ -8737,12 +8728,12 @@ ar:
       could_not_be_deleted: "تعذر حذف حزم العمل التالية:"
       could_not_be_saved: "تعذر حفظ حزم العمل التالية:"
       deletion_successful:
-        zero: "حُذفت %{count} حزمة عمل بنجاح."
-        one: "حُذفت %{count} حزمة عمل بنجاح."
+        zero: "لم تُحذف أي حزمة عمل."
+        one: "حُذفت حزمة عمل واحدة بنجاح."
         two: "حُذفت حزمتا عمل بنجاح."
         few: "حُذفت %{count} حزم عمل بنجاح."
         many: "حُذفت %{count} حزمة عمل بنجاح."
-        other: "حُذفت %{count} حزم عمل بنجاح."
+        other: "حُذفت %{count} حزمة عمل بنجاح."
       descendant: "تابعة للمحددة"
       move_failed: "تعذر نقل حزم العمل."
       none_could_be_saved: "تعذر تحديث أي من حزم العمل الـ %{total}."
@@ -8766,34 +8757,34 @@ ar:
       description_with_visible_descendants: "هل أنت متأكد من حذف حزم العمل المحددة وجميع التوابع المرئية؟"
       heading: "حذف حزم العمل الـ %{count} نهائيًا؟"
       hidden_descendants_only_warning:
-        zero: "يوجد %{count} توابع لا يمكنك رؤيتها. لن تُحذف لكن أي علاقات هرمية ستُزال."
-        one: "يوجد %{count} تابع لا يمكنك رؤيته. لن يُحذف لكن العلاقة ستُزال."
-        two: "يوجد تابعان لا يمكنك رؤيتهما. لن يُحذفا لكن العلاقتان الهرميتان ستُزالان."
-        few: "يوجد %{count} توابع لا يمكنك رؤيتها. لن تُحذف لكن أي علاقات هرمية ستُزال."
-        many: "يوجد %{count} تابع لا يمكنك رؤيته. لن يُحذف لكن أي علاقات هرمية ستُزال."
-        other: "يوجد %{count} توابع لا يمكنك رؤيتها. لن تُحذف لكن أي علاقات هرمية ستُزال."
+        zero: "لا توجد حزم عمل تابعة مخفية."
+        one: "لا تملك صلاحية عرض حزمة عمل تابعة واحدة. ستبقى الحزمة، وسيُزال ارتباطها الهرمي فقط."
+        two: "لا تملك صلاحية عرض حزمتَي عمل تابعتين. ستبقى الحزمتان، وسيُزال ارتباطهما الهرمي فقط."
+        few: "عدد حزم العمل التابعة التي لا يمكنك عرضها هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
+        many: "عدد حزم العمل التابعة التي لا يمكنك عرضها هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
+        other: "عدد حزم العمل التابعة التي لا يمكنك عرضها هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
       hidden_descendants_warning:
-        zero: "ستُزال جميع التوابع المرئية. مع ذلك، يوجد %{count} توابع لا يمكنك رؤيتها. لن تُحذف لكن أي علاقات هرمية ستُزال."
-        one: "ستُزال جميع التوابع المرئية. مع ذلك، يوجد %{count} تابع لا يمكنك رؤيته. لن يُحذف لكن العلاقة ستُزال."
-        two: "ستُزال جميع التوابع المرئية. مع ذلك، يوجد تابعان لا يمكنك رؤيتهما. لن يُحذفا لكن العلاقتان الهرميتان ستُزالان."
-        few: "ستُزال جميع التوابع المرئية. مع ذلك، يوجد %{count} توابع لا يمكنك رؤيتها. لن تُحذف لكن أي علاقات هرمية ستُزال."
-        many: "ستُزال جميع التوابع المرئية. مع ذلك، يوجد %{count} تابع لا يمكنك رؤيته. لن يُحذف لكن أي علاقات هرمية ستُزال."
-        other: "ستُزال جميع التوابع المرئية. مع ذلك، يوجد %{count} توابع لا يمكنك رؤيتها. لن تُحذف لكن أي علاقات هرمية ستُزال."
+        zero: "ستُزال جميع حزم العمل التابعة الظاهرة لك. لا توجد حزم عمل تابعة مخفية."
+        one: "ستُزال جميع حزم العمل التابعة الظاهرة لك. لا تملك صلاحية عرض حزمة عمل تابعة واحدة. ستبقى الحزمة، وسيُزال ارتباطها الهرمي فقط."
+        two: "ستُزال جميع حزم العمل التابعة الظاهرة لك. لا تملك صلاحية عرض حزمتَي عمل تابعتين. ستبقى الحزمتان، وسيُزال ارتباطهما الهرمي فقط."
+        few: "ستُزال جميع حزم العمل التابعة الظاهرة لك. عدد حزم العمل التابعة التي لا يمكنك عرضها هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
+        many: "ستُزال جميع حزم العمل التابعة الظاهرة لك. عدد حزم العمل التابعة التي لا يمكنك عرضها هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
+        other: "ستُزال جميع حزم العمل التابعة الظاهرة لك. عدد حزم العمل التابعة التي لا يمكنك عرضها هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
       title: "حذف %{count} حزم عمل"
       undeletable_descendants_warning:
-        zero: "لا يمكنك حذف %{count} توابع لافتقارك الصلاحيات اللازمة. سيُحتفظ بها لكن أي علاقات هرمية ستُزال."
-        one: "لا يمكنك حذف %{count} تابع لافتقارك الصلاحيات اللازمة. سيُحتفظ به لكن العلاقة الهرمية ستُزال."
-        two: "لا يمكنك حذف تابعين لافتقارك الصلاحيات اللازمة. سيُحتفظ بهما لكن العلاقتان الهرميتان ستُزالان."
-        few: "لا يمكنك حذف %{count} توابع لافتقارك الصلاحيات اللازمة. سيُحتفظ بها لكن أي علاقات هرمية ستُزال."
-        many: "لا يمكنك حذف %{count} تابع لافتقارك الصلاحيات اللازمة. سيُحتفظ به لكن أي علاقات هرمية ستُزال."
-        other: "لا يمكنك حذف %{count} توابع لافتقارك الصلاحيات اللازمة. سيُحتفظ بها لكن أي علاقات هرمية ستُزال."
+        zero: "لا توجد حزم عمل تابعة يتعذّر حذفها."
+        one: "لا تملك صلاحية حذف حزمة عمل تابعة واحدة. ستبقى الحزمة، وسيُزال ارتباطها الهرمي فقط."
+        two: "لا تملك صلاحية حذف حزمتَي عمل تابعتين. ستبقى الحزمتان، وسيُزال ارتباطهما الهرمي فقط."
+        few: "عدد حزم العمل التابعة التي لا تملك صلاحية حذفها هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
+        many: "عدد حزم العمل التابعة التي لا تملك صلاحية حذفها هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
+        other: "عدد حزم العمل التابعة التي لا تملك صلاحية حذفها هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
       undeletable_descendants_warning_html:
-        zero: "لا يمكنك حذف %{count} توابع لافتقارك الصلاحيات اللازمة في %{projects}. سيُحتفظ بها لكن أي علاقات هرمية ستُزال."
-        one: "لا يمكنك حذف %{count} تابع لافتقارك الصلاحيات اللازمة في %{projects}. سيُحتفظ به لكن العلاقة الهرمية ستُزال."
-        two: "لا يمكنك حذف تابعين لافتقارك الصلاحيات اللازمة في %{projects}. سيُحتفظ بهما لكن العلاقتان الهرميتان ستُزالان."
-        few: "لا يمكنك حذف %{count} توابع لافتقارك الصلاحيات اللازمة في %{projects}. سيُحتفظ بها لكن أي علاقات هرمية ستُزال."
-        many: "لا يمكنك حذف %{count} تابع لافتقارك الصلاحيات اللازمة في %{projects}. سيُحتفظ به لكن أي علاقات هرمية ستُزال."
-        other: "لا يمكنك حذف %{count} توابع لافتقارك الصلاحيات اللازمة في %{projects}. سيُحتفظ بها لكن أي علاقات هرمية ستُزال."
+        zero: "لا توجد حزم عمل تابعة يتعذّر حذفها في %{projects}."
+        one: "لا تملك صلاحية حذف حزمة عمل تابعة واحدة في %{projects}. ستبقى الحزمة، وسيُزال ارتباطها الهرمي فقط."
+        two: "لا تملك صلاحية حذف حزمتَي عمل تابعتين في %{projects}. ستبقى الحزمتان، وسيُزال ارتباطهما الهرمي فقط."
+        few: "عدد حزم العمل التابعة التي لا تملك صلاحية حذفها في %{projects} هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
+        many: "عدد حزم العمل التابعة التي لا تملك صلاحية حذفها في %{projects} هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
+        other: "عدد حزم العمل التابعة التي لا تملك صلاحية حذفها في %{projects} هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
     datepicker_modal:
       banner:
         description:
@@ -8823,15 +8814,15 @@ ar:
         aria_label: "تبويبات منتقي التاريخ"
         blankslate:
           children:
-            description: "لا تملك حزمة العمل هذه أي فرعيات."
-            title: "لا توجد فرعيات"
+            description: "لا تتفرّع من حزمة العمل هذه أي حزم أخرى."
+            title: "لا توجد حزم عمل فرعية"
           predecessors:
             description: "لا تملك حزمة العمل هذه أي سابقات."
             title: "لا توجد سابقات"
           successors:
             description: "لا تملك حزمة العمل هذه أي لاحقات."
             title: "لا توجد لاحقات"
-        children: الفرعية
+        children: "الحزم الفرعية"
         dates: التواريخ
         predecessors: "السابقات"
         successors: "اللاحقات"
@@ -8850,34 +8841,34 @@ ar:
       description: "هل أنت متأكد من حذف \"%{name}\"؟"
       heading: "حذف حزمة العمل هذه نهائيًا؟"
       hidden_descendants_only_warning:
-        zero: "لحزمة العمل هذه %{count} توابع لا يمكنك رؤيتها. لن تُحذف لكن العلاقة الهرمية ستُزال."
-        one: "لحزمة العمل هذه %{count} تابع لا يمكنك رؤيته. لن يُحذف لكن العلاقة الهرمية ستُزال."
-        two: "لحزمة العمل هذه تابعان لا يمكنك رؤيتهما. لن يُحذفا لكن العلاقة الهرمية ستُزال."
-        few: "لحزمة العمل هذه %{count} توابع لا يمكنك رؤيتها. لن تُحذف لكن العلاقة الهرمية ستُزال."
-        many: "لحزمة العمل هذه %{count} تابع لا يمكنك رؤيته. لن يُحذف لكن العلاقة الهرمية ستُزال."
-        other: "لحزمة العمل هذه %{count} توابع لا يمكنك رؤيتها. لن تُحذف لكن العلاقة الهرمية ستُزال."
+        zero: "لا توجد حزم عمل تابعة مخفية."
+        one: "لا تملك صلاحية عرض حزمة عمل تابعة واحدة. ستبقى الحزمة، وسيُزال ارتباطها الهرمي فقط."
+        two: "لا تملك صلاحية عرض حزمتَي عمل تابعتين. ستبقى الحزمتان، وسيُزال ارتباطهما الهرمي فقط."
+        few: "عدد حزم العمل التابعة التي لا يمكنك عرضها هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
+        many: "عدد حزم العمل التابعة التي لا يمكنك عرضها هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
+        other: "عدد حزم العمل التابعة التي لا يمكنك عرضها هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
       hidden_descendants_warning:
-        zero: "ستُحذف جميع التوابع المرئية. مع ذلك، لحزمة العمل هذه %{count} توابع لا يمكنك رؤيتها. لن تُحذف لكن العلاقة الهرمية ستُزال."
-        one: "ستُحذف جميع التوابع المرئية. مع ذلك، لحزمة العمل هذه %{count} تابع لا يمكنك رؤيته. لن يُحذف لكن العلاقة الهرمية ستُزال."
-        two: "ستُحذف جميع التوابع المرئية. مع ذلك، لحزمة العمل هذه تابعان لا يمكنك رؤيتهما. لن يُحذفا لكن العلاقة الهرمية ستُزال."
-        few: "ستُحذف جميع التوابع المرئية. مع ذلك، لحزمة العمل هذه %{count} توابع لا يمكنك رؤيتها. لن تُحذف لكن العلاقة الهرمية ستُزال."
-        many: "ستُحذف جميع التوابع المرئية. مع ذلك، لحزمة العمل هذه %{count} تابع لا يمكنك رؤيته. لن يُحذف لكن العلاقة الهرمية ستُزال."
-        other: "ستُحذف جميع التوابع المرئية. مع ذلك، لحزمة العمل هذه %{count} توابع لا يمكنك رؤيتها. لن تُحذف لكن العلاقة الهرمية ستُزال."
+        zero: "ستُحذف جميع حزم العمل التابعة الظاهرة لك. لا توجد حزم عمل تابعة مخفية."
+        one: "ستُحذف جميع حزم العمل التابعة الظاهرة لك. لا تملك صلاحية عرض حزمة عمل تابعة واحدة. ستبقى الحزمة، وسيُزال ارتباطها الهرمي فقط."
+        two: "ستُحذف جميع حزم العمل التابعة الظاهرة لك. لا تملك صلاحية عرض حزمتَي عمل تابعتين. ستبقى الحزمتان، وسيُزال ارتباطهما الهرمي فقط."
+        few: "ستُحذف جميع حزم العمل التابعة الظاهرة لك. عدد حزم العمل التابعة التي لا يمكنك عرضها هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
+        many: "ستُحذف جميع حزم العمل التابعة الظاهرة لك. عدد حزم العمل التابعة التي لا يمكنك عرضها هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
+        other: "ستُحذف جميع حزم العمل التابعة الظاهرة لك. عدد حزم العمل التابعة التي لا يمكنك عرضها هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
       title: "حذف حزمة العمل"
       undeletable_descendants_warning:
-        zero: "لا يمكنك حذف %{count} توابع لافتقارك الصلاحيات اللازمة. سيُحتفظ بها لكن العلاقة الهرمية ستُزال."
-        one: "لا يمكنك حذف %{count} تابع لافتقارك الصلاحيات اللازمة. سيُحتفظ به لكن العلاقة الهرمية ستُزال."
-        two: "لا يمكنك حذف تابعين لافتقارك الصلاحيات اللازمة. سيُحتفظ بهما لكن العلاقة الهرمية ستُزال."
-        few: "لا يمكنك حذف %{count} توابع لافتقارك الصلاحيات اللازمة. سيُحتفظ بها لكن العلاقة الهرمية ستُزال."
-        many: "لا يمكنك حذف %{count} تابع لافتقارك الصلاحيات اللازمة. سيُحتفظ به لكن العلاقة الهرمية ستُزال."
-        other: "لا يمكنك حذف %{count} توابع لافتقارك الصلاحيات اللازمة. سيُحتفظ بها لكن أي علاقات هرمية ستُزال."
+        zero: "لا توجد حزم عمل تابعة يتعذّر حذفها."
+        one: "لا تملك صلاحية حذف حزمة عمل تابعة واحدة. ستبقى الحزمة، وسيُزال ارتباطها الهرمي فقط."
+        two: "لا تملك صلاحية حذف حزمتَي عمل تابعتين. ستبقى الحزمتان، وسيُزال ارتباطهما الهرمي فقط."
+        few: "عدد حزم العمل التابعة التي لا تملك صلاحية حذفها هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
+        many: "عدد حزم العمل التابعة التي لا تملك صلاحية حذفها هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
+        other: "عدد حزم العمل التابعة التي لا تملك صلاحية حذفها هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
       undeletable_descendants_warning_html:
-        zero: "لا يمكنك حذف %{count} توابع لافتقارك الصلاحيات اللازمة في %{projects}. سيُحتفظ بها لكن أي علاقات هرمية ستُزال."
-        one: "لا يمكنك حذف %{count} تابع لافتقارك الصلاحيات اللازمة في %{projects}. سيُحتفظ به لكن العلاقة الهرمية ستُزال."
-        two: "لا يمكنك حذف تابعين لافتقارك الصلاحيات اللازمة في %{projects}. سيُحتفظ بهما لكن العلاقة الهرمية ستُزال."
-        few: "لا يمكنك حذف %{count} توابع لافتقارك الصلاحيات اللازمة في %{projects}. سيُحتفظ بها لكن أي علاقات هرمية ستُزال."
-        many: "لا يمكنك حذف %{count} تابع لافتقارك الصلاحيات اللازمة في %{projects}. سيُحتفظ به لكن العلاقة الهرمية ستُزال."
-        other: "لا يمكنك حذف %{count} توابع لافتقارك الصلاحيات اللازمة في %{projects}. سيُحتفظ بها لكن أي علاقات هرمية ستُزال."
+        zero: "لا توجد حزم عمل تابعة يتعذّر حذفها في %{projects}."
+        one: "لا تملك صلاحية حذف حزمة عمل تابعة واحدة في %{projects}. ستبقى الحزمة، وسيُزال ارتباطها الهرمي فقط."
+        two: "لا تملك صلاحية حذف حزمتَي عمل تابعتين في %{projects}. ستبقى الحزمتان، وسيُزال ارتباطهما الهرمي فقط."
+        few: "عدد حزم العمل التابعة التي لا تملك صلاحية حذفها في %{projects} هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
+        many: "عدد حزم العمل التابعة التي لا تملك صلاحية حذفها في %{projects} هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
+        other: "عدد حزم العمل التابعة التي لا تملك صلاحية حذفها في %{projects} هو %{count}. ستبقى هذه الحزم، وستُزال روابطها الهرمية فقط."
     import:
       check_file: "فحص الملف"
       checking_file: "يجري فحص %{filename}"
@@ -8997,12 +8988,12 @@ ar:
           title: "أُنشئت %{work_packages}"
         problems:
           all:
-            zero: "%{count} مشكلات، تظهر كلها."
+            zero: "لم تُرصد أي مشكلات."
             one: "مشكلة واحدة."
-            two: "مشكلتان."
-            few: "%{count} مشكلات، تظهر كلها."
-            many: "مشكلة واحدة."
-            other: "%{count} مشكلات، تظهر كلها."
+            two: "رُصدت مشكلتان، وتظهر كلتاهما هنا."
+            few: "رُصدت %{count} مشكلات، وتظهر جميعها هنا."
+            many: "رُصدت %{count} مشكلة، وتظهر جميعها هنا."
+            other: "رُصدت %{count} مشكلة، وتظهر جميعها هنا."
           capped: "%{count} مشكلات، تظهر أول %{shown} منها. نزّل القائمة لعرضها جميعًا."
           heading: "المشكلات"
         rows_rejected:
@@ -9018,19 +9009,19 @@ ar:
           row: "السطر"
           value: "القيمة"
         x_lines:
-          zero: "%{count} أسطر"
+          zero: "لا توجد أسطر"
           one: "سطر واحد"
           two: "سطران"
           few: "%{count} أسطر"
-          many: "سطر واحد"
-          other: "%{count} أسطر"
+          many: "%{count} سطرًا"
+          other: "%{count} سطر"
         x_problems:
-          zero: "%{count} مشكلات"
-          one: "مشكلة %{count}"
+          zero: "لا توجد مشكلات"
+          one: "مشكلة واحدة"
           two: "مشكلتان"
           few: "%{count} مشكلات"
-          many: "مشكلة %{count}"
-          other: "%{count} مشكلات"
+          many: "%{count} مشكلة"
+          other: "%{count} مشكلة"
       run_failed: "لم تكتمل هذه العملية، ولم يُنشأ شيء. ارفع الملف مجددًا."
       running_note: "تعمل هذه العملية في الخلفية. يرجى عدم إغلاق الصفحة."
       title: "استيراد حزم العمل"
@@ -9062,11 +9053,11 @@ ar:
           no_results_title_text: لا توجد حاليًا إصدارات.
     x_descendants:
       zero: "%{count} حزمة عمل تابعة"
-      one: "%{count} حزمة عمل تابعة"
+      one: "حزمة عمل تابعة واحدة"
       two: "حزمتا عمل تابعتان"
       few: "%{count} حزم عمل تابعة"
       many: "%{count} حزمة عمل تابعة"
-      other: "%{count} حزم عمل تابعة"
+      other: "%{count} حزمة عمل تابعة"
   workflows:
     change:
       confirm:
@@ -9095,12 +9086,12 @@ ar:
             other: "نُسخ مسار العمل بنجاح إلى %{count} أدوار."
     delete:
       body_in_use:
-        zero: "مسار العمل هذا مستخدم حاليًا من نوع أو متغير %{count}. يرجى اختيار مسار عمل جديد ليحل محله."
-        one: "مسار العمل هذا مستخدم حاليًا من نوع أو متغير %{count}. يرجى اختيار مسار عمل جديد ليحل محله."
-        two: "مسار العمل هذا مستخدم حاليًا من نوعين أو متغيرين. يرجى اختيار مسار عمل جديد ليحل محله."
-        few: "مسار العمل هذا مستخدم حاليًا من %{count} أنواع ومتغيرات. يرجى اختيار مسار عمل جديد ليحل محله."
-        many: "مسار العمل هذا مستخدم حاليًا من %{count} نوع أو متغير. يرجى اختيار مسار عمل جديد ليحل محله."
-        other: "مسار العمل هذا مستخدم حاليًا من %{count} أنواع ومتغيرات. يرجى اختيار مسار عمل جديد ليحل محله."
+        zero: "لا يستخدم أي نوع أو متغيّر مسار العمل هذا حاليًا."
+        one: "يستخدم نوع أو متغيّر واحد مسار العمل هذا. اختر مسار عمل بديلًا."
+        two: "عدد الأنواع والمتغيرات التي تستخدم مسار العمل هذا حاليًا هو %{count}. اختر مسار عمل بديلًا."
+        few: "عدد الأنواع والمتغيرات التي تستخدم مسار العمل هذا حاليًا هو %{count}. اختر مسار عمل بديلًا."
+        many: "عدد الأنواع والمتغيرات التي تستخدم مسار العمل هذا حاليًا هو %{count}. اختر مسار عمل بديلًا."
+        other: "عدد الأنواع والمتغيرات التي تستخدم مسار العمل هذا حاليًا هو %{count}. اختر مسار عمل بديلًا."
       body_not_in_use: "سيُحذف مسار العمل هذا نهائيًا. هذا الإجراء لا يمكن التراجع عنه."
       button: "حذف مسار العمل"
       confirmation_checkbox_label: "أدرك أن هذا الإجراء لا يمكن التراجع عنه."
@@ -9153,36 +9144,36 @@ ar:
         name_placeholder: "تصفية باسم مسار العمل أو وصفه…"
         projects_placeholder: "تصفية المشاريع…"
       projects_count:
-        zero: "%{count} مشاريع"
-        one: "%{count} مشروع"
+        zero: "لا توجد مشاريع"
+        one: "مشروع واحد"
         two: "مشروعان"
         few: "%{count} مشاريع"
-        many: "%{count} مشروع"
-        other: "%{count} مشاريع"
+        many: "%{count} مشروعًا"
+        other: "%{count} مشروع"
       roles_count:
-        zero: "%{count} أدوار"
-        one: "%{count} دور"
+        zero: "%{count} دور"
+        one: "دور واحد"
         two: "دوران"
         few: "%{count} أدوار"
-        many: "%{count} دور"
-        other: "%{count} أدوار"
+        many: "%{count} دورًا"
+        other: "%{count} دور"
       type_filter:
         label: "تصفية باسم النوع…"
       types_and_variants_count: "%{types} (بما فيها %{variants})"
       types_count:
-        zero: "%{count} أنواع"
-        one: "%{count} نوع"
+        zero: "%{count} نوع"
+        one: "نوع واحد"
         two: "نوعان"
         few: "%{count} أنواع"
-        many: "%{count} نوع"
-        other: "%{count} أنواع"
+        many: "%{count} نوعًا"
+        other: "%{count} نوع"
       variants_count:
-        zero: "%{count} متغيرات"
-        one: "%{count} متغير"
-        two: "متغيران"
-        few: "%{count} متغيرات"
-        many: "%{count} متغير"
-        other: "%{count} متغيرات"
+        zero: "%{count} متغيّر"
+        one: "متغيّر واحد"
+        two: "متغيّران"
+        few: "%{count} متغيّرات"
+        many: "%{count} متغيّرًا"
+        other: "%{count} متغيّر"
     name:
       fallback: "مسار عمل"
       implicit: "مسار عمل %{name}"
@@ -9213,19 +9204,19 @@ ar:
         variants: "المتغيرات"
       unused: "لا يستخدم أي نوع أو متغير مسار العمل هذا بعد."
       used_by_types:
-        zero: "مسار العمل هذا مستخدم من نوع %{count}. وتنطبق التغييرات عليه."
-        one: "مسار العمل هذا مستخدم من نوع %{count}. وتنطبق التغييرات عليه."
-        two: "مسار العمل هذا مستخدم من نوعين. وتنطبق التغييرات عليهما."
-        few: "مسار العمل هذا مستخدم من %{count} أنواع. وتنطبق التغييرات عليها جميعًا."
-        many: "مسار العمل هذا مستخدم من %{count} نوع. وتنطبق التغييرات عليها جميعًا."
-        other: "مسار العمل هذا مستخدم من %{count} أنواع. وتنطبق التغييرات عليها جميعًا."
+        zero: "لا يستخدم أي نوع مسار العمل هذا حاليًا."
+        one: "يستخدم نوع واحد مسار العمل هذا. ستسري التغييرات عليه."
+        two: "عدد الأنواع التي تستخدم مسار العمل هذا حاليًا هو %{count}. ستسري التغييرات عليها جميعًا."
+        few: "عدد الأنواع التي تستخدم مسار العمل هذا حاليًا هو %{count}. ستسري التغييرات عليها جميعًا."
+        many: "عدد الأنواع التي تستخدم مسار العمل هذا حاليًا هو %{count}. ستسري التغييرات عليها جميعًا."
+        other: "عدد الأنواع التي تستخدم مسار العمل هذا حاليًا هو %{count}. ستسري التغييرات عليها جميعًا."
       used_by_variants:
-        zero: "مسار العمل هذا مستخدم من نوع أو متغير %{count}. وتنطبق التغييرات عليه."
-        one: "مسار العمل هذا مستخدم من نوع أو متغير %{count}. وتنطبق التغييرات عليه."
-        two: "مسار العمل هذا مستخدم من نوعين أو متغيرين. وتنطبق التغييرات عليهما."
-        few: "مسار العمل هذا مستخدم من %{count} أنواع ومتغيرات. وتنطبق التغييرات عليها جميعًا."
-        many: "مسار العمل هذا مستخدم من %{count} نوع أو متغير. وتنطبق التغييرات عليها جميعًا."
-        other: "مسار العمل هذا مستخدم من %{count} أنواع ومتغيرات. وتنطبق التغييرات عليها جميعًا."
+        zero: "لا يستخدم أي نوع أو متغيّر مسار العمل هذا حاليًا."
+        one: "يستخدم نوع أو متغيّر واحد مسار العمل هذا. ستسري التغييرات عليه."
+        two: "عدد الأنواع والمتغيرات التي تستخدم مسار العمل هذا حاليًا هو %{count}. ستسري التغييرات عليها جميعًا."
+        few: "عدد الأنواع والمتغيرات التي تستخدم مسار العمل هذا حاليًا هو %{count}. ستسري التغييرات عليها جميعًا."
+        many: "عدد الأنواع والمتغيرات التي تستخدم مسار العمل هذا حاليًا هو %{count}. ستسري التغييرات عليها جميعًا."
+        other: "عدد الأنواع والمتغيرات التي تستخدم مسار العمل هذا حاليًا هو %{count}. ستسري التغييرات عليها جميعًا."
     wizard:
       choice:
         existing:
@@ -9240,18 +9231,18 @@ ar:
       confirm_button: "حفظ وإعادة الجدولة"
       description: "قد يؤثر تغيير أيام الأسبوع التي تُعد أيام عمل أو غير عمل في أيام البدء والانتهاء لجميع حزم العمل ودورات الحياة في كل مشاريع هذه النسخة.\n"
       heading: "تغيير أيام العمل؟"
-      removed_title: "ستزيل الأيام التالية من قائمة أيام غير العمل:"
+      removed_title: "ستُزال الأيام التالية من قائمة العطلات:"
       title: "تغيير أيام العمل"
-      warning: "قد تستغرق التغييرات بعض الوقت لتسري. وسيُبلَّغك عند تحديث جميع حزم العمل ودورات حياة المشاريع ذات الصلة.\n"
+      warning: "قد يستغرق تطبيق التغييرات بعض الوقت. ستتلقى إشعارًا عند اكتمال تحديث جميع حزم العمل ودورات حياة المشاريع المعنية.\n"
     info: "تُتخطى الأيام غير المختارة عند جدولة حزم العمل ودورات حياة المشاريع (ولا تُحتسب في عدد الأيام). ويمكن تجاوزها على مستوى حزمة العمل.\n"
     instance_wide_info: "تُعد التواريخ المضافة إلى القائمة أدناه غير عمل وتُتخطى عند جدولة حزم العمل.\n"
     journal_note:
       changed: "_**أيام العمل** تغيرت (%{changes})._"
       dates:
-        non_working: "أصبح %{date} يومَ غير عمل"
+        non_working: "أصبح %{date} يوم عطلة"
         working: "أصبح %{date} يومَ عمل"
       days:
-        non_working: "أصبح %{day} يومَ غير عمل"
+        non_working: "أصبح %{day} يوم عطلة"
         working: "أصبح %{day} يومَ عمل"
-    warning: "قد يؤثر تغيير أيام الأسبوع التي تُعد أيام عمل أو غير عمل في أيام البدء والانتهاء لجميع حزم العمل ودورات الحياة في كل مشاريع هذه النسخة.\n"
+    warning: "قد يؤثر تغيير أيام العمل والعطلات الأسبوعية في مواعيد بدء حزم العمل ودورات الحياة وانتهائها في جميع مشاريع هذه المنصّة.\n"
   you: "أنت"

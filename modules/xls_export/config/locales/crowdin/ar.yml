@@ -8,7 +8,7 @@ ar:
       xls_with_relations: XLS مع العلاقات
   export_to_excel: تصدير XLS
   plugin_openproject_xls_export:
-    description: "تصدير قوائم حزم العمل كجداول Excel (.xls)."
+    description: "تصدير قوائم حزم العمل إلى جداول بيانات Excel بصيغة ‎.xls‎."
     name: تصدير OpenProject إلى ملف XLS
   print_with_description: معاينة الطباعة مع الوصف
   sentence_separator_or: أو

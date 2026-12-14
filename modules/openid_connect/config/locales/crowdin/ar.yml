@@ -147,8 +147,8 @@ ar:
       metadata_none: "ليس لدي هذه المعلومات"
       metadata_url: "لدي رابط نقطة نهاية اكتشاف"
   plugin_openproject_openid_connect:
-    description: يضيف مزوّدي استراتيجية OmniAuth OpenID Connect إلى OpenProject.
-    name: "OpenProject OpenID Connect"
+    description: "تتيح إضافة موفّري تسجيل الدخول عبر OpenID Connect إلى OpenProject باستخدام OmniAuth."
+    name: "تكامل OpenProject مع OpenID Connect"
   provider:
     delete_warning:
       delete_result_1: "إزالة المزوّد من قائمة المزوّدين المتاحين."

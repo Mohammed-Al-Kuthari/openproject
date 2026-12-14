@@ -91,5 +91,5 @@ ar:
       singular: "مزامنة قسم LDAP"
       synchronization_started: "بدأت المزامنة في الخلفية. ستظهر الأقسام بمجرد اكتمالها."
   plugin_openproject_ldap_departments:
-    description: "مزامنة الوحدات التنظيمية في LDAP إلى أقسام OpenProject."
-    name: "OpenProject LDAP departments"
+    description: "تزامن هذه الإضافة الوحدات التنظيمية في LDAP مع أقسام OpenProject."
+    name: "أقسام LDAP في OpenProject"

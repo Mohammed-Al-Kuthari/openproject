@@ -15,26 +15,26 @@ ar:
         url: "رابط الحمولة"
     models:
       webhooks/log:
-        zero: "سجلات Webhook"
-        one: "سجل Webhook"
-        two: "سجلا Webhook"
-        few: "سجلات Webhook"
-        many: "سجل Webhook"
-        other: "سجل Webhook"
+        zero: "سجلات إشعارات الويب"
+        one: "سجل إشعارات الويب"
+        two: "سجلّا إشعارات الويب"
+        few: "سجلات إشعارات الويب"
+        many: "سجلات إشعارات الويب"
+        other: "سجلات إشعارات الويب"
       webhooks/webhook:
-        zero: "Webhooks"
-        one: "Webhook"
-        two: "Webhook"
-        few: "Webhooks"
-        many: "Webhook"
-        other: "Webhook"
+        zero: "إشعارات الويب (Webhooks)"
+        one: "إشعار ويب (Webhook)"
+        two: "إشعارا ويب (Webhooks)"
+        few: "إشعارات الويب (Webhooks)"
+        many: "إشعارات الويب (Webhooks)"
+        other: "إشعارات الويب (Webhooks)"
   plugin_openproject_webhooks:
-    description: "يوفر واجهة برمجة تطبيقات إضافية لدعم webhooks في OpenProject من أجل تكامل أفضل مع الأطراف الخارجية."
-    name: "OpenProject Webhooks"
+    description: "تتيح هذه الإضافة ربط OpenProject بخدمات خارجية عبر واجهة برمجة تطبيقات تدعم إشعارات الويب (Webhooks)."
+    name: "إشعارات الويب (Webhooks) في OpenProject"
   webhooks:
     outgoing:
       deliveries:
-        no_results_table: "لم تُجر أي عمليات تسليم لهذا Webhook في الأيام الماضية."
+        no_results_table: "لم تُرسَل أي بيانات عبر إشعار الويب هذا خلال الأيام الماضية."
         time: "وقت التسليم"
         title: "عمليات التسليم الأخيرة"
       events:
@@ -42,42 +42,42 @@ ar:
         created: تم إنشاؤه
         internal_comment: "تعليق داخلي"
         updated: محدث
-      explanation_html: "عند وقوع حدث مثل إنشاء حزمة عمل أو تحديث مشروع، سيرسل OpenProject طلب POST إلى نقاط النهاية المهيأة. غالبًا ما يُرسل الحدث بعد انقضاء [فترة التجميع المهيأة](aggregation_path).\n"
+      explanation_html: "عند وقوع حدث، مثل إنشاء حزمة عمل أو تحديث مشروع، يرسل OpenProject طلب POST إلى عناوين الويب المحددة. عادةً ما يرسل النظام بيانات الحدث بعد انتهاء [فترة التجميع المحددة](aggregation_path).\n"
       form:
-        apiv3_doc_url: "لمزيد من المعلومات، راجع توثيق API"
+        apiv3_doc_url: "لمزيد من المعلومات، راجع دليل واجهة برمجة التطبيقات (API)"
         description:
-          placeholder: "وصف اختياري للـ webhook."
+          placeholder: "وصف اختياري لإشعار الويب."
         enabled:
-          description: "عند تحديده، سينطلق الـ webhook عند الأحداث المحددة. ألغِ التحديد لتعطيل الـ webhook.\n"
+          description: "حدّد هذا الخيار لإرسال إشعار ويب عند وقوع الأحداث التي تختارها. ألغِ تحديده لإيقاف الإشعار.\n"
         events:
           title: "الأحداث المفعلة"
-        introduction: "أرسل طلب POST إلى رابط الحمولة أدناه لأي حدث في المشروع الذي اشتركت فيه. ستكون الحمولة مطابقة لتمثيل APIv3 للكائن المعدَّل.\n"
+        introduction: "أرسل طلب POST إلى العنوان أدناه عند وقوع أي حدث اشتركت فيه ضمن المشروع. ستتبع البيانات المرسلة تنسيق الكائن المُعدّل في الإصدار الثالث من واجهة برمجة التطبيقات (APIv3).\n"
         project_ids:
           all: "جميع المشاريع"
-          description: "اختر المشاريع التي يجب أن يُنفَّذ لها هذا الـ webhook."
+          description: "اختر المشاريع التي تريد تفعيل إشعار الويب لها."
           selected: "المشاريع المحددة فقط"
           title: "المشاريع المفعّلة"
         secret:
-          description: "إذا عُيّن، تُستخدم قيمة السر هذه من OpenProject لتوقيع حمولة الـ webhook.\n"
+          description: "إذا أدخلت قيمة سرية، فسيستخدمها OpenProject لتوقيع البيانات المرسلة مع إشعار الويب.\n"
         selected_project_ids:
           title: "المشاريع المحددة"
-      label_add_new: "إضافة webhook جديد"
-      label_edit: "تعديل webhook"
+      label_add_new: "إضافة إشعار ويب جديد"
+      label_edit: "تعديل إشعار الويب"
       label_x_events:
-        one: "%{count} حدث"
-        other: "%{count} أحداث"
-        zero: "لا أحداث"
+        one: "حدث واحد"
+        other: "%{count} حدث"
+        zero: "لا توجد أحداث"
         two: "حدثان"
         few: "%{count} أحداث"
-        many: "%{count} حدث"
-      no_results_table: "لم تُعرّف أي webhooks بعد."
+        many: "%{count} حدثًا"
+      no_results_table: "لم تُضَف أي إشعارات ويب بعد."
       status:
-        disabled: "الـ webhook معطل"
-        disabled_text: "اضغط زر التعديل لتفعيل الـ webhook."
-        enabled: "الـ webhook مفعل"
-        enabled_text: "سيرسل الـ webhook حمولات للأحداث المعرّفة أدناه."
-    plural: "Webhooks"
+        disabled: "إشعار الويب معطّل"
+        disabled_text: "اضغط على زر التعديل لتفعيل إشعار الويب."
+        enabled: "إشعار الويب مفعّل"
+        enabled_text: "سيرسل إشعار الويب بيانات الأحداث المحددة أدناه."
+    plural: "إشعارات الويب (Webhooks)"
     resources:
       time_entry:
         name: "قيد الوقت"
-    singular: "Webhook"
+    singular: "إشعار ويب (Webhook)"

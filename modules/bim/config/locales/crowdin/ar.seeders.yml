@@ -18,7 +18,7 @@ ar:
         item_0:
           name: جديد
         item_1:
-          name: بصدد الإنجاز
+          name: "قيد التنفيذ"
         item_2:
           name: تم الحل
         item_3:
@@ -55,7 +55,7 @@ ar:
               group_name: الفرعية
       groups:
         item_0:
-          name: null
+          name: "المهندسون المعماريون"
         item_1:
           name: منسقو BIM
         item_2:
@@ -841,7 +841,7 @@ ar:
             item_0: الفئة 1 (يمكن تغييرها من إعدادات المشروع)
           queries:
             item_0:
-              name: مشاكل
+              name: "قضايا"
             item_1:
               name: التعارضات
             item_2:

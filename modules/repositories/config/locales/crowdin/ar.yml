@@ -56,7 +56,7 @@ ar:
         title: "إعادة توليد سر Webhook"
       sections:
         general_information: "معلومات عامة"
-        webhook: "Webhook"
+        webhook: "إشعار ويب (Webhook)"
       steps:
         general_information:
           edit: "تعديل تهيئة المزوّد"

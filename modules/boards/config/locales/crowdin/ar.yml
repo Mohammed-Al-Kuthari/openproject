@@ -50,6 +50,6 @@ ar:
   permission_manage_board_views: إدارة اللوحات
   permission_show_board_views: "عرض اللوحات"
   plugin_openproject_boards:
-    description: "يوفر طرق عرض اللوحات."
-    name: "OpenProject Boards"
+    description: "تتيح عرض العمل على لوحات."
+    name: "لوحات OpenProject"
   project_module_board_view: اللوحات

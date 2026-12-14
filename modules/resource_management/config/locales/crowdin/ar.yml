@@ -82,8 +82,8 @@ ar:
         one: "قائمة حزم العمل"
         two: "قائمتا حزم العمل"
         few: "قوائم حزم العمل"
-        many: "قائمة حزم عمل"
-        other: "قائمة حزم عمل"
+        many: "قوائم حزم العمل"
+        other: "قوائم حزم العمل"
       resource_work_package_timeline:
         zero: "الجداول الزمنية لحزم العمل"
         one: "جدول زمني لحزم العمل"
@@ -116,8 +116,8 @@ ar:
   permission_view_resource_planners: "عرض مخططات الموارد"
   permission_view_resource_planners_explanation: "يسمح للمستخدمين بالوصول إلى مخططات الموارد. ويسمح لهم بإنشاء مخططات الموارد الخاصة بهم وإدارتها وعرض مخططات الموارد العامة. لا يسمح للمستخدمين بعرض مخططات الموارد التي أنشأها مستخدمون آخرون ولم يشاركوها علنًا."
   plugin_openproject_resource_management:
-    description: "يوفر إدارة الموارد وتخطيط السعة."
-    name: "OpenProject Resource Management"
+    description: "تتيح إدارة الموارد وتخطيط الطاقة الاستيعابية."
+    name: "إدارة الموارد في OpenProject"
   project_module_resource_management: "إدارة الموارد"
   resource_management:
     action:
@@ -319,8 +319,8 @@ ar:
       allocated_members:
         additional: "+%{count}"
         other_users:
-          zero: "%{count} مستخدمين"
-          one: "%{count} مستخدم"
+          zero: "لا يوجد مستخدمون"
+          one: "مستخدم واحد"
           two: "مستخدمان"
           few: "%{count} مستخدمين"
           many: "%{count} مستخدمًا"

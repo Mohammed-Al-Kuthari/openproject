@@ -85,8 +85,8 @@ ar:
   permission_introspection: "قراءة إصدار نواة OpenProject قيد التشغيل وبصمة البناء SHA"
   permission_show_github_content: عرض محتوى GitHub
   plugin_openproject_github_integration:
-    description: "يدمج OpenProject وGitHub لمسار عمل أفضل"
-    name: "OpenProject GitHub Integration"
+    description: "يربط OpenProject بمنصة GitHub لتسهيل سير العمل."
+    name: "تكامل OpenProject مع GitHub"
   project_module_github: "GitHub"
   text_deploy_target_api_key_info: "[مفتاح API](docs_url) في OpenProject يعود لمستخدم لديه صلاحية الفحص الذاتي العام.\n"
   text_deploy_target_type_info: 'حاليًا، لا ندعم سوى OpenProject نفسه.

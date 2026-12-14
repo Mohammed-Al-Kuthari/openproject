@@ -4,7 +4,7 @@ ar:
     attributes:
       grids/grid:
         column_count: عدد الأعمدة
-        page: 'الصفحة '
+        page: "الصفحة"
         row_count: عدد الصفوف
         scope: النطاق
         widgets: الأدوات

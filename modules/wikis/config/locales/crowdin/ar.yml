@@ -97,8 +97,8 @@ ar:
             run_checks: "تشغيل الفحوصات الآن"
           last_check: "آخر فحص: %{datetime}"
           no_health_report: "لا يوجد تقرير متاح"
-          no_health_report_description: "شغّل الفحوصات الآن للحصول على تقرير الحالة الصحية الكامل لمزوّد الويكي هذا."
-          title: "التقرير الصحي"
+          no_health_report_description: "شغّل الفحوصات الآن للحصول على تقرير الحالة الكامل لمزوّد الويكي هذا."
+          title: "تقرير الحالة"
       internal_provider_form:
         checkbox_caption: "السماح للمشاريع باستخدام ويكي المشاريع إلى جانب مزوّدي الويكي الخارجيين"
         checkbox_label: "تفعيل ويكي مشاريع OpenProject"
@@ -120,9 +120,9 @@ ar:
       side_panel:
         health_status_component:
           last_check: "آخر فحص: %{datetime}"
-          open_report: "فتح تقرير الحالة الصحية الكامل"
+          open_report: "فتح تقرير الحالة الكامل"
           run_checks: "تشغيل الفحوصات الآن"
-          title: "تقرير الحالة الصحية"
+          title: "تقرير الحالة"
       wiki_provider_list_component:
         label_creation_time: "أُنشئ"
         label_name: "الاسم"
@@ -208,8 +208,8 @@ ar:
         all: "جميع صفحات الويكي"
         main: "صفحات الويكي الرئيسية"
       sub_pages_count:
-        zero: "%{count} صفحات فرعية"
-        one: "%{count} صفحة فرعية"
+        zero: "لا توجد صفحات فرعية"
+        one: "صفحة فرعية واحدة"
         two: "صفحتان فرعيتان"
         few: "%{count} صفحات فرعية"
         many: "%{count} صفحة فرعية"

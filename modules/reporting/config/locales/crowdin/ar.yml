@@ -88,7 +88,7 @@ ar:
   label_filters: عامل التصفية
   label_greater: "أكبر من"
   label_group_by: "تجميع حسب"
-  label_group_by_add: "إضافة تجميع حسب سمة"
+  label_group_by_add: "إضافة سمة للتجميع"
   label_inactive: "«غير نشط»"
   label_is_not_project_with_subprojects: لا (تشمل المشاريع الفرعية)
   label_is_not_work_package_with_descendants: "ليس (يشمل التوابع)"
@@ -122,8 +122,8 @@ ar:
   permission_save_cost_reports: "حفظ تقارير التكلفة العامة"
   permission_save_private_cost_reports: "حفظ تقارير التكلفة الخاصة"
   plugin_openproject_reporting:
-    description: "يتيح هذا الملحق إنشاء تقارير تكلفة مخصصة بالتصفية والتجميع بناءً على بيانات ملحق الوقت والتكاليف في OpenProject."
-    name: "OpenProject Reporting"
+    description: "تتيح هذه الإضافة إنشاء تقارير تكاليف مخصصة، مع تصفية بيانات إضافة الوقت والتكاليف في OpenProject وتجميعها."
+    name: "تقارير OpenProject"
   reporting:
     group_by:
       selected_columns: "الأعمدة المحددة"

@@ -26,5 +26,5 @@ ar:
     title: "حالة مهمة الخلفية"
   label_job_status_plural: "حالات المهام"
   plugin_openproject_job_status:
-    description: "سرد وحالة مهام الخلفية."
-    name: "OpenProject Job status"
+    description: "تعرض قائمة بالمهام التي تعمل في الخلفية وحالة كل منها."
+    name: "حالة المهام في OpenProject"

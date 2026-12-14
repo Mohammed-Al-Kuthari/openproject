@@ -69,10 +69,10 @@ ar:
   notice_account_otp_invalid: "كلمة المرور لمرة واحدة غير صالحة."
   notice_account_otp_send_failed: "تعذر إرسال كلمة المرور لمرة واحدة."
   notice_developer_strategy_otp: "ولّدت استراتيجية المطور كلمة المرور لمرة واحدة التالية: %{token} (القناة: %{channel})"
-  notice_phone_number_format: "يرجى إدخال الرقم بالتنسيق التالي: +XX XXXXXXXX."
+  notice_phone_number_format: "أدخل رقم الهاتف بالصيغة ‎+XX XXXXXXXX‎."
   plugin_openproject_two_factor_authentication:
-    description: "يصادق ملحق OpenProject هذا مستخدميك باستخدام المصادقة الثنائية بواسطة كلمة مرور لمرة واحدة عبر معيار TOTP (Google Authenticator) أو مرسلة إلى هاتف المستخدم المحمول عبر رسالة نصية أو مكالمة صوتية."
-    name: "OpenProject Two-factor authentication"
+    description: "تتيح هذه الإضافة لمستخدمي OpenProject المصادقة الثنائية باستخدام رمز صالح لمرة واحدة. يمكن توليد الرمز في تطبيق يدعم معيار TOTP، مثل Google Authenticator، أو تلقّيه على الهاتف المحمول برسالة نصية أو مكالمة صوتية."
+    name: "المصادقة الثنائية في OpenProject"
   text_otp_not_receive: "طرق تحقق أخرى"
   text_send_otp_again: "إعادة إرسال كلمة المرور لمرة واحدة عبر:"
   two_factor_authentication:
@@ -129,9 +129,9 @@ ar:
         account: "اسم الحساب / الجهة المصدرة"
         description: "استخدم رمزًا لمرة واحدة يولده تطبيق مصادقة مثل Authy أو Google Authenticator.\n"
         provisioning_uri: "URI التوفير"
-        question_cannot_scan: "غير قادر على مسح الرمز باستخدام تطبيقك؟\n"
+        question_cannot_scan: "هل تعذّر عليك مسح الرمز باستخدام التطبيق؟\n"
         secret_key: المفتاح السري
-        setup: "لإعداد المصادقة الثنائية مع Google Authenticator، نزّل التطبيق من Apple App Store أو Google Play Store.\nبعد فتح التطبيق، يمكنك مسح رمز QR التالي لتسجيل الجهاز.\n"
+        setup: "لإعداد المصادقة الثنائية باستخدام Google Authenticator، نزّل التطبيق من متجر App Store أو Google Play.\nافتح التطبيق وامسح رمز الاستجابة السريعة (QR) التالي لتسجيل الجهاز.\n"
         text_cannot_scan: "إذا تعذر عليك مسح الرمز، يمكنك إدخال القيمة يدويًا باستخدام التفاصيل التالية:\n"
         time_based: "قائم على الوقت"
         title: "مصادقة قائمة على التطبيق"
@@ -184,7 +184,7 @@ ar:
     sns:
       delivery_failed: "فشل تسليم SNS:"
     strategies:
-      resdt: "SMS Rest API"
+      resdt: "واجهة REST للرسائل النصية (SMS)"
       sns: "Amazon SNS"
       totp: "تطبيق المصادقة"
       webauthn: "WebAuthn"

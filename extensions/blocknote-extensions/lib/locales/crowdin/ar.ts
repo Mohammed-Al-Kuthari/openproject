@@ -1,166 +1,170 @@
 export const en = {
   translation: {
     'slashMenu': {
-      'title': 'Link existing work package',
-      'subtext': 'Add a dynamic link to a single work package',
+      'title': 'ربط حزمة عمل موجودة',
+      'subtext': 'إدراج رابط ديناميكي لحزمة عمل واحدة',
       'create': {
-        'title': 'Create new work package',
-        'subtext': 'Create a work package and link it here'
+        'title': 'إنشاء حزمة عمل جديدة',
+        'subtext': 'إنشاء حزمة عمل وإدراج رابطها هنا'
       },
       'aliases': {
-        'workpackage': 'workpackage',
-        'work package': 'work package',
+        'workpackage': 'حزمة',
+        'work package': 'حزمة عمل',
         'wp': 'wp',
-        'link': 'link',
-        'create': 'create',
-        'attribute': 'attribute'
+        'link': 'ربط',
+        'create': 'إنشاء',
+        'attribute': 'سمة'
       },
       'attribute': {
-        'title': 'Work package attribute',
-        'subtext': 'Insert a live attribute or custom field'
+        'title': 'سمة حزمة العمل',
+        'subtext': 'إدراج سمة تُحدَّث تلقائيًا أو حقل مخصّص'
       }
     },
     'formattingToolbar': {
-      'createWorkPackage': 'Create work package'
+      'createWorkPackage': 'إنشاء حزمة عمل'
     },
     'createWorkPackage': {
-      'title': 'Create new work package',
-      'close': 'Close',
-      'cancel': 'Cancel',
-      'create': 'Create',
-      'creating': 'Creating…',
-      'selectPlaceholder': 'Please select…',
-      'searchPlaceholder': 'Type to search…',
-      'loading': 'Loading…',
-      'noResults': 'No results',
-      'filterBy': 'Filter the list',
-      'allValues': 'All',
-      'favorites': 'Favorites',
-      'clear': 'Clear',
-      'deselect': 'Remove selection',
-      'removeValue': 'Remove {{value}}',
-      'openOptions': 'Show options',
-      'closeOptions': 'Hide options',
-      'subjectPlaceholder': 'Enter subject here',
-      'subjectClipped': 'The selected text was too long and has been shortened to the first {{limit}} characters.',
-      'projectPlaceholder': 'Select a project…',
-      'loadFailed': 'The work package form could not be loaded: {{message}}',
-      'notAllowed': 'You are not allowed to create work packages.',
-      'validationFailed': 'Please correct the highlighted fields below.',
-      'requiredField': 'This field is required.',
-      'notANumber': 'Please enter a number.',
-      'notAWholeNumber': 'Please enter a whole number, without a decimal separator.',
-      'unsupportedField': '"{{field}}" cannot be set here.',
-      'unsupportedRequired': 'This work package requires a field that cannot be set here.',
-      'createInOpenProject': 'Create it in OpenProject'
+      'title': 'إنشاء حزمة عمل جديدة',
+      'close': 'إغلاق',
+      'cancel': 'إلغاء',
+      'create': 'إنشاء',
+      'creating': 'جارٍ الإنشاء…',
+      'selectPlaceholder': 'اختر…',
+      'searchPlaceholder': 'اكتب للبحث…',
+      'loading': 'جارٍ التحميل…',
+      'noResults': 'لا توجد نتائج',
+      'filterBy': 'تصفية القائمة',
+      'allValues': 'الكل',
+      'favorites': 'المفضلة',
+      'clear': 'مسح',
+      'deselect': 'إلغاء التحديد',
+      'removeValue': 'إزالة {{value}}',
+      'openOptions': 'إظهار الخيارات',
+      'closeOptions': 'إخفاء الخيارات',
+      'subjectPlaceholder': 'أدخل الموضوع هنا',
+      'subjectClipped': 'تجاوز النص المحدد الحد المسموح به ({{limit}} حرفًا)، فاقتُطع الجزء الزائد.',
+      'projectPlaceholder': 'اختر مشروعًا…',
+      'loadFailed': 'تعذّر تحميل نموذج حزمة العمل. {{message}}',
+      'notAllowed': 'ليست لديك صلاحية إنشاء حزم العمل.',
+      'validationFailed': 'صحّح الحقول المميّزة أدناه.',
+      'requiredField': 'هذا الحقل مطلوب.',
+      'notANumber': 'أدخل رقمًا.',
+      'notAWholeNumber': 'أدخل عددًا صحيحًا من دون فاصلة عشرية.',
+      'unsupportedField': 'لا يمكن تحديد قيمة «{{field}}» هنا.',
+      'unsupportedRequired': 'تتطلب حزمة العمل هذه حقلًا لا يمكن تعبئته هنا.',
+      'createInOpenProject': 'إنشاء حزمة العمل في OpenProject'
     },
     'search': {
-      'label': 'Link existing work package',
-      'placeholder': 'Search by work package ID or subject',
-      'dropdownAriaLabel': 'Work package search results',
-      'noResults': 'No results',
-      'error': 'Error. Unable to load content.',
-      'createWorkPackage': 'Create new work package'
+      'label': 'ربط حزمة عمل موجودة',
+      'placeholder': 'ابحث بمعرّف حزمة العمل أو موضوعها',
+      'dropdownAriaLabel': 'نتائج البحث عن حزم العمل',
+      'noResults': 'لا توجد نتائج',
+      'error': 'تعذّر تحميل المحتوى.',
+      'createWorkPackage': 'إنشاء حزمة عمل جديدة'
     },
     'unavailableWorkPackage': {
       'loading': {
-        'header': 'Loading',
-        'message': 'Please wait'
+        'header': 'جارٍ التحميل',
+        'message': 'يرجى الانتظار'
       },
       'unauthorized': {
-        'header': 'Linked work package unavailable',
-        'message': 'You do not have permission to see this',
-        'short_message': 'Work package unavailable: no permission'
+        'header': 'حزمة العمل المرتبطة غير متاحة',
+        'message': 'ليست لديك صلاحية عرض حزمة العمل هذه.',
+        'short_message': 'حزمة العمل غير متاحة لعدم توفر صلاحية العرض'
       },
       'error': {
-        'header': 'Error',
-        'message': 'Could not load work package',
-        'short_message': 'Unavailable: error'
+        'header': 'خطأ',
+        'message': 'تعذّر تحميل حزمة العمل',
+        'short_message': 'المحتوى غير متاح بسبب خطأ'
       }
     },
     'options': {
-      'openInNewTab': 'Open in new tab',
-      'openWorkPackage': 'Open {{id}}',
-      'changeSize': 'Change size',
-      'changeSizeAriaLabel': 'Change size: {{size}}',
-      'menuAriaLabel': 'Options for work package {{id}}',
-      'selectedAnnouncement': '{{description}}. Press Enter to open its options.',
-      'remove': 'Remove',
-      'removeAriaLabel': 'Remove work package',
-      'openAriaLabel': 'Open work package {{id}} in new tab',
-      'inlineSizeLabel': 'Inline size',
-      'blockSizeLabel': 'Block size',
-      'chipAriaLabel': 'Work package {{id}}',
-      'idDash': 'dash'
+      'openInNewTab': 'فتح في علامة تبويب جديدة',
+      'openWorkPackage': 'فتح {{id}}',
+      'changeSize': 'تغيير الحجم',
+      'changeSizeAriaLabel': 'تغيير الحجم الحالي ({{size}})',
+      'menuAriaLabel': 'خيارات حزمة العمل {{id}}',
+      'selectedAnnouncement': '{{description}}. اضغط على مفتاح Enter لعرض الخيارات.',
+      'remove': 'إزالة',
+      'removeAriaLabel': 'إزالة حزمة العمل',
+      'openAriaLabel': 'فتح حزمة العمل {{id}} في علامة تبويب جديدة',
+      'inlineSizeLabel': 'حجم العرض ضمن السطر',
+      'blockSizeLabel': 'حجم العرض في كتلة مستقلة',
+      'chipAriaLabel': 'حزمة العمل {{id}}',
+      'idDash': 'شرطة'
     },
     'preview': {
-      'showAriaLabel': 'Show details of work package {{id}}'
+      'showAriaLabel': 'عرض تفاصيل حزمة العمل {{id}}'
     },
     'sizes': {
       'xxs': {
-        'label': 'Tiny',
-        'desc': 'Identifier'
+        'label': 'صغير جدًا',
+        'desc': 'المعرّف'
       },
       'xs': {
-        'label': 'Compact',
-        'desc': 'Type, Identifier, Subject'
+        'label': 'مختصر',
+        'desc': 'النوع، المعرّف، الموضوع'
       },
       's': {
-        'label': 'Regular',
-        'desc': 'Status, Type, Identifier, Subject'
+        'label': 'عادي',
+        'desc': 'الحالة، النوع، المعرّف، الموضوع'
       },
       'm': {
-        'label': 'Compact card',
-        'desc': 'Status, Type, Identifier, Subject'
+        'label': 'بطاقة مختصرة',
+        'desc': 'الحالة، النوع، المعرّف، الموضوع'
       },
       'l': {
-        'label': 'Regular card',
-        'desc': 'Identifier, Subject, Type, Status, Parent, Project'
+        'label': 'بطاقة عادية',
+        'desc': 'المعرّف، الموضوع، النوع، الحالة، حزمة العمل الأم، المشروع'
       },
       'xl': {
-        'label': 'Full card',
-        'desc': 'Identifier, Subject, Type, Status, Parent, Project, Description'
+        'label': 'بطاقة كاملة',
+        'desc': 'المعرّف، الموضوع، النوع، الحالة، حزمة العمل الأم، المشروع، الوصف'
       }
     },
     'hashMenu': {
-      'typeToSearch': 'Type to search work packages…'
+      'typeToSearch': 'اكتب للبحث عن حزم العمل…'
     },
     'spinner': {
-      'ariaLabel': 'Loading'
+      'ariaLabel': 'جارٍ التحميل'
     },
     'workPackageAttribute': {
-      'missing': '{{attribute}} unavailable',
-      'yes': 'Yes',
-      'no': 'No',
-      'days_one': '{{count}} day',
-      'days_other': '{{count}} days',
+      'missing': 'لا تتوفر قيمة للسمة «{{attribute}}»',
+      'yes': 'نعم',
+      'no': 'لا',
+      'days_zero': '{{count}} يوم',
+      'days_two': 'يومان',
+      'days_few': '{{count}} أيام',
+      'days_many': '{{count}} يومًا',
+      'days_one': 'يوم واحد',
+      'days_other': '{{count}} يوم',
       'display': {
-        'label': 'Label',
-        'value': 'Value',
-        'both': 'Label + value'
+        'label': 'التسمية',
+        'value': 'القيمة',
+        'both': 'التسمية والقيمة'
       },
       'options': {
-        'menuAriaLabel': 'Options for {{attribute}} of work package {{id}}',
-        'removeAriaLabel': 'Remove work package attribute',
-        'selectedDescription': '{{attribute}} of work package {{id}}',
-        'selectedValueDescription': '{{attribute}} of work package {{id}}: {{value}}'
+        'menuAriaLabel': 'خيارات السمة «{{attribute}}» لحزمة العمل {{id}}',
+        'removeAriaLabel': 'إزالة سمة حزمة العمل',
+        'selectedDescription': 'السمة «{{attribute}}» لحزمة العمل {{id}}',
+        'selectedValueDescription': 'قيمة السمة «{{attribute}}» لحزمة العمل {{id}} هي {{value}}'
       },
       'dialog': {
-        'title': 'Insert work package attribute',
-        'workPackage': 'Work package',
-        'attribute': 'Attribute',
-        'attributePlaceholder': 'Select an attribute…',
-        'attributeDisabled': 'Select a work package first',
-        'attributeLoading': 'Loading attributes…',
-        'attributeUnavailable': 'Attributes unavailable',
-        'loadFailed': 'The attributes of {{id}} could not be loaded.',
-        'retry': 'Try again',
-        'prefilled': 'Prefilled with your last selection',
-        'notAvailable': '"{{attribute}}" is not available on {{id}}. Choose another attribute.',
-        'show': 'Show',
-        'preview': 'Preview',
-        'previewEmpty': 'Choose a work package and an attribute',
-        'insert': 'Insert'
+        'title': 'إدراج سمة من حزمة عمل',
+        'workPackage': 'حزمة العمل',
+        'attribute': 'السمة',
+        'attributePlaceholder': 'اختر سمة…',
+        'attributeDisabled': 'اختر حزمة عمل أولًا',
+        'attributeLoading': 'جارٍ تحميل السمات…',
+        'attributeUnavailable': 'السمات غير متاحة',
+        'loadFailed': 'تعذّر تحميل سمات حزمة العمل {{id}}.',
+        'retry': 'إعادة المحاولة',
+        'prefilled': 'أُدرج اختيارك السابق تلقائيًا',
+        'notAvailable': 'السمة «{{attribute}}» غير متاحة لحزمة العمل {{id}}. اختر سمة أخرى.',
+        'show': 'عرض',
+        'preview': 'معاينة',
+        'previewEmpty': 'اختر حزمة عمل وسمة لعرض المعاينة',
+        'insert': 'إدراج'
       }
     }
   }

@@ -1,8 +1,8 @@
 ---
 ar:
   plugin_openproject_recaptcha:
-    description: "توفر هذه الوحدة فحوصات reCAPTCHA أثناء تسجيل الدخول."
-    name: "OpenProject ReCaptcha"
+    description: "تتيح هذه الوحدة التحقّق باستخدام reCAPTCHA عند تسجيل الدخول."
+    name: "التحقق باستخدام reCAPTCHA في OpenProject"
   recaptcha:
     button_please_wait: يرجى الانتظار...
     error_captcha: "تعذر التحقق من حسابك. يرجى التواصل مع أحد المديرين."

@@ -26,14 +26,14 @@ ar:
       type_form:
         edit_query: "تعديل الاستعلام"
       work_packages_settings:
-        warning_progress_calculation_mode_change_from_field_to_status_html: "سيؤدي تغيير وضع احتساب التقدم من المعتمد على العمل إلى المعتمد على الحالة إلى فقدان جميع قيم <i>نسبة الإنجاز</i> الحالية واستبدالها بالقيم المرتبطة بكل حالة. وقد تُعاد أيضًا حسبة قيم <i>العمل المتبقي</i> الحالية لتعكس هذا التغيير. هذا الإجراء غير قابل للتراجع."
-        warning_progress_calculation_mode_change_from_status_to_field_html: "سيؤدي تغيير وضع احتساب التقدم من المعتمد على الحالة إلى المعتمد على العمل إلى جعل حقل <i>نسبة الإنجاز</i> قابلًا للتعديل بحرية. وإذا أدخلت اختياريًا قيمًا لـ<i>العمل</i> أو <i>العمل المتبقي</i> فستُربط أيضًا بـ<i>نسبة الإنجاز</i>. ويمكن عندها أن يؤدي تغيير <i>العمل المتبقي</i> إلى تحديث <i>نسبة الإنجاز</i>."
+        warning_progress_calculation_mode_change_from_field_to_status_html: "عند الانتقال من حساب التقدّم بحسب العمل إلى حسابه بحسب الحالة، ستفقد جميع القيم الحالية لحقل <i>نسبة الإنجاز</i>، وستحلّ محلها القيم المحددة لكل حالة. وقد يعيد النظام أيضًا حساب قيم <i>العمل المتبقي</i>. لا يمكن التراجع عن هذا الإجراء."
+        warning_progress_calculation_mode_change_from_status_to_field_html: "عند الانتقال من حساب التقدّم بحسب الحالة إلى حسابه بحسب العمل، ستتمكن من تعديل <i>نسبة الإنجاز</i> مباشرةً. وإذا أدخلت قيمة في حقل <i>العمل</i> أو <i>العمل المتبقي</i>، فسيربطها النظام بحقل <i>نسبة الإنجاز</i>. عندئذٍ قد يؤدي تعديل <i>العمل المتبقي</i> إلى تحديث <i>نسبة الإنجاز</i>."
       working_days:
-        add_non_working_day: "يوم غير عمل"
-        already_added_error: "يوجد يوم غير عمل لهذا التاريخ مسبقًا. لا يمكن إنشاء أكثر من يوم غير عمل واحد لكل تاريخ."
+        add_non_working_day: "يوم عطلة"
+        already_added_error: "هذا التاريخ مسجّل بالفعل ضمن أيام العطلة. لا يمكنك إضافته مرتين."
         calendar:
-          empty_state_description: "لم تُحدد أيام غير عمل معينة لهذه السنة. اضغط على \"+ يوم غير عمل\" أدناه لإضافة تاريخ."
-          empty_state_header: "أيام غير العمل"
+          empty_state_description: "لم تُحدَّد عطلات لهذه السنة بعد. لإضافة تاريخ، اضغط على «+ يوم عطلة» أدناه."
+          empty_state_header: "أيام العطلة"
           new_date: "(جديد)"
     ajax:
       hide: إخفاء
@@ -43,9 +43,9 @@ ar:
       delete: "حذف المرفق"
       delete_confirmation: "هل تريد حذف هذا الملف؟ هذا الإجراء غير قابل للتراجع.\n"
       draggable_hint: "اسحب إلى حقل المحرر لتضمين الصورة أو الإشارة إلى المرفق. ستُفتح حقول المحرر المغلقة أثناء استمرارك بالسحب.\n"
-      import_failed_hint: "تعذر استيراد الملف. وهو غير متاح للتنزيل."
-      import_prepared_hint: "ما يزال الملف قيد الاستيراد. وهو غير متاح للتنزيل بعد."
-      quarantined_hint: "وُضع الملف في الحجر الصحي بعد اكتشاف فيروس فيه. وهو غير متاح للتنزيل."
+      import_failed_hint: "تعذّر استيراد الملف، لذا لا يمكن تنزيله."
+      import_prepared_hint: "جارٍ استيراد الملف. لن تتمكن من تنزيله قبل اكتمال الاستيراد."
+      quarantined_hint: "عُزل الملف لاكتشاف فيروس فيه، ولم يعد متاحًا للتنزيل."
     autocomplete_ng_select:
       add_tag: "إضافة عنصر"
       clear_all: "مسح الكل"
@@ -131,11 +131,11 @@ ar:
     button_create: إنشاء
     button_custom-fields: الحقول المخصصة
     button_delete: حذف
-    button_delete_watcher: "حذف المتابع"
+    button_delete_watcher: "إزالة المتابع"
     button_details_view: عرض التفاصيل
     button_duplicate: تكرار
     button_edit: تعديل
-    button_expand_all: توسيع الجميع
+    button_expand_all: "توسيع الكل"
     button_export-atom: "تنزيل Atom"
     button_filter: تصفية
     button_generate_pdf: "إنشاء PDF"
@@ -145,7 +145,7 @@ ar:
     button_more_actions: "إجراءات إضافية"
     button_move_to_position: "نقل إلى موضع"
     button_open_details: "فتح عرض التفاصيل"
-    button_open_fullscreen: فتح عرض كامل الشاشة
+    button_open_fullscreen: "فتح بملء الشاشة"
     button_quote: اقتباس
     button_save: حفظ
     button_settings: إعدادات
@@ -155,9 +155,9 @@ ar:
     button_show_list: "عرض القائمة"
     button_show_table: "عرض الجدول"
     button_show_view: عرض ملء الشاشة
-    button_start_timer: "بدء المؤقت"
-    button_stop_timer: "إيقاف المؤقت"
-    button_uncheck_all: إلغاء اختيار الكل
+    button_start_timer: "بدء المؤقّت"
+    button_stop_timer: "إيقاف المؤقّت"
+    button_uncheck_all: "إلغاء تحديد الكل"
     button_update: تحديث
     button_view_markdown: "عرض Markdown"
     caption_rate_history: سجل الأسعار
@@ -464,7 +464,7 @@ ar:
     label_details: تفاصيل
     label_display: عرض
     label_drop_files: "أفلت الملفات هنا لإرفاقها."
-    label_drop_folders_hint: "لا يمكنك رفع المجلدات كمرفق. يرجى اختيار ملفات منفردة."
+    label_drop_folders_hint: "لا يمكن إرفاق مجلدات. اختر الملفات التي تريد رفعها."
     label_drop_or_click_files: "أفلت الملفات هنا أو اضغط لإرفاقها."
     label_edit_comment: تعديل هذا التعليق
     label_edit_status: "تعديل حالة حزمة العمل"
@@ -529,7 +529,7 @@ ar:
     label_open_menu: فتح القائمة
     label_open_work_packages: مفتوحة
     label_origin: "المصدر"
-    label_origin_id: ID
+    label_origin_id: "المعرّف"
     label_origin_jira_data_center: "Jira Data Center"
     label_origin_source: "المصدر"
     label_password: كلمة المرور
@@ -633,12 +633,12 @@ ar:
     notifications:
       center:
         and_more_users:
-          zero: "و%{count} آخرون"
-          one: "و%{count} آخر"
-          two: "وآخران"
-          few: "و%{count} آخرون"
-          many: "و%{count} آخر"
-          other: "و%{count} آخرون"
+          zero: "و%{count} آخر"
+          one: "وآخر"
+          two: "واثنان آخران"
+          few: "و%{count} آخرين"
+          many: "و%{count} آخرين"
+          other: "و%{count} آخر"
         empty_state:
           no_notification: "يبدو أنك اطلعت على كل شيء."
           no_notification_for_filter: "يبدو أنك اطلعت على كل شيء مع هذه التصفية."
@@ -646,9 +646,9 @@ ar:
           no_notification_with_current_project_filter: "يبدو أنك اطلعت على كل شيء في المشروع المحدد."
           no_selection: "اضغط على إشعار لعرض كل تفاصيل النشاط."
         label_actor_and: و
-        mark_all_read: "تحديد الكل كمقروء"
-        mark_all_read_confirmation: "سيحدد هذا كل الإشعارات في هذا العرض كمقروءة. هل أنت متأكد من المتابعة؟"
-        mark_as_read: "تحديد كمقروء"
+        mark_all_read: "وضع علامة «مقروء» على الكل"
+        mark_all_read_confirmation: "ستوضع علامة «مقروء» على جميع الإشعارات في هذا العرض. هل تريد المتابعة؟"
+        mark_as_read: "وضع علامة «مقروء»"
         new_notifications:
           link_text: "اضغط هنا لتحميلها."
           message: "توجد إشعارات جديدة."
@@ -670,7 +670,7 @@ ar:
         assigned: مكلّف
         commented: علّق
         created: تم إنشاؤه
-        dateAlert: "تنبيه تاريخ"
+        dateAlert: "تنبيه بموعد"
         mentioned: "إشارة إليك"
         prioritized: "ذو أولوية"
         processed: "عولج"
@@ -678,7 +678,7 @@ ar:
         responsible: "مسؤول"
         scheduled: مُجدول
         shared: "مشارَك"
-        watched: متابَع
+        watched: "متابِع"
       reminders:
         note: "ملاحظة: \"%{note}\""
       settings:
@@ -797,7 +797,7 @@ ar:
       empty: لا توجد علاقات
       remove: إزالة العلاقة
     relations_autocomplete:
-      parent_placeholder: "اختر أصلًا جديدًا أو اضغط مفتاح Esc للإلغاء."
+      parent_placeholder: "اختر حزمة أم جديدة أو اضغط على Esc للإلغاء."
       placeholder: "اكتب للبحث"
     relations_hierarchy:
       children_headline: الحزم الفرعية
@@ -857,20 +857,20 @@ ar:
         not_selectable: "لم يتغير التحديد. هذا العنصر لا يشارك في ترتيب هذه القائمة."
         range_blocked: "لم يتغير التحديد. يحتوي ذلك النطاق عنصرًا لا يشارك في ترتيب هذه القائمة."
         range_restarted:
-          zero: "تعذر توسيع النطاق. %{count} عنصر محدد."
-          one: "تعذر توسيع النطاق. %{count} عنصر محدد."
-          two: "تعذر توسيع النطاق. عنصران محددان."
-          few: "تعذر توسيع النطاق. %{count} عناصر محددة."
-          many: "تعذر توسيع النطاق. %{count} عنصر محدد."
-          other: "تعذر توسيع النطاق. %{count} عناصر محددة."
+          zero: "تعذّر توسيع نطاق التحديد. لم يُحدَّد أي عنصر."
+          one: "تعذّر توسيع نطاق التحديد. تم تحديد عنصر واحد."
+          two: "تعذّر توسيع نطاق التحديد. تم تحديد عنصرين."
+          few: "تعذّر توسيع نطاق التحديد. عدد العناصر المحددة هو %{count}."
+          many: "تعذّر توسيع نطاق التحديد. عدد العناصر المحددة هو %{count}."
+          other: "تعذّر توسيع نطاق التحديد. عدد العناصر المحددة هو %{count}."
         range_unavailable: "لم يتغير التحديد. وسّع هذه القائمة لتحديد ذلك النطاق."
         selected:
-          zero: "%{count} عنصر محدد."
-          one: "%{count} عنصر محدد."
-          two: "عنصران محددان."
-          few: "%{count} عناصر محددة."
-          many: "%{count} عنصر محدد."
-          other: "%{count} عناصر محددة."
+          zero: "لم يُحدَّد أي عنصر."
+          one: "تم تحديد عنصر واحد."
+          two: "تم تحديد عنصرين."
+          few: "عدد العناصر المحددة هو %{count}."
+          many: "عدد العناصر المحددة هو %{count}."
+          other: "عدد العناصر المحددة هو %{count}."
     spot:
       drop_modal:
         close: "إغلاق النافذة"
@@ -921,67 +921,67 @@ ar:
       projects:
         action_menu:
           menu_label:
-            zero: "إجراءات %{count} مشروع محدد"
+            zero: "إجراءات المشاريع"
             one: "إجراءات المشروع"
             two: "إجراءات المشروعين المحددين"
-            few: "إجراءات %{count} مشاريع محددة"
-            many: "إجراءات %{count} مشروع محدد"
-            other: "إجراءات %{count} مشاريع محددة"
+            few: "إجراءات المشاريع المحددة (%{count})"
+            many: "إجراءات المشاريع المحددة (%{count})"
+            other: "إجراءات المشاريع المحددة (%{count})"
         selection:
           cleared: "أُلغي التحديد."
           not_selectable: "لم يتغير التحديد. لا يمكن تحديد هذا المشروع."
           range_blocked: "لم يتغير التحديد. يحتوي ذلك النطاق مشروعًا لا يمكن تحديده."
           range_restarted:
-            zero: "تعذر توسيع النطاق. %{count} مشروع محدد."
-            one: "تعذر توسيع النطاق. %{count} مشروع محدد."
-            two: "تعذر توسيع النطاق. مشروعان محددان."
-            few: "تعذر توسيع النطاق. %{count} مشاريع محددة."
-            many: "تعذر توسيع النطاق. %{count} مشروع محدد."
-            other: "تعذر توسيع النطاق. %{count} مشاريع محددة."
+            zero: "تعذّر توسيع نطاق التحديد. لم يُحدَّد أي مشروع."
+            one: "تعذّر توسيع نطاق التحديد. تم تحديد مشروع واحد."
+            two: "تعذّر توسيع نطاق التحديد. تم تحديد مشروعين."
+            few: "تعذّر توسيع نطاق التحديد. عدد المشاريع المحددة هو %{count}."
+            many: "تعذّر توسيع نطاق التحديد. عدد المشاريع المحددة هو %{count}."
+            other: "تعذّر توسيع نطاق التحديد. عدد المشاريع المحددة هو %{count}."
           range_unavailable: "لم يتغير التحديد. وسّع هذه القائمة لتحديد ذلك النطاق."
           selected:
-            zero: "%{count} مشروع محدد."
-            one: "%{count} مشروع محدد."
-            two: "مشروعان محددان."
-            few: "%{count} مشاريع محددة."
-            many: "%{count} مشروع محدد."
-            other: "%{count} مشاريع محددة."
+            zero: "لم يُحدَّد أي مشروع."
+            one: "تم تحديد مشروع واحد."
+            two: "تم تحديد مشروعين."
+            few: "عدد المشاريع المحددة هو %{count}."
+            many: "عدد المشاريع المحددة هو %{count}."
+            other: "عدد المشاريع المحددة هو %{count}."
     units:
       child_work_packages:
-        zero: "%{count} حزمة عمل فرعية"
-        one: "%{count} حزمة عمل فرعية"
+        zero: "لا توجد حزم عمل فرعية"
+        one: "حزمة عمل فرعية واحدة"
         two: "حزمتا عمل فرعيتان"
         few: "%{count} حزم عمل فرعية"
         many: "%{count} حزمة عمل فرعية"
-        other: "%{count} حزم عمل فرعية"
+        other: "%{count} حزمة عمل فرعية"
       day:
-        one: "%{count} يوم"
+        one: "يوم واحد"
         other: "%{count} يوم"
-        zero: "%{count} أيام"
+        zero: "0 يوم"
         two: "يومان"
         few: "%{count} أيام"
-        many: "%{count} يوم"
+        many: "%{count} يومًا"
       hour:
         one: "%{count} س"
         other: "%{count} س"
-        zero: "%{count} س"
+        zero: "0 س"
         two: "%{count} س"
         few: "%{count} س"
         many: "%{count} س"
       hour_string: "%{hours} س"
       word:
         zero: "%{count} كلمة"
-        one: "%{count} كلمة"
+        one: "كلمة واحدة"
         two: "كلمتان"
         few: "%{count} كلمات"
         many: "%{count} كلمة"
-        other: "%{count} كلمات"
+        other: "%{count} كلمة"
       workPackage:
-        zero: "حزمة عمل"
+        zero: "حزم عمل"
         one: "حزمة عمل"
         two: "حزمتا عمل"
         few: "حزم عمل"
-        many: "حزمة عمل"
+        many: "حزم عمل"
         other: "حزم عمل"
     upsell:
       ee_only: "إضافة للنسخة المؤسسية"
@@ -1066,7 +1066,7 @@ ar:
         children_collapsed: "مستوى التسلسل الهرمي %{level}، مطوي. اضغط لإظهار العناصر الفرعية المصفّاة"
         children_expanded: "مستوى التسلسل الهرمي %{level}، موسّع. اضغط لطي العناصر الفرعية المصفّاة"
         hide: "إخفاء وضع التسلسل الهرمي"
-        leaf: "عنصر طرفي في المستوى %{level}."
+        leaf: "حزمة عمل بلا حزم فرعية في المستوى %{level}."
         show: "إظهار وضع التسلسل الهرمي"
         toggle_button: "اضغط لتبديل وضع التسلسل الهرمي."
       inline_create:
@@ -1084,7 +1084,7 @@ ar:
       label_filter_add: إضافة عامل تصفية
       label_filter_by_text: "تصفية بالنص"
       label_options: خيارات
-      limited_results: "لا يمكن عرض أكثر من %{count} من حزم العمل في وضع الترتيب اليدوي. يرجى تقليل النتائج بالتصفية أو التحويل إلى الترتيب التلقائي."
+      limited_results: "يتيح الترتيب اليدوي عرض ما يصل إلى %{count} من حزم العمل. استخدم عوامل التصفية لتقليل عدد النتائج أو انتقل إلى الترتيب التلقائي."
       message_error_during_bulk_delete: "حدث خطأ ما أثناء محاولة حذف حزم العمل."
       message_successful_bulk_delete: "تم حذف حزم العمل بنجاح."
       message_successful_show_in_fullscreen: "اضغط هنا لفتح حزمة العمل هذه بعرض كامل الشاشة."
@@ -1176,20 +1176,20 @@ ar:
         is_switched_from_manual_to_automatic: "قد تحتاج تواريخ حزمة العمل هذه إلى إعادة احتساب بعد التحويل من الجدولة اليدوية إلى التلقائية بسبب العلاقات مع حزم عمل أخرى."
       selection:
         all_selected:
-          zero: "حددت جميع حزم العمل (%{count}) في هذه الصفحة."
-          one: "حددت جميع حزم العمل (%{count}) في هذه الصفحة."
-          two: "حددت كلتا حزمتي العمل في هذه الصفحة."
-          few: "حددت جميع حزم العمل الـ%{count} في هذه الصفحة."
-          many: "حددت جميع حزم العمل الـ%{count} في هذه الصفحة."
-          other: "حددت جميع حزم العمل الـ%{count} في هذه الصفحة."
+          zero: "حُدّدت جميع حزم العمل في هذه الصفحة (%{count})."
+          one: "حُدّدت جميع حزم العمل في هذه الصفحة (%{count})."
+          two: "حُدّدت جميع حزم العمل في هذه الصفحة (%{count})."
+          few: "حُدّدت جميع حزم العمل في هذه الصفحة (%{count})."
+          many: "حُدّدت جميع حزم العمل في هذه الصفحة (%{count})."
+          other: "حُدّدت جميع حزم العمل في هذه الصفحة (%{count})."
         cleared: "أُلغي التحديد."
         selected:
-          zero: "%{count} حزمة عمل محددة."
-          one: "%{count} حزمة عمل محددة."
-          two: "حزمتا عمل محددتان."
-          few: "%{count} حزم عمل محددة."
-          many: "%{count} حزمة عمل محددة."
-          other: "%{count} حزم عمل محددة."
+          zero: "لم يُحدَّد أي حزمة عمل."
+          one: "تم تحديد حزمة عمل واحدة."
+          two: "تم تحديد حزمتَي عمل."
+          few: "عدد حزم العمل المحددة هو %{count}."
+          many: "عدد حزم العمل المحددة هو %{count}."
+          other: "عدد حزم العمل المحددة هو %{count}."
       sharing:
         show_all_users: إظهار كل المستخدمين الذين تم مشاركة حزمة العمل معهم
         title: "مشاركة حزمة العمل"

@@ -56,8 +56,8 @@ ar:
   documents:
     active_editors: "المحررون النشطون"
     active_editors_count:
-      zero: "لا محررين نشطين"
-      one: "%{count} محرر نشط"
+      zero: "لا يوجد محررون نشطون"
+      one: "محرر نشط واحد"
       two: "محرران نشطان"
       few: "%{count} محررين نشطين"
       many: "%{count} محررًا نشطًا"
@@ -107,12 +107,12 @@ ar:
       confirmation_message: "النوع \"%{type_name}\" غير مستخدم حاليًا. حذف هذا النوع لن يؤثر على المستندات القائمة."
       heading: "حذف نوع المستند هذا؟"
       reassign_message:
-        zero: "النوع \"%{type_name}\" مستخدم حاليًا في %{document_count} مستندات. يرجى اختيار النوع الذي ستُعاد إسنادها إليه."
-        one: "النوع \"%{type_name}\" مستخدم حاليًا في %{document_count} مستند. يرجى اختيار النوع الذي سيُعاد إسناده إليه."
-        two: "النوع \"%{type_name}\" مستخدم حاليًا في مستندين. يرجى اختيار النوع الذي سيُعاد إسنادهما إليه."
-        few: "النوع \"%{type_name}\" مستخدم حاليًا في %{document_count} مستندات. يرجى اختيار النوع الذي ستُعاد إسنادها إليه."
-        many: "النوع \"%{type_name}\" مستخدم حاليًا في %{document_count} مستندًا. يرجى اختيار النوع الذي ستُعاد إسنادها إليه."
-        other: "النوع \"%{type_name}\" مستخدم حاليًا في %{document_count} مستند. يرجى اختيار النوع الذي ستُعاد إسنادها إليه."
+        zero: "عدد المستندات التي تستخدم النوع «%{type_name}» حاليًا هو %{document_count}. اختر النوع البديل."
+        one: "عدد المستندات التي تستخدم النوع «%{type_name}» حاليًا هو %{document_count}. اختر النوع البديل."
+        two: "عدد المستندات التي تستخدم النوع «%{type_name}» حاليًا هو %{document_count}. اختر النوع البديل."
+        few: "عدد المستندات التي تستخدم النوع «%{type_name}» حاليًا هو %{document_count}. اختر النوع البديل."
+        many: "عدد المستندات التي تستخدم النوع «%{type_name}» حاليًا هو %{document_count}. اختر النوع البديل."
+        other: "عدد المستندات التي تستخدم النوع «%{type_name}» حاليًا هو %{document_count}. اختر النوع البديل."
       select_reassign_to_label: "إعادة إسناد المستندات إلى"
       title: "حذف نوع المستند"
     document_categories_deprecation_notice:
@@ -169,6 +169,6 @@ ar:
   permission_manage_documents: إدارة المستندات
   permission_view_documents: عرض المستندات
   plugin_openproject_documents:
-    description: "ملحق OpenProject للسماح بإنشاء مستندات في المشاريع."
-    name: "OpenProject Documents"
+    description: "تتيح هذه الإضافة إنشاء مستندات داخل مشاريع OpenProject."
+    name: "مستندات OpenProject"
   project_module_documents: المستندات

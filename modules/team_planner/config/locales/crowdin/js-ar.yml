@@ -6,7 +6,7 @@ ar:
       add_existing: "إضافة عنصر موجود"
       add_existing_title: "إضافة حزم عمل موجودة"
       cannot_drag_here: "لا يمكن نقل حزمة العمل بسبب الصلاحيات أو قيود التعديل."
-      cannot_drag_to_non_working_day: "لا يمكن أن تبدأ/تنتهي حزمة العمل هذه في يوم غير عمل."
+      cannot_drag_to_non_working_day: "لا يمكن أن يوافق تاريخ بدء حزمة العمل هذه أو انتهائها يوم عطلة."
       create_label: مخطط الفريق
       create_title: إنشاء مخطط فريق جديد
       drag_here_to_remove: "اسحب هنا لإزالة المكلّف وتاريخي البدء والانتهاء."

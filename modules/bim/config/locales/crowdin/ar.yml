@@ -122,7 +122,7 @@ ar:
     not_recommended: غير موصى بها
     recommended: موصى بها
     x_bcf_issues:
-      one: "%{count} قضية BCF"
+      one: "قضية BCF واحدة"
       other: "%{count} قضية BCF"
       zero: "لا توجد قضايا BCF"
       two: "قضيتا BCF"
@@ -164,9 +164,9 @@ ar:
   oauth:
     scopes:
       bcf_v2_1: "الوصول إلى BCF API v2.1"
-      bcf_v2_1_text: سيحصل التطبيق على الوصول الكامل للقراءة والكتابة إلى OpenProject BCF API v2.1 لتنفيذ الإجراءات نيابة عنك.
+      bcf_v2_1_text: "سيحصل التطبيق على صلاحيات القراءة والكتابة الكاملة عبر واجهة BCF البرمجية في OpenProject (الإصدار 2.1) لتنفيذ الإجراءات نيابةً عنك."
       explanations_admin:
-        bcf_v2_1: "سيتلقى التطبيق وصول قراءة وكتابة كاملًا إلى OpenProject BCF API v2.1 لتنفيذ إجراءات نيابة عن المستخدم."
+        bcf_v2_1: "سيحصل التطبيق على صلاحيات القراءة والكتابة الكاملة عبر واجهة BCF البرمجية في OpenProject (الإصدار 2.1) لتنفيذ الإجراءات نيابةً عن المستخدم."
   permission_delete_bcf: "حذف قضايا BCF"
   permission_manage_bcf: استيراد وإدارة قضايا BCF
   permission_manage_bcf_explanation: "يتيح إدارة قضايا BCF، بما في ذلك الاستيراد الجماعي والتحديثات.\nيعيّن استيراد BCF بيانات الملف الوصفية إلى موارد المشروع ويمكنه إنشاء أو تحديث حزم عمل\nوتعليقات باستخدام قيم المؤلف والطابع الزمني من الملف المستورد، متصرفًا فعليًا نيابة عن المستخدمين.\n"
@@ -174,8 +174,8 @@ ar:
   permission_view_ifc_models: "عرض نماذج IFC"
   permission_view_linked_issues: "عرض قضايا BCF"
   plugin_openproject_bim:
-    description: "يقدم ملحق OpenProject هذا وظائف BIM و BCF."
-    name: "OpenProject BIM and BCF functionality"
+    description: "تُضيف هذه الوحدة إلى OpenProject دعم نمذجة معلومات البناء (BIM) وتنسيق التعاون (BCF)."
+    name: "ميزات BIM وBCF في OpenProject"
   project_module_bcf: "BCF"
   project_module_bim: "BCF"
   project_module_ifc_models: "نماذج IFC"

@@ -89,4 +89,4 @@ ar:
         description: "استفد من مجموعات LDAP المتزامنة لإدارة المستخدمين وتغيير صلاحياتهم وتيسير إدارة المستخدمين عبر المجموعات."
   plugin_openproject_ldap_groups:
     description: "مزامنة عضويات مجموعات LDAP."
-    name: "OpenProject LDAP groups"
+    name: "مجموعات LDAP في OpenProject"

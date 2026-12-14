@@ -222,8 +222,8 @@ ar:
     remaining_hours: "العمل المتبقي"
     selected_work_packages_component:
       label:
-        zero: "%{count} حزمة عمل محددة"
-        one: "%{count} حزمة عمل محددة"
+        zero: "لم تُحدَّد أي حزمة عمل"
+        one: "حزمة عمل واحدة محددة"
         two: "حزمتا عمل محددتان"
         few: "%{count} حزم عمل محددة"
         many: "%{count} حزمة عمل محددة"
@@ -404,7 +404,7 @@ ar:
           summary_story_points:
             zero: "%{value} نقطة قصة"
             one: "%{value} نقطة قصة"
-            two: "نقطتا قصة"
+            two: "%{value} نقطة قصة"
             few: "%{value} نقاط قصة"
             many: "%{value} نقطة قصة"
             other: "%{value} نقطة قصة"
@@ -511,7 +511,7 @@ ar:
     statuses_considered_closed_caption: "اختر الحالات التي تمثل حالة مغلقة أو منتهية في سير عملك. ستُعامل كحالة \"مغلق\" في التقارير (مثل الاحتراق التنازلي) وتخطيط السبرنت. فمثلًا، قد تمثل حالات مثل تم، محلول، أو لن يُصلح جميعها عنصر عمل مغلقًا في عمليتك.\n"
     story_points:
       zero: "%{count} نقطة قصة"
-      one: "%{count} نقطة قصة"
+      one: "نقطة قصة واحدة"
       two: "نقطتا قصة"
       few: "%{count} نقاط قصة"
       many: "%{count} نقطة قصة"
@@ -597,7 +597,7 @@ ar:
   notice_work_package_invisible_after_move:
     zero: "نُقلت %{count} حزمة عمل إلى %{backlog} لكنها غير مرئية لأن نوعها أو حالتها مستبعدة من المهام المتراكمة.\n"
     one: "نُقلت حزمة العمل إلى %{backlog} لكنها غير مرئية لأن نوعها أو حالتها مستبعدة من المهام المتراكمة.\n"
-    two: "نُقلت حزمتا عمل إلى %{backlog} لكنهما غير مرئيتين لأن نوعهما أو حالتهما مستبعدة من المهام المتراكمة.\n"
+    two: "نُقلت حزمتا عمل إلى %{backlog}، لكنهما لا تظهران لأن القائمة تستبعد نوعهما أو حالتهما.\n"
     few: "نُقلت %{count} حزم عمل إلى %{backlog} لكنها غير مرئية لأن نوعها أو حالتها مستبعدة من المهام المتراكمة.\n"
     many: "نُقلت %{count} حزمة عمل إلى %{backlog} لكنها غير مرئية لأن نوعها أو حالتها مستبعدة من المهام المتراكمة.\n"
     other: "نُقلت %{count} حزمة عمل إلى %{backlog} لكنها غير مرئية لأن نوعها أو حالتها مستبعدة من المهام المتراكمة.\n"
@@ -609,8 +609,8 @@ ar:
   permission_start_complete_sprint: "بدء/إكمال السبرنت"
   permission_view_sprints: "عرض السبرنتات"
   plugin_openproject_backlogs:
-    description: "تضيف هذه الوحدة ميزات تمكّن الفرق الرشيقة من العمل مع OpenProject في مشاريع Scrum."
-    name: "OpenProject Backlogs"
+    description: "تتيح هذه الإضافة للفرق التي تتبع المنهجية الرشيقة إدارة مشاريع سكرم في OpenProject."
+    name: "قوائم المهام المتراكمة في OpenProject"
   project_module_backlogs: "المهام المتراكمة"
   projects:
     copy:
